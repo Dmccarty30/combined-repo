@@ -1,0 +1,1361 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/>
+<title>IBEW Local 84</title>
+<link rel="icon" href="../css/IBEW/generic/images/icon.png" type="image/png" sizes="16x16">
+<link rel="stylesheet" href="../css/common/font-awesome.css?build=50097">
+<link rel="stylesheet" href="../css/generic/fonts.css?build=50097">
+<link rel="stylesheet" href="../css/generic/app.css?build=50097">
+<link rel="stylesheet" href="../css/generic/tweaks.css?build=50097">
+<link rel="stylesheet" href="../css/generic/print.css?build=50097">
+<link rel="stylesheet" href="../css/generic/ui.css?build=50097">
+<link rel="stylesheet" href="../css/common/foundation-tweaks.css?build=50097">
+<link rel="stylesheet" href="../css/common/foundation-datepicker.css?build=50097">
+<link rel="stylesheet" href="../css/common/foundation-fonts/foundation-icons.css?build=50097">
+<link rel="stylesheet" href="../css/common/vue-datepicker.min.css?build=50097">
+<link rel="stylesheet" href="../css/common/vue-tweaks.css?build=50097">
+
+<script type="text/javascript">
+
+	/* for ie 8 & possibly earlier */
+	/* console.log blows up if the F12 console isn't showing */
+	if (typeof console === "undefined") {
+		var console = { log: function (logMsg) {} };
+	}
+
+</script>
+<script type="text/javascript" src="../js/common/wsi/wsiClientLog.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/modernizr.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/jquery.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/wsi/wsiJQueryMigrateMute.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/jquery-migrate-3.4.1.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/jquery.dpassword.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/jquery.mask.min.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/knockout-3.4.0.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/knockout.dirtyflag.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/moment.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/wsi/wsiAjaxBusy.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/wsi/wsiKnockoutBindings.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/foundation.min.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/foundation-datepicker.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/wsi/wsiKnockoutFoundationBindings.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/wsi/wsiKnockoutForms.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/knockout-mapping-2.4.1.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/vuesignaturepad.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/localforage.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/polyfill.min.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/url-search-params.js?build=50097"></script>
+<script type="text/javascript" src="../js/common/vendor/js.cookie.min.js?build=50097"></script>
+
+<script type="text/javascript">
+	formUtilityViewModel.sid("");
+
+</script>
+
+
+
+<script src="../js/common/vendor/js.cookie.min.js"></script>
+<script>    
+    var handleIEMessage = function() {
+        var usingIE = window.navigator.userAgent.match(/(MSIE|Trident)/); //check if using IE. Returns non-empty array if using IE
+        var IECookie = Cookies.get('IE_MESSAGE'); //check if IE cookie is set. Returns boolean
+        if (usingIE && !IECookie) {
+            Cookies.set('IE_MESSAGE', true, {expires: 7 }); //set cookie if using IE and cookie isn't set
+            showMessage(); //show message
+        }
+    };
+    var showMessage = function() {
+        var title = "<h1>Internet Explorer Detected</h1>";
+        var chromeLink = "<a style='color: blue;' href=\"https://www.google.com/chrome/\">Google Chrome</a>, ";
+        var edgeLink = "<a style='color: blue;' href=\"https://www.microsoft.com/en-us/edge\">Microsoft Edge</a>, ";
+        var fireFoxLink = "<a style='color: blue;' href=\"https://www.mozilla.org/en-US/firefox/\">Firefox</a>, ";
+        var caption = "<p>This browser (Internet Explorer) may not be compatible with this website. Please use " + chromeLink + edgeLink + fireFoxLink + "or another modern browser for a better experience.</p>";
+        formUtilityViewModel.showMessageEx(title, caption);
+    }
+    document.addEventListener("DOMContentLoaded", handleIEMessage);
+</script>
+</head>
+<body>
+    <div class="main-section">
+      <div id="mainRow" class="row">
+        <div id="mainContent" class="large-12 columns invisible">
+           
+          <style type="text/css">
+input[type=checkbox]
+{
+  /* Double-sized Checkboxes */
+  -ms-transform: scale(1.5,1.5); /* IE */
+  -moz-transform: scale(1.5,1.5); /* FF */
+  -webkit-transform: scale(1.5,1.5); /* Safari and Chrome */
+  -o-transform: scale(1.5,1.5); /* Opera */
+  padding: 10px;
+  margin: 6px;
+}
+
+.numericBid {
+  margin-bottom: 0px;
+  padding-bottom: 4px;
+  padding-top: 4px;
+  display: inline;
+}
+
+.tc {
+  text-align: center;
+}
+
+option:disabled {
+	color: red;
+}
+</style>
+
+<form id="dataForm" method="post" action="./workerbid" data-abide="ajax" >
+
+
+
+      <br/>
+<!-- Daybook panel -->
+<!-- ko if: biddingEnabled() && bidAsDayBook() && memberCanSignDayBook()  -->
+<div class="alert-box success hide" data-bind="visible: dayBookSigned()" style="display: none">
+  <p class="text-center last">
+    <strong>
+      You have signed the Day Book for
+      <span data-bind="text: availabilityDate"></span>
+    </strong>
+  </p>
+</div>
+<div class="alert-box warning hide" data-bind="visible: !dayBookSigned()" style="display: none">
+  <p class="text-center last">
+    <strong>
+      You are not marked as available for work on
+      <span data-bind="text: availabilityDate"></span>
+    </strong>
+  </p>
+</div>
+<!-- /ko -->
+<!-- ko if: bidAsDayBook() && !memberCanSignDayBook() -->
+<div class="alert-box warning">
+  <p class="text-center">
+    <strong>Online sign-up not allowed</strong>
+  </p>
+  <p class="text-center last" data-bind="text: dayBookMessage"></p>
+</div>
+<!-- /ko -->
+
+      <!-- all closed panel -->
+      <div class="alert-box alert hide" data-bind="visible: (biddingOpen() != true) && (viewingOpen() != true) && (!isAdministrator())" style="display: none" >
+        <p class="text-center"><strong><span data-bind="text: bidOrView"></span> is Closed</strong></p>
+        <!-- ko if: viewOpenTime.isBefore(bidOpenTime) -->
+        <p class="text-center last">Viewing will open <span data-bind="text: viewingOpensAt"></span></p>
+        <!-- /ko -->
+        <!-- ko if: biddingEnabled() -->
+        <p class="text-center last"><span data-bind="text: bidOrView"></span> will open <span data-bind="text: biddingOpensAt"></span></p>
+        <!-- /ko -->
+        <!-- ko if:  !viewOpenTime.isBefore(bidOpenTime) -->
+        <p class="text-center last">Please return to this page after bidding opens to place your bids</p>
+        <!-- /ko -->
+        <!-- ko if: viewOpenTime.isBefore(bidOpenTime) -->
+        <p class="text-center last">Please return to this page after viewing opens to view available jobs</p>
+        <!-- /ko -->
+      </div>
+
+      <!-- bidding open panel -->
+      <div class="alert-box success hide" data-bind="visible: biddingOpen()" style="display: none" >
+        <p class="text-center"><strong>Bidding is Open</strong></p>
+        <p class="text-center">Bidding will close <span data-bind="text: biddingClosesAt"></span></p>
+        <!-- ko if: viewOpenTime.isBefore(bidOpenTime) -->
+        <p class="text-center">Viewing will open <span data-bind="text: viewingOpensAt"></span></p>
+        <!-- /ko -->
+
+        <p class="text-center last">Bidding will not be allowed once the period ends</p>
+      </div>
+
+	  <!-- viewing open panel -->
+      <div class="alert-box success hide" data-bind="visible: viewingOpen()" style="display: none" >
+        <p class="text-center"><strong>Viewing is Open</strong></p>
+        <!-- ko if: !biddingEnabled() -->
+        <p class="text-center last">Viewing will close <span data-bind="text: viewingClosesAt"></span></p>
+        <!-- /ko -->
+        <!-- ko if: biddingEnabled() -->
+        <p class="text-center">Bidding will open <span data-bind="text: biddingOpensAt"></span></p>
+        <!-- /ko -->
+        <p class="text-center last">Viewing will not be allowed once the period ends</p>
+      </div>
+
+	  <!-- Administrator panel -->
+      <div class="alert-box warning hide" data-bind="visible: (biddingOpen() != true) && (viewingOpen() != true) && (isAdministrator())" style="display: none" >
+        <p class="text-center"><strong>Administrative View</strong></p>
+        <!-- ko if: viewOpenTime.isBefore(bidOpenTime) -->
+        <p class="text-center">Viewing will open <span data-bind="text: viewingOpensAt"></span></p>
+        <!-- /ko -->
+        <!-- ko if: biddingEnabled() -->
+        <p class="text-center">Bidding will open <span data-bind="text: biddingOpensAt"></span></p>
+        <!-- /ko -->
+        <!-- ko if: !biddingEnabled() -->
+        <p class="text-center">Bidding is not enabled</p>
+        <!-- /ko -->
+        <p class="text-center last"><i>Members cannot view available jobs at this time</i></p>
+      </div>
+<div class="row" data-bind="visible: !authenticated() && biddingOpen()">
+  <div class="large-12 medium-12 small-12 columns">
+    <div class="alert-box info">
+      <div class="row">
+        <div class="large-9 medium-9 small-8 columns">
+          <p class="last" style="padding-top: 12px"><strong>You must login to bid.</strong></p>
+        </div>
+        <div class="large-3 medium-3 small-4 columns">
+          <a class="button radius small expand" style="margin-bottom: 0px" href='./'>Login</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <!-- ko if: (biddingOpen() == true) && (openJobs().length == 0) -->
+	  <div class="alert-box warning" style="display:none" data-bind="visible: openJobs().length == 0">
+        <p class="text-center"><strong>There are no open jobs at this time</strong></p>
+        <p class="text-center">Jobs are displayed for books you have signed.<span data-bind="visible: registeredBooks().length == 0"> You do not appear to be listed on any books.  Please contact the dispatch office for assistance.</span><span data-bind="visible: registeredBooks().length > 0">You can view your registration information <a href="./registrationinfo?SID=" onclick="return formUtilityViewModel.checkConnection(event);" >here</a></p>
+      </div>
+      <!-- /ko -->
+
+<style>
+	.announceContent {
+	}
+	
+	.announceContent p {
+		margin-bottom: 0px;
+	}
+</style>
+
+<!-- ko foreach: jobAnnouncements -->
+    <div class="panel callout">
+    	<p><strong><span data-bind="text: WEB_MESSAGE_LINK_TITLE"></span></strong></p>
+        <!-- ko if: !WEB_MESSAGE_FILE_NAME() -->
+        <p class="announceContent" data-bind="html: WEB_MESSAGE_MEMO"></p>
+        <!-- /ko -->
+        <!-- ko if: isPdf() -->
+			<a data-bind="click: function() { viewAnnouncement(HTTP_ENCODED_TITLE(), 'pdf', null) } ">Click here for more details</a>
+        <!-- /ko -->
+        <!-- ko if: isImage() -->
+			<a data-bind="click: function() { viewAnnouncement(HTTP_ENCODED_TITLE(), 'image', null) } ">Click here for more details</a>
+        <!-- /ko -->
+        <!-- ko if: WEB_MESSAGE_URL() -->
+			<a data-bind="click: function() { viewAnnouncement(null, null, WEB_MESSAGE_URL()) } ">Click here for more details</a>
+        <!-- /ko -->
+    </div>
+<!-- /ko -->
+
+<script>
+
+function viewAnnouncement(httpEncodedTitle, fileType, url) {
+    document.location.href = url ? url : `./${fileType}?file=.%2Fannouncements2%3FWebAnnounce%3D${encodeURIComponent(httpEncodedTitle)}`;
+};
+
+</script>
+
+      <!-- ko if: (openJobs().length > 0) && true -->
+      <h5><span data-bind="text: openJobs().length"></span> Jobs available as of <span data-bind="text: asOf"></span></h5>
+      <!-- /ko -->
+      <!-- filtering options -->
+      <!-- ko if: (openJobs().length > 0) -->
+      <div class="row">
+        <div data-bind="visible: jobClasses().length > 0" style="display:none" class="large-4 medium-6 small-12 columns">
+    	  <label>Job Class
+            <select data-bind="options: jobClasses, optionsText: 'JOB_CLASS_DESCRIPTION', value: selectedJobClass, optionsCaption: 'All Job Classes'"></select>
+          </label>
+ 		</div>
+        <div data-bind="visible: jobBooks().length > 1" style="display:none" class="large-4 medium-6 small-12 columns">
+    	  <label>Book
+            <select data-bind="options: jobBooks, optionsText: 'BOOK_DESCRIPTION', value: selectedBook, optionsCaption: 'All Books'"></select>
+          </label>
+ 		</div>
+        <div class="large-4 medium-6 small-12 columns">
+          <label>Employer
+            <select data-bind="options: employers, value: selectedEmployer, optionsCaption: 'All Employers'"></select>
+          </label>
+        </div>
+        <div data-bind="visible: cities().length > 1" style="display:none" class="large-4 medium-6 small-12 columns">
+          <label>City
+            <select data-bind="options: cities, value: selectedCity, optionsCaption: 'All Cities'"></select>
+          </label>
+        </div>
+        <div class="large-4 medium-6 small-12 columns end">
+          <label>Worksite
+            <select data-bind="options: worksites, value: selectedWorksite, optionsCaption: 'All Worksites'"></select>
+          </label>
+        </div>
+      </div>
+      <div class="row">
+        <div class="large-4 medium-4 small-12 columns">
+          <a class="button radius expand" data-bind="css: { disabled: !hasFilter() }, click: function() { clearFilter(); }">Clear Filter</a>
+        </div>
+        <div class="large-4 medium-4 small-6 columns">
+          <a class="button radius expand" data-bind="click: function() { expandAll(); }">Show Details</a>
+        </div>
+        <div class="large-4 medium-4 small-6 columns end">
+          <a class="button radius expand" data-bind="click: function() { colapseAll(); }">Hide Details</a>
+        </div>
+      </div>
+      <!-- /ko -->
+   
+
+	  <div data-alert class="alert-box info radius topspace" data-bind="visible: isAdministrator() && cachingEnabled()">
+        <h5>Administrator Tools</h5>
+        <p>Users cannot see this box.</p>
+        <p>Jobs were last cached at <span data-bind="text: lastCacheTime()"></span></p>
+		<a class="button radius expand" style="margin-top: 6px" data-bind="click: confirmUpdateCachedJobs">
+          Update Cached Jobs
+        </a>
+      </div>
+	  
+      <div data-bind="visible: openJobs().length > 0" style="display:none">
+      <!-- large/medium format -->
+      <div class="row show-for-medium-up">
+        <div class="large-12 medium-12 columns">
+          <table style="width: 100%" class="wsiTable">
+            <thead>
+              <tr>
+                <th>&nbsp;
+                  
+                </th>
+                <!-- ko if: $root.jobsAvailable() && ($root.booleanBidding() || $root.numericBidding) -->
+                <th class="tc" style="cursor: pointer" data-bind="click: function () { sortToggle('bid'); }">
+                  <span data-bind="visible: biddingOpen">
+                    Bid
+                  	<i data-bind="css: {'fi-arrow-up': $root.sortKey() == 'bid' && $root.sortDirection() == 1, 'fi-arrow-down':  $root.sortKey() == 'bid' && $root.sortDirection() == -1 }">
+                    </i>
+                  </span>
+                </th>
+                <!-- /ko-->
+                <th style="cursor: pointer" data-bind="click: function () { sortToggle('employer'); }">
+                  Employer 
+                  <i data-bind="css: {'fi-arrow-up': $root.sortKey() == 'employer' && $root.sortDirection() == 1, 'fi-arrow-down':  $root.sortKey() == 'employer' && $root.sortDirection() == -1 }"></i>
+                </th>
+                <!-- ko if: $root.cities().length > 0 -->
+                <th style="cursor: pointer" data-bind="click: function () { sortToggle('city'); }">
+                  City
+                  <i data-bind="css: {'fi-arrow-up': $root.sortKey() == 'city' && $root.sortDirection() == 1, 'fi-arrow-down':  $root.sortKey() == 'city' && $root.sortDirection() == -1 }"></i>
+                </th>
+                <!-- /ko -->
+                <th class="tc" style="cursor: pointer" data-bind="click: function () { sortToggle('start_date'); }">
+                  Start Date
+                  <i data-bind="css: {'fi-arrow-up': $root.sortKey() == 'start_date' && $root.sortDirection() == 1, 'fi-arrow-down':  $root.sortKey() == 'start_date' && $root.sortDirection() == -1 }"></i>
+                </th>
+                <!-- ko if: $root.showShortCall -->
+                <th class="tc" data-bind="click: function () { sortToggle('short_call'); }">Short call</th>
+                <!-- /ko -->
+                <!-- ko if: $root.showStrike -->
+                <th class="tc" data-bind="click: function () { sortToggle('short_call'); }">Checkmark</th>
+                <!-- /ko -->
+                <!-- ko if: $root.showEarlierBids -->
+                <th class="tc" data-bind="click: function () { sortToggle('short_call'); }">Bids with Earlier<br />Registration</th>
+                <!-- /ko -->
+              </tr>
+            </thead>
+            <tbody data-bind="foreach: filteredJobs">
+              <tr>
+                <td style="text-align:center" data-bind="click: function() { $root.toggleDetails($data); }, attr: { alt: showDetails() ? 'Click to hide details' : 'Click to show details'}">
+                  <i style="cursor: pointer" data-bind="css: { 'fi-plus': showDetails() == false, 'fi-minus': showDetails() == true }"></i>
+                </td>
+                <!-- ko if: $root.jobsAvailable() && $root.booleanBidding() -->
+                  <td style="text-align:center; vertical-align:center;">
+                    <input style="margin-top: 0px; margin-bottom: 0px;" data-bind="visible: (AVAILABLE() == 'T') && (WEB_BID_ENABLED() == 'T'), checked: PRIORITY, enable: $root.biddingOpen, attr : { name : 'bid_' + $index() + 1 }" type="checkbox" value="1"/>
+                  </td>
+                <!-- /ko -->
+                <!-- ko if: $root.jobsAvailable() && $root.numericBidding() -->
+                  <td style="text-align:center; vertical-align:center;">
+                    <select class="numericBid" data-bind="visible: (AVAILABLE() == 'T') && (WEB_BID_ENABLED() == 'T'), options: $root.bidNumbers, optionsText: 'BID_NUMBER', optionsValue: 'BID_NUMBER', optionsAfterRender: $root.optionsAfterRender, optionsCaption: 'No Bid', value: PRIORITY"></select>
+                  </td>
+                <!-- /ko -->
+                <td><span data-bind="text: EMPLOYER_NAME"></span></td>
+                <!-- ko if: $root.cities().length > 0 -->
+                <td><span data-bind="text: CITY"></span></td>
+                <!-- /ko -->
+                <td class="tc"><span data-bind="text: START_DATE"></span></td>
+                <!-- ko if: $root.showShortCall -->
+                <td class="tc"><span data-bind="text: SHORT_CALL() == 'T' ? 'Yes' : 'No'"></span></td>
+                <!-- /ko -->
+                <!-- ko if: $root.showStrike -->
+                <td class="tc"><span data-bind="text: REJECTION_PENALTY() == 'T' ? 'Yes' : 'No'"></span></td>
+                <!-- /ko -->
+                <!-- ko if: $root.showEarlierBids -->
+                <td class="tc"><span data-bind="text: EARLIER_BIDS"></span></td>
+                <!-- /ko -->
+              </tr>
+              <!-- ko if:  showDetails() == true -->
+              <tr>
+                <td colspan="7">
+                  <div class="row">
+                    <div class="large-12 medium-12 small-12 columns">
+                      <strong>Job Class: </strong><span data-bind="text: JOB_CLASS_DESCRIPTION"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns">
+                      <strong>Positions Requested: </strong><span data-bind="text: POSITIONS_REQUESTED()"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns">
+                      <strong>Positions Available: </strong><span data-bind="text: POSITIONS_REQUESTED() - POSITIONS_FILLED()"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: BOOK_DESCRIPTION">
+                      <strong>Book: </strong><span data-bind="text: BOOK_DESCRIPTION"></span>
+                    </div>
+                    <!-- ko if: !false --> 
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: JOB_DURATION()">
+                      <strong>Duration: </strong><span data-bind="text: JOB_DURATION"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: COMMENT()">
+                      <strong>Comment: </strong><span data-bind="text: COMMENT"></span>
+                    </div>
+                    <!-- /ko -->
+                    <!-- ko if: false --> 
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: COMMENT()">
+                      <strong>Duration: </strong><span data-bind="text: COMMENT"></span>
+                    </div>
+                    <!-- /ko -->
+                    <div class="large-12 medium-12 small-12 columns">
+                      <strong>Requirements: </strong>
+                      <span data-bind="text: SKILLS"></span>
+                      <span data-bind="text: (SKILLS() && CONDITIONS()) ? ', ' : ''"></span>
+                      <span data-bind="text: CONDITIONS"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: REPORT_IN_TIME">
+                      <strong>Report In: </strong><span data-bind="text: REPORT_IN_TIME"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: WORKSITE_DESCRIPTION() || WORKSITE_CODE()">
+                      <strong>Worksite: </strong><span data-bind="text: WORKSITE_DESCRIPTION() ? WORKSITE_DESCRIPTION() : WORKSITE_CODE()"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: REPORT_TO_LOCATION_CODE">
+                      <strong>Report To: </strong><span data-bind="text: REPORT_TO_LOCATION_CODE"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: HOURLY_WAGE">
+                      <strong>Hourly Wage: </strong>$<span data-bind="text: HOURLY_WAGE"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: REGION_CODE">
+                      <strong>Region: </strong><span data-bind="text: REGION_CODE"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns end" data-bind="visible: REQUEST_DATE">
+                      <strong>Request Date: </strong><span data-bind="text: REQUEST_DATE"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: REQUEST_NOTE">
+                      <strong>Comments: </strong><span data-bind="text: REQUEST_NOTE"></span>
+                    </div>
+                  </div>
+
+                </td>
+              </tr>
+              <!-- /ko -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+
+      <!-- small format -->
+      <div class="show-for-small-only">
+          <table style="width: 100%" class="wsiSmallTable">
+            <tbody data-bind="foreach: filteredJobs">
+							<tr>
+								<th colspan="2" style="cursor: pointer; vertical-align:center;">
+							
+									<!-- ko if: $root.authenticated() && $root.jobsAvailable() && $root.booleanBidding() -->
+									<input style="margin-top: 0px; margin-bottom: 0px;"
+										data-bind="visible: (AVAILABLE() == 'T') && (WEB_BID_ENABLED() == 'T'), checked: PRIORITY, enable: $root.biddingOpen, attr : { name : 'bid_' + $index() + 1 }"
+										type="checkbox" value="1" />
+									<!-- /ko -->
+							
+									<!-- ko if: $root.authenticated() && $root.jobsAvailable() && $root.numericBidding() -->
+									<select style="width: auto; padding-right: 16px; margin-right: 10px" class="numericBid"
+										data-bind="visible: (AVAILABLE() == 'T') && (WEB_BID_ENABLED() == 'T'), options: $root.bidNumbers, optionsText: 'BID_NUMBER', optionsValue: 'BID_NUMBER', optionsAfterRender: $root.optionsAfterRender, optionsCaption: 'No Bid', value: PRIORITY"></select>
+									<!-- /ko -->
+							
+									<span data-bind="text: EMPLOYER_NAME, click: function () { $root.sortToggle('employer'); }"></span>
+									<i
+										data-bind="css: {'fi-arrow-up': $root.sortKey() == 'employer' && $root.sortDirection() == 1, 'fi-arrow-down':  $root.sortKey() == 'employer' && $root.sortDirection() == -1 }"></i>
+								</th>
+							</tr>
+							<!-- ko if: $root.cities().length > 0 -->
+              <tr>
+                <th style="cursor: pointer" data-bind="click: function () { $root.sortToggle('city'); }">
+                  City
+                  <i data-bind="css: {'fi-arrow-up': $root.sortKey() == 'city' && $root.sortDirection() == 1, 'fi-arrow-down':  $root.sortKey() == 'city' && $root.sortDirection() == -1 }"></i>
+                </th>
+                <td style="cursor: pointer" data-bind="click: function () { $root.sortToggle('city'); }">
+                  <span data-bind="text: CITY"></span>
+                </td>
+              </tr>
+              <!-- /ko -->
+              <tr>
+                <th style="cursor: pointer" data-bind="click: function () { $root.sortToggle('start_date'); }">
+                  Start Date
+                  <i data-bind="css: {'fi-arrow-up': $root.sortKey() == 'start_date' && $root.sortDirection() == 1, 'fi-arrow-down':  $root.sortKey() == 'start_date' && $root.sortDirection() == -1 }"></i>
+                </th>
+                <td style="cursor: pointer" data-bind="click: function () { $root.sortToggle('start_date'); }">
+                  <span data-bind="text: START_DATE"></span>
+                </td>
+              </tr>
+              <!-- ko if: $root.showShortCall -->
+              <tr>
+                <th>Short Call</th>
+                <td><span data-bind="text: SHORT_CALL() == 'T' ? 'Yes' : 'No'"></span></td>
+              </tr>
+              <!-- /ko -->
+              <!-- ko if: $root.showStrike -->
+              <tr>
+                <th>Checkmark</th>
+                <td><span data-bind="text: REJECTION_PENALTY() == 'T' ? 'Yes' : 'No'"></span></td>
+              </tr>
+              <!-- /ko -->
+              <!-- ko if: $root.showEarlierBids -->
+              <tr>
+                <th>Bids With Earlier<br />Registration</th>
+                <td style="vertical-align: middle"><span data-bind="text: EARLIER_BIDS"></span></td>
+              </tr>
+              <!-- /ko -->
+              <tr style="cursor: pointer">
+                <td colspan="2" data-bind="click: function() { $root.toggleDetails($data); }">
+                  <i style="cursor: pointer" data-bind="css: { 'fi-plus': showDetails() == false, 'fi-minus': showDetails() == true }"></i>
+                  <span data-bind="text: showDetails() ? 'Click to hide details' : 'Click to show details'"></span>
+                </td>
+              </tr>
+              <!-- ko if: showDetails -->
+              <tr>
+                <td colspan="2">
+                                    <div class="row">
+                    <div class="large-12 medium-12 small-12 columns">
+                      <strong>Job Class: </strong><span data-bind="text: JOB_CLASS_DESCRIPTION"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns">
+                      <strong>Positions Requested: </strong><span data-bind="text: POSITIONS_REQUESTED()"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns">
+                      <strong>Positions Available: </strong><span data-bind="text: POSITIONS_REQUESTED() - POSITIONS_FILLED()"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: BOOK_DESCRIPTION">
+                      <strong>Book: </strong><span data-bind="text: BOOK_DESCRIPTION"></span>
+                    </div>
+                    <!-- ko if: !false --> 
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: JOB_DURATION()">
+                      <strong>Duration: </strong><span data-bind="text: JOB_DURATION"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: COMMENT()">
+                      <strong>Comment: </strong><span data-bind="text: COMMENT"></span>
+                    </div>
+                    <!-- /ko -->
+                    <!-- ko if: false --> 
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: COMMENT()">
+                      <strong>Duration: </strong><span data-bind="text: COMMENT"></span>
+                    </div>
+                    <!-- /ko -->
+                    <div class="large-12 medium-12 small-12 columns">
+                      <strong>Requirements: </strong>
+                      <span data-bind="text: SKILLS"></span>
+                      <span data-bind="text: (SKILLS() && CONDITIONS()) ? ', ' : ''"></span>
+                      <span data-bind="text: CONDITIONS"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: REPORT_IN_TIME">
+                      <strong>Report In: </strong><span data-bind="text: REPORT_IN_TIME"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: WORKSITE_DESCRIPTION() || WORKSITE_CODE()">
+                      <strong>Worksite: </strong><span data-bind="text: WORKSITE_DESCRIPTION() ? WORKSITE_DESCRIPTION() : WORKSITE_CODE()"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: REPORT_TO_LOCATION_CODE">
+                      <strong>Report To: </strong><span data-bind="text: REPORT_TO_LOCATION_CODE"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: HOURLY_WAGE">
+                      <strong>Hourly Wage: </strong>$<span data-bind="text: HOURLY_WAGE"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: REGION_CODE">
+                      <strong>Region: </strong><span data-bind="text: REGION_CODE"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns end" data-bind="visible: REQUEST_DATE">
+                      <strong>Request Date: </strong><span data-bind="text: REQUEST_DATE"></span>
+                    </div>
+                    <div class="large-12 medium-12 small-12 columns" data-bind="visible: REQUEST_NOTE">
+                      <strong>Comments: </strong><span data-bind="text: REQUEST_NOTE"></span>
+                    </div>
+                  </div>
+
+                </td>
+              </tr>  
+              <!-- /ko-->
+            </tbody>
+          </table>
+      </div>
+      </div>     
+      <!-- ko if: jobsAvailable() && (booleanBidding() || numericBidding()) -->
+      <div class="row" data-bind="if: jobsAvailable">
+        <div class="large-12 medium-12 small-12 columns">
+          <a class="button radius expand" data-bind="click: function() { confirmSave(); }">Submit Bids</a>
+        </div>
+      </div>
+      <!-- /ko -->
+			<!-- ko if: memberCanSignDayBook() && bidAsDayBook() -->
+<div class="row" data-bind="if: jobsAvailable">
+    <div class="large-12 medium-12 small-12 columns">
+        <a class="button radius expand" data-bind="click: function() { confirmSave(); }">
+            <span data-bind="text: dayBookSigned() ? 'Retract my availability for' : dayBookTerminology()"></span>
+            <span data-bind="text: availabilityDate"></span>
+        </a>
+    </div>
+</div>
+      <!-- /ko -->
+      <div class="row">
+        <div class="large-12 medium-12 small-12 columns">
+          <div class="panel">
+            <h5>Instructions</h5>
+            <ul>
+              <!-- ko if: biddingEnabled() && biddingOpen() && !numericBidding() && !bidAsDayBook() -->
+              <li>Internet bids will be considered in the same order as if that person were in dispatch.<br />
+              </li>
+
+              <li>Jobs that are available to you will have a check box displayed to the left of the employer name.</li>
+              
+              <!-- /ko -->
+              <!-- ko if: biddingEnabled() && biddingOpen() && numericBidding() -->
+              <li>Jobs that are available to you will have a drop down box displayed to the left of the employer name.</li>
+              <li>Select your desired priority from the drop down list, or select "No Bid" if you do not have interest in the job.</li>
+              <!-- /ko -->
+	    	  <li>You may only bid on jobs if you are not currently working.</li>
+              <li>You may only bid on a job if you have an active registration on same book as the opening.</li>
+              <!-- ko if: biddingEnabled() -->
+              <li>Online bidding for a job will not be allowed unless the Dispatch office has enabled web bidding for its book.</li>
+              <!-- /ko -->
+              <li>You can view your registration information <a href="./registrationinfo?SID=" onclick="return formUtilityViewModel.checkConnection(event);" >here</a>.</li>
+              <li><span data-bind="text: bidOrView"></span> is open between the hours of <span data-bind="text: openTime"></span> and <span data-bind="text: closeTime">.</span>
+              <li><span data-bind="text: bidOrView"></span> is open all day on weekends and holidays.</li>
+			</ul>   
+              <!-- ko if:biddingEnabled() && biddingOpen() && !numericBidding() && !bidAsDayBook()  -->
+            <h5>To place one or more bids, put a checkmark next to each job of interest and click the "Submit Bids" button</h5>
+            <!-- /ko -->
+            <!-- ko if: biddingEnabled() && biddingOpen() && numericBidding() && jobsAvailable() -->
+            <h5>To place one or more bids, indicate your preferences by selecting the priority next to each job of interest and click the "Submit Bids" button</h5>
+            <h5>If you bid for work via the Internet, you should receive an Email   confirmation of that bid. You may resubmit (submit corrections) until <span data-bind="text: closeTime">. If you do not receive an   Email confirming your bid, something did not work correctly. Any loss of   confidence with Internet bidding should cause you to come to Dispatch   in person.</h5>
+              
+<h5>By clicking on the "Submit Bids" button, I signify that I understand and accept these conditions.</h5>
+            <!-- /ko -->
+          </div>
+		</div>
+      </div>
+
+    </form>
+<!--    <p data-bind="text: ko.toJSON(viewModel.openJobs())"></p>
+-->
+<script type="text/javascript">
+	
+    var RegisteredBooks = function(BOOK_NAME, BOOK_PRIORITY_NUMBER, ACTIVE_POSITION_NUMBER, AVAILABLE_POSITION_NUMBER, CHECKMARK_TOTAL, DISPATCH_DATE, DISPATCHED_ACTUAL_POSITION, DISPATCHED_AVAILABLE_POSITION, REGISTRATION_NUMBER, REGISTRATION_DATE, APPLICANT_PRIORITY_NUMBER, WEB_RESIGN_ENABLED, WEB_REGISTER_ENABLED, LAST_RESIGN_DATE, NEXT_RESIGN_DEADLINE, COUNT_ON_BOOK) {
+    var self = this;
+        self.BOOK_NAME = ko.observable(BOOK_NAME);
+        self.BOOK_PRIORITY_NUMBER = ko.observable(BOOK_PRIORITY_NUMBER);
+        self.ACTIVE_POSITION_NUMBER = ko.observable(ACTIVE_POSITION_NUMBER);
+        self.AVAILABLE_POSITION_NUMBER = ko.observable(AVAILABLE_POSITION_NUMBER);
+        self.CHECKMARK_TOTAL = ko.observable(CHECKMARK_TOTAL);
+        self.DISPATCH_DATE = ko.observable(DISPATCH_DATE);
+        self.DISPATCHED_ACTUAL_POSITION = ko.observable(DISPATCHED_ACTUAL_POSITION);
+        self.DISPATCHED_AVAILABLE_POSITION = ko.observable(DISPATCHED_AVAILABLE_POSITION);
+        self.REGISTRATION_NUMBER = ko.observable(REGISTRATION_NUMBER);
+        self.REGISTRATION_DATE = ko.observable(REGISTRATION_DATE);
+        self.APPLICANT_PRIORITY_NUMBER = ko.observable(APPLICANT_PRIORITY_NUMBER);
+        self.WEB_RESIGN_ENABLED = ko.observable(WEB_RESIGN_ENABLED);
+        self.WEB_REGISTER_ENABLED = ko.observable(WEB_REGISTER_ENABLED);
+        self.LAST_RESIGN_DATE = ko.observable(LAST_RESIGN_DATE);
+        self.NEXT_RESIGN_DEADLINE = ko.observable(NEXT_RESIGN_DEADLINE);
+        self.COUNT_ON_BOOK = ko.observable(COUNT_ON_BOOK);
+        self._destroy = ko.observable(false);
+        self.fullBookName = ko.computed(function() { return self.BOOK_NAME() + " : " + self.BOOK_PRIORITY_NUMBER(); } );    };
+
+    var OpenJob = function(EMPLOYER_NAME, CONTACT_PERSON, ADDRESS_1, ADDRESS_2, CITY, ZIP_POSTAL_CODE, WORKSITE_DESCRIPTION, WORKSITE_CODE, START_DATE, JOB_CLASS_DESCRIPTION, BOOK_NAME, AVAILABLE, JOB_REQUEST_TABLE_ID, JOB_REQUEST_ID, MEMBER_TABLE_ID, WEB_BID_ENABLED, OVERRIDE_FLAGS, SHORT_CALL, POSITIONS_REQUESTED, POSITIONS_FILLED, BOOK_DESCRIPTION, BOOK_PRIORITY_DESCRIPTION, COMMENT, EMPLOYER_CODE, HOURLY_WAGE, JOB_CLASS_CODE, JOB_DURATION, JOB_TYPE_DESCRIPTION, REGION_CODE, REJECTION_PENALTY, REPORT_IN_TIME, REPORT_TO_CONTACT_TABLE_ID, REPORT_TO_LOCATION_CODE, REQUEST_DATE, SUB_REGION_CODE, CALL_BY_NAME, PRIORITY, REQUEST_NOTE, SKILLS, CONDITIONS) {
+    var self = this;
+        self.EMPLOYER_NAME = ko.observable(EMPLOYER_NAME);
+        self.CONTACT_PERSON = ko.observable(CONTACT_PERSON);
+        self.ADDRESS_1 = ko.observable(ADDRESS_1);
+        self.ADDRESS_2 = ko.observable(ADDRESS_2);
+        self.CITY = ko.observable(CITY);
+        self.ZIP_POSTAL_CODE = ko.observable(ZIP_POSTAL_CODE);
+        self.WORKSITE_DESCRIPTION = ko.observable(WORKSITE_DESCRIPTION);
+        self.WORKSITE_CODE = ko.observable(WORKSITE_CODE);
+        self.START_DATE = ko.observable(START_DATE);
+        self.JOB_CLASS_DESCRIPTION = ko.observable(JOB_CLASS_DESCRIPTION);
+        self.BOOK_NAME = ko.observable(BOOK_NAME);
+        self.AVAILABLE = ko.observable(AVAILABLE);
+        self.JOB_REQUEST_TABLE_ID = ko.observable(JOB_REQUEST_TABLE_ID);
+        self.JOB_REQUEST_ID = ko.observable(JOB_REQUEST_ID);
+        self.MEMBER_TABLE_ID = ko.observable(MEMBER_TABLE_ID);
+        self.WEB_BID_ENABLED = ko.observable(WEB_BID_ENABLED);
+        self.OVERRIDE_FLAGS = ko.observable(OVERRIDE_FLAGS);
+        self.SHORT_CALL = ko.observable(SHORT_CALL);
+        self.POSITIONS_REQUESTED = ko.observable(POSITIONS_REQUESTED);
+        self.POSITIONS_FILLED = ko.observable(POSITIONS_FILLED);
+        self.BOOK_DESCRIPTION = ko.observable(BOOK_DESCRIPTION);
+        self.BOOK_PRIORITY_DESCRIPTION = ko.observable(BOOK_PRIORITY_DESCRIPTION);
+        self.COMMENT = ko.observable(COMMENT);
+        self.EMPLOYER_CODE = ko.observable(EMPLOYER_CODE);
+        self.HOURLY_WAGE = ko.observable(HOURLY_WAGE);
+        self.JOB_CLASS_CODE = ko.observable(JOB_CLASS_CODE);
+        self.JOB_DURATION = ko.observable(JOB_DURATION);
+        self.JOB_TYPE_DESCRIPTION = ko.observable(JOB_TYPE_DESCRIPTION);
+        self.REGION_CODE = ko.observable(REGION_CODE);
+        self.REJECTION_PENALTY = ko.observable(REJECTION_PENALTY);
+        self.REPORT_IN_TIME = ko.observable(REPORT_IN_TIME);
+        self.REPORT_TO_CONTACT_TABLE_ID = ko.observable(REPORT_TO_CONTACT_TABLE_ID);
+        self.REPORT_TO_LOCATION_CODE = ko.observable(REPORT_TO_LOCATION_CODE);
+        self.REQUEST_DATE = ko.observable(REQUEST_DATE);
+        self.SUB_REGION_CODE = ko.observable(SUB_REGION_CODE);
+        self.CALL_BY_NAME = ko.observable(CALL_BY_NAME);
+        self.PRIORITY = ko.observable(PRIORITY);
+        self.REQUEST_NOTE = ko.observable(REQUEST_NOTE);
+        self.SKILLS = ko.observable(SKILLS);
+        self.CONDITIONS = ko.observable(CONDITIONS);
+        self._destroy = ko.observable(false);
+        self.showDetails = ko.observable(false);
+    };
+
+    var WebMessage = function(WEB_MESSAGE_TABLE_ID, WEB_MESSAGE_TYPE, WEB_MESSAGE_LINK_TITLE, LINK_TITLE, HTTP_ENCODED_TITLE, WEB_MESSAGE_FILE_NAME, WEB_MESSAGE_FILE, WEB_MESSAGE_CONTENT_TYPE, WEB_MESSAGE_URL, WEB_MESSAGE_ADD_TIME, WEB_MESSAGE_MEMO, SORT_ORDER, WEB_MESSAGE_STATUS_CODE, START_DATE, END_DATE, PERMISSIONS, isPdf, isImage) {
+    var self = this;
+        self.WEB_MESSAGE_TABLE_ID = ko.observable(WEB_MESSAGE_TABLE_ID);
+        self.WEB_MESSAGE_TYPE = ko.observable(WEB_MESSAGE_TYPE);
+        self.WEB_MESSAGE_LINK_TITLE = ko.observable(WEB_MESSAGE_LINK_TITLE);
+        self.LINK_TITLE = ko.observable(LINK_TITLE);
+        self.HTTP_ENCODED_TITLE = ko.observable(HTTP_ENCODED_TITLE);
+        self.WEB_MESSAGE_FILE_NAME = ko.observable(WEB_MESSAGE_FILE_NAME);
+        self.WEB_MESSAGE_FILE = ko.observable(WEB_MESSAGE_FILE);
+        self.WEB_MESSAGE_CONTENT_TYPE = ko.observable(WEB_MESSAGE_CONTENT_TYPE);
+        self.WEB_MESSAGE_URL = ko.observable(WEB_MESSAGE_URL);
+        self.WEB_MESSAGE_ADD_TIME = ko.observable(WEB_MESSAGE_ADD_TIME);
+        self.WEB_MESSAGE_MEMO = ko.observable(WEB_MESSAGE_MEMO);
+        self.SORT_ORDER = ko.observable(SORT_ORDER);
+        self.WEB_MESSAGE_STATUS_CODE = ko.observable(WEB_MESSAGE_STATUS_CODE);
+        self.START_DATE = ko.observable(START_DATE);
+        self.END_DATE = ko.observable(END_DATE);
+        self.PERMISSIONS = ko.observableArray(PERMISSIONS);
+        self.isPdf = ko.observable(isPdf);
+        self.isImage = ko.observable(isImage);
+        self._destroy = ko.observable(false);
+    };
+
+    var AnnouncementPermission = function(WEB_MESSAGE_TABLE_ID, PERMISSION_TYPE_CODE, PERMISSION_DESCRIPTION) {
+    var self = this;
+        self.WEB_MESSAGE_TABLE_ID = ko.observable(WEB_MESSAGE_TABLE_ID);
+        self.PERMISSION_TYPE_CODE = ko.observable(PERMISSION_TYPE_CODE);
+        self.PERMISSION_DESCRIPTION = ko.observable(PERMISSION_DESCRIPTION);
+        self._destroy = ko.observable(false);
+    };
+
+    var Regions = function(REGION_CODE, REGION_DESCRIPTION, TEMP_PRIORITY, DISPATCH_SERIAL_NUMBER) {
+    var self = this;
+        self.REGION_CODE = ko.observable(REGION_CODE);
+        self.REGION_DESCRIPTION = ko.observable(REGION_DESCRIPTION);
+        self.TEMP_PRIORITY = ko.observable(TEMP_PRIORITY);
+        self.DISPATCH_SERIAL_NUMBER = ko.observable(DISPATCH_SERIAL_NUMBER);
+        self._destroy = ko.observable(false);
+    };
+
+
+
+    var BookNames = function(BOOK_NAME, BOOK_DESCRIPTION, INACTIVE_RECORD, RESIGN_EXEMPT, FLAGS, SEQUENCE_NUMBER, REQUIRED_SKILL_CODE) {
+    var self = this;
+        self.BOOK_NAME = ko.observable(BOOK_NAME);
+        self.BOOK_DESCRIPTION = ko.observable(BOOK_DESCRIPTION);
+        self.INACTIVE_RECORD = ko.observable(INACTIVE_RECORD);
+        self.RESIGN_EXEMPT = ko.observable(RESIGN_EXEMPT);
+        self.FLAGS = ko.observable(FLAGS);
+        self.SEQUENCE_NUMBER = ko.observable(SEQUENCE_NUMBER);
+        self.REQUIRED_SKILL_CODE = ko.observable(REQUIRED_SKILL_CODE);
+        self._destroy = ko.observable(false);
+    };
+
+	var BidNumber = function(parent, BID_NUMBER) {
+	var self = this;
+		self.BID_NUMBER = ko.observable(BID_NUMBER);
+		self.disable = ko.computed(function() {
+			for (var i = 0; i <parent.openJobs().length; i++) {
+				if (self.BID_NUMBER() == parent.openJobs()[i].PRIORITY()) {
+					return true; // return true if this number is already used for a bid
+				}
+			}
+			return false;
+		});
+	}
+	
+	function ViewModel () {
+    	var self = this;
+		
+		self.authenticated = ko.observable(false);
+
+		self.fullName = ko.observable("");
+		
+		self.isAdministrator = ko.observable(false);
+		
+		self.cachingEnabled = ko.observable(false);
+		
+		self.lastCacheTime = ko.observable(null);
+		
+		self.openJobs = ko.observableArray([
+        new OpenJob("FAIRWAY ELECTRIC", "Jamaal Lewis", null, null, "COLUMBUS, GA", null, "Columbus", "Columbus", "7/27/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1357, 1399, null, "F", null, "F", 5, 0, "JOURNEYMEN LINEMEN", null, null, "16", 46.8, "500", null, null, null, "F", null, "36", "Columbus", "07/22/2026", null, null, null, "Grid experience Preferred. Must have Class A CDL, First Aid and CPR., 5-12s, 6-12, 7-12s when necessary $100 per diem, Onboard 7/27/26 at 8am Covington, GA, Must be available to work OT nights and weekends., Columbus, GA area. For more job related info./questions contact Jamaal Lewis 404-441-4151", "Class A CDL,First Aid and CPR,GRID Experience", null),
+        new OpenJob("FAIRWAY ELECTRIC", "Lamar Allen", null, null, "SPARTA, GA", null, "sparta", "sparta", "7/13/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1321, 1363, null, "F", null, "F", 1, 0, "JOURNEYMEN LINEMEN", null, null, "16", 46.8, "500", null, null, null, "F", null, "97", "sparta", "07/09/2026", null, null, null, "JL for Transmission 500kv in Sparta, GA. 40hrs/week. MUST HAVE 500KV EXPERIENCE. deadend bell change out., $200/day per diem. Outage starts 9/13/26, Onboard Monday 7/13/26, For more job related info./questions contact Lamar Allen 850-694-8269", "Class A CDL,First Aid and CPR,Transmission Experience,Medical Card,OHSA 10", null),
+        new OpenJob("FAIRWAY ELECTRIC", "Jamaal Lewis", null, null, "BRUNSWICK/SAVANNAH, GA", null, "BRUNSWICK/SAVANNAH", "BRUNSWICK/SAVANNAH", "7/27/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1358, 1400, null, "F", null, "F", null, 0, "JOURNEYMEN LINEMEN", null, null, "16", 46.8, "500", null, null, null, "F", null, "36", "BRUNSWICK/SAVANNAH", "07/22/2026", null, null, null, "Grid experience preferred. Must have Class A CDL and First Aid and CPR., 5-12s, 6-12s, 7-12s when necessary; $100 per diem, Onboard Mon. 7/27/26 at 8am Covington, GA, Must be available to work OT nights and weekends, Brunswick/Savannah, GA area. For more job related info./questions contact Jamaal Lewis 404-441-4151", "Class A CDL,First Aid and CPR,GRID Experience", null),
+        new OpenJob("HENKELS & MCCOY", "Marion Cheney", "FAYETTEVILLE", null, "FAYETTEVILLE, GA", null, "", "Fayetteville", "7/21/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1347, 1389, null, "F", null, "F", 1, 0, "JOURNEYMEN LINEMEN", null, null, "17", 46.8, "500", null, null, null, "F", null, "112", "Fayetteville", "07/20/2026", null, null, null, "Currently in Fayetteville, Ga. Working 4-10s (Mon.-Thurs.) $150 per diem., Must have Class A CDL, transmission experience., For more job related info./questions contact Marion Cheney 423-394-2551", "Class A CDL,First Aid and CPR,Medical Card,OHSA 10,Transmission Experience", null),
+        new OpenJob("INCEPTION ENERGY SOLUTIONS", "Jordan Bennett", "STATEWIDE", null, "Statewide, GA", null, "Statewide", "Statewide", "7/20/2026", "SUBSTATION TECH", "SUB TECH", "F", 1326, 1368, null, "F", null, "F", 3, 1, "SUBSTATION TECHNICIAN", null, null, "26", 44.46, "400", null, null, null, "F", null, "46", "Statewide", "07/13/2026", null, null, null, "GA Statewide; $100 per diem; start date 7/20/26; 4-10s., Must have Class A CDL, med card, and pass background check., For more job related info./questions contact Jordan Bennett 404-615-0571", "Class A CDL,First Aid and CPR,Medical Card,OHSA 10", null),
+        new OpenJob("INCEPTION ENERGY SOLUTIONS", "Matt McLoughlin", "STATEWIDE", null, "Statewide, GA", null, "Statewide", "Statewide", "7/7/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1293, 1335, null, "F", null, "F", 1, 0, "JOURNEYMEN LINEMEN", null, null, "26", 46.8, "500", null, null, null, "F", null, "93", "Statewide", "06/29/2026", null, null, null, "Start: 7/7/26, $100 per diem, 4-10s with occasional OT, outage starting in September. Location: GA Statewide., MUST HAVE: Class A CDL, DOT medical card, First Aid and CPR, TRANSMISSION EXPERIENCE., Job is in Sparta, GA., For more job related info./questions contact Matt McLoughlin 770-301-8033", "Class A CDL,First Aid and CPR,Transmission Experience,Medical Card,OHSA 10", null),
+        new OpenJob("INCEPTION ENERGY SOLUTIONS", null, "SAVANNAH", "", "SAVANNAH, GA", null, "Savannah", "Savannah", "6/15/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1254, 1296, null, "F", null, "F", 7, 5, "JOURNEYMEN LINEMEN", null, null, "26", 46.8, "500", null, null, null, "F", null, null, "Savannah", "06/12/2026", null, null, null, "Working 5-10s M-F some 7-10s. $100/day per diem, MUST HAVE: GRID EXPERIENCE, Valid Class A CDL; Be able to pass a drug test., Will have some OT with night and weekend outages., Currenty in Savannah, but This is a STATE WIDE CALL., For more job related info./questions contact Dylan Bartlett 770-301-1440", "Class A CDL,First Aid and CPR,GRID Experience,Medical Card,OHSA 10", null),
+        new OpenJob("PIERCE POWERLINE", "Michael Gilliam", "290 MARGARET ST", "SUITE B", "ATLANTA, GA", null, "Atlanta", "Atlanta", "7/21/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1349, 1391, null, "F", null, "F", 2, 0, "JOURNEYMEN LINEMEN", null, null, "14", 46.8, "500", null, null, null, "F", null, "103", "Atlanta", "07/20/2026", null, null, null, "Must have OH and UG experience, Class A CDL, required to work after hours and weekend outages when needed., Required to work storm restoration when customers call, 5-10s, 0700-1730, $100 per diem, Start 7/27/26, Onboard: 1447 Peachtree St NE Atlanta, GA, Show up: 290 Margaret St Suite B Atlanta, GA, For more job related info./questions contact Michael Gilliam 770-872-1709", "Class A CDL,OH and URD experience", null),
+        new OpenJob("PIERCE POWERLINE", "Donald Henley", null, null, "MACON, GA", null, "State Wide", "Macon", "7/7/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1302, 1344, null, "F", null, "F", 1, 0, "JOURNEYMEN LINEMEN", null, null, "14", 46.8, "500", null, null, null, "F", null, "20", "Macon", "07/06/2026", null, null, null, "Crew is statewide and will work some overtime and storms., Must have distro experience. Mon.-Thurs., 0700-1730, $100 per diem, start 7/8/26, onboard: 1447 Peachtree St NE Atlanta, GA, show up: 7070 Nowell Rd Macon, GA, For more job related info./questions contact Donald Henley 989-860-7339", "Class A CDL,First Aid and CPR,Medical Card,OHSA 10", null),
+        new OpenJob("PIERCE POWERLINE", "Donald Henley", null, null, "MACON, GA", null, "State Wide", "Macon", "7/27/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1356, 1398, null, "F", null, "F", 1, 0, "JOURNEYMEN LINEMEN", null, null, "14", 46.8, "500", null, null, null, "F", null, "20", "Macon", "07/22/2026", null, null, null, "Crew is statewide and will work some overtime and storms., Mon.-Thurs., 0700-1730, $100 per diem; Start 7/27/26, Onboard: 1447 Peachtree St NE Atlanta, GA, Show up: 7070 Nowell Rd Macon, GA, For more job related info./questions contact Donald Henley 989-860-7339", "Class A CDL,Medical Card", null),
+        new OpenJob("PIERCE POWERLINE", "Donald Henley", null, null, "MACON, GA", null, "State Wide", "Macon", "7/27/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1355, 1397, null, "F", null, "F", 2, 0, "JOURNEYMEN LINEMEN", null, null, "14", 46.8, "500", null, null, null, "F", null, "20", "Macon", "07/22/2026", null, null, null, "Must have distro. experience. Mon.-Thurs., 0700-1730, $100 per diem, Start 7/27/26. Crew is statewide and do work overtime and storms., Onboard: 1447 Peachtree St NE Atlanta, GA, For more job related info./questions contact Donald Henley 989-860-7339, Show up: Arkwright Rd Macon, GA", "Class A CDL,First Aid and CPR,Medical Card", null),
+        new OpenJob("SERVICE ELECTRIC", "Daniel Sines", "STATEWIDE", null, "STATEWIDE, GA", null, "Statewide", "Statewide", "1/7/2026", "SUBSTATION TECH", "SUB TECH", "F", 1014, 1056, null, "F", null, "F", 8, 7, "SUBSTATION TECHNICIAN", null, null, "20", 44.46, "400", null, null, null, "F", null, "19", "Statewide", "01/06/2026", null, null, null, "Need 1 Subtech with CDL., For more job related info./questions contact Daniel Sines", "Class A CDL", null),
+        new OpenJob("SERVICE ELECTRIC", "Trey King", "ATHENS", null, "ATHENS, GA", null, "Athens", "Athens", "7/7/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1300, 1342, null, "F", null, "F", 1, 0, "JOURNEYMEN LINEMEN", null, null, "20", 46.8, "500", null, null, null, "F", null, "43", "Athens", "07/06/2026", null, null, null, "Athens, GA; Hitch 8 on 6 off. $100/day per diem, Thursday-Thursday, GF Drew Duecker, For more job related info./questions contact Trey King", "Class A CDL,First Aid and CPR,Medical Card,OHSA 10", null),
+        new OpenJob("SERVICE ELECTRIC", "Randy Williams", "AUGUSTA", null, "AUGUSTA, GA", null, "AUGUSTA", "AUGUSTA", "7/23/2026", "TRUCK OPERATOR", "TO", "F", 1354, 1396, null, "F", null, "F", 1, 0, "TRUCK OPERATORS", null, null, "20", 27.61, "502", null, null, null, "F", null, "64", "AUGUSTA", "07/22/2026", null, null, null, "Augusta, GA; $100/day per diem if show up is 75 miles from your home., This is underground ductline work., For more job related info./questions contact Randy Williams 423-605-7514", "Class A CDL,Medical Card", null),
+        new OpenJob("SERVICE ELECTRIC", "Alan Witcher", null, null, "LAWRENCEVILLE, GA", null, "Lawrenceville", "Lawrenceville", "7/8/2026", "JRN LINEMAN", "JRN LINEMAN", "F", 1306, 1348, null, "F", null, "F", 1, 0, "JOURNEYMEN LINEMEN", null, null, "20", 46.8, "500", null, null, null, "F", null, "105", "Lawrenceville", "07/07/2026", null, null, null, "Lawrenceville; 4-10s, Mon.-Thurs., Some OT. $100/day per diem, For more job related info./questions contact Alan Witcher 470-599-9595", "Class A CDL,First Aid and CPR,Medical Card,OHSA 10", null),
+        new OpenJob("UTILITY SUPPORT SERVICES", "Eddie Patterson", null, "", "BRUNSWICK/SAVANNAH, GA", null, "BRUNSWICK/SAVANNAH", "BRUNSWICK/SAVANNAH", "7/20/2026", "GROUNDMAN", "GROUNDMEN", "F", 1341, 1383, null, "F", null, "F", 7, 2, "GROUNDMEN", null, null, "36", 25.74, "501", null, null, null, "F", null, "100", "BRUNSWICK/SAVANNAH", "07/17/2026", null, null, null, "2 YEARS OF EXPERIENCE AS A FLAGGER IS PREFERRED., Must have: reliable transportation, valid state driver's license, pass pre-employment drug test., Work is in Brunswick/Savannah area, 40 HOURS NOT GUARANTEED, For more job related info./questions contact Eddie Patterson 267-824-3023", null, null),
+        new OpenJob("UTILITY SUPPORT SERVICES", "Eddie Patterson", "STATEWIDE", null, "STATEWIDE, GA", null, "STATEWIDE", "STATEWIDE", "7/20/2026", "GROUNDMAN", "GROUNDMEN", "F", 1342, 1384, null, "F", null, "T", 4, 1, "GROUNDMEN", null, null, "36", 25.74, "501", null, null, null, "F", null, "100", "STATEWIDE", "07/17/2026", null, null, null, "Traffic control flaggers., Must have: reliable transportation, valid state driver's license, be able to pass a pre-employment drug test, Work is statewide through the state of Georgia, 40 HOURS NOT GUARANTEED., For more job related info./questions contact Eddie Patterson 267-824-3023", null, null)
+		]);
+		
+		self.bidNumbers = ko.observableArray([]);
+		
+		self.jobAnnouncements = ko.observableArray([
+
+		]);
+		self.bookNames = ko.observableArray([        new BookNames("CABLE SPLICER", "CABLE SPLICER", "F", "F", 0, null, null),
+        new BookNames("CONSTRUCTION LINEMEN", "CONST LINEMAN", "T", "F", 0, null, null),
+        new BookNames("DUCTLINE TECH", "DUCTLINE TECHNICIAN", "F", "F", 0, null, null),
+        new BookNames("EO", "EQUIPMENT OPERATOR", "F", "F", 0, null, null),
+        new BookNames("GROUNDMEN", "GROUNDMEN", "F", "F", 0, null, null),
+        new BookNames("HEO", "HEAVY EQUIPMENT OPERATORS", "F", "F", 0, null, null),
+        new BookNames("JRN LINEMAN", "JOURNEYMEN LINEMEN", "F", "F", 0, null, null),
+        new BookNames("ST LIGHT TECH", "STREET LIGHT TECHNICIAN", "F", "F", 0, null, null),
+        new BookNames("SUB TECH", "SUBSTATION TECHNICIAN", "F", "F", 0, null, null),
+        new BookNames("TO", "TRUCK OPERATORS", "F", "F", 0, null, null),
+        new BookNames("TRANS LINEMAN", "TRANSMISSION LINEMAN", "F", "F", 0, null, null),
+        new BookNames("TRANSMISSION TECH", "TRANSMISSION TECHNICIAN", "F", "F", 0, null, null),
+        new BookNames("URD OPERATOR", "URD OPERATOR", "F", "F", 0, null, null),
+        new BookNames("URD TECH", "UNDERGROUND TECHNICIAN", "F", "F", 0, null, null),
+        new BookNames("WELDER", "WELDER", "F", "F", 0, null, null)]);
+
+		// bidding support
+		self.biddingEnabled = ko.observable(true);
+		self.numericBidding = ko.observable(false);
+		self.bidAsDayBook = ko.observable(false);
+		self.booleanBidding = ko.observable(false);
+		self.serverTime = moment("2026-07-22 16:50:21.525+00:00");			
+		self.bidOpenTime = moment("2026-07-22 19:00:00.000+00:00");
+		self.bidCloseTime = moment(new Date()).add(15, 'm');
+		self.viewOpenTime = moment("2026-07-23 14:30:00.000+00:00");
+		self.biddingOpen = ko.observable(false);
+		self.viewingOpen = ko.observable(true);
+		self.asOf = ko.observable("12:50:21 PM Eastern Daylight Time");
+		self.biddingOpensAt = ko.observable();
+		self.biddingClosesAt = ko.observable();
+		self.viewingOpensAt = ko.observable();
+		self.viewingClosesAt = ko.observable();
+		self.openTime = ko.observable("Wednesday, 03:00:00 PM Eastern Daylight Time");
+		self.closeTime = ko.observable("Thursday at 07:30:00 AM Eastern Daylight Time");
+		self.viewTime = ko.observable("Thursday, 10:30:00 AM Eastern Daylight Time");
+		self.stale = ko.observable(false);
+		self.showShortCall = ko.observable(true);
+		self.showStrike = ko.observable(false);
+		self.showEarlierBids = ko.observable(false);
+		self.bidOrView = ko.pureComputed(function() { return self.biddingEnabled() ? 'Bidding' : 'Viewing'; });
+		self.dayBookTerminology = ko.observable("I'm available for work");
+		self.availabilityDate = ko.observable("7/23/2026");
+		self.dayBookSigned = ko.observable(false);
+		self.memberCanSignDayBook = ko.observable(false);
+		self.dayBookMessage = ko.observable("Bidding is no longer open");
+		self.lastReloadInterval = new Date;
+
+		self.tick = function() {
+/*			if ((self.biddingOpen() == false) && moment().isAfter(self.bidOpenTime))
+			{
+				location.reload(true);  // bidding is now open, reload the page
+			} else if ((self.biddingOpen() == true) && moment().isAfter(self.bidCloseTime)) {
+				location.reload(true);  // bidding is now closed, reload the page
+			} else {
+	 			self.asOf(self.serverTime.format("h:mm A"));
+*/				self.biddingOpensAt(self.openTime() + " and remains open until " + self.closeTime()); 
+				self.biddingClosesAt(self.closeTime() + " and will reopen " + self.openTime());
+				self.viewingOpensAt(self.viewTime());
+				self.viewingClosesAt(self.closeTime() + " and will reopen " + self.viewTime());
+				self.stale(self.bidCloseTime.isBefore(new Date()));
+//				self.openTime(self.bidOpenTime.format("h:mm A"));
+//				self.closeTime(self.bidCloseTime.format("h:mm A"));
+//			}
+		};
+
+    	setInterval(self.tick, 10000);
+		
+		// lookup lists
+        self.registeredBooks = ko.observableArray([
+
+		]);
+		
+		self.employers = ko.observableArray(["FAIRWAY ELECTRIC", "HENKELS & MCCOY", "INCEPTION ENERGY SOLUTIONS", "PIERCE POWERLINE", "SERVICE ELECTRIC", "UTILITY SUPPORT SERVICES"]);
+		
+		self.cities = ko.observableArray(["ATHENS, GA", "ATLANTA, GA", "AUGUSTA, GA", "BRUNSWICK/SAVANNAH, GA", "COLUMBUS, GA", "FAYETTEVILLE, GA", "LAWRENCEVILLE, GA", "MACON, GA", "SAVANNAH, GA", "SPARTA, GA", "Statewide, GA"]);
+		
+		self.worksites = ko.observableArray(["Athens", "Atlanta", "AUGUSTA", "BRUNSWICK/SAVANNAH", "Columbus", "Lawrenceville", "Savannah", "sparta", "State Wide", "Statewide"]);
+		
+		self.regions = ko.observableArray([]);
+		
+		// filtering support
+		self.selectedBook = ko.observable();
+		
+		self.selectedJobClass = ko.observable();
+		
+		self.selectedEmployer = ko.observable();
+		
+		self.selectedCity = ko.observable();
+		
+		self.selectedWorksite = ko.observable();
+		
+		self.selectedRegion = ko.observable();
+		
+		self.clearFilter = function() {
+			self.selectedBook(null);
+			self.selectedJobClass(null);
+			self.selectedEmployer(null);
+			self.selectedCity(null);
+			self.selectedWorksite(null);
+			self.selectedRegion(null);
+		}
+		
+		self.hasFilter = ko.computed(function() {
+			return self.selectedBook() != null || 
+			       self.selectedJobClass() != null || 
+				   self.selectedEmployer() != null || 
+				   self.selectedCity() != null || 
+				   self.selectedWorksite() != null ||
+				   self.selectedRegion() != null;
+		});
+		
+		self.filteredJobs = ko.computed(function() {
+            return ko.utils.arrayFilter(self.openJobs(), function(openJob) {
+                return ((self.selectedBook() == null) || (openJob.BOOK_NAME() == self.selectedBook().BOOK_NAME())) && 
+				       ((self.selectedJobClass() == null) || (openJob.JOB_CLASS_DESCRIPTION() == self.selectedJobClass().JOB_CLASS_DESCRIPTION())) && 
+				       ((openJob.EMPLOYER_NAME() == self.selectedEmployer()) || (self.selectedEmployer() == null)) && 
+				       ((openJob.CITY() == self.selectedCity()) || (self.selectedCity() == null)) && 
+					   ((openJob.WORKSITE_DESCRIPTION() == self.selectedWorksite()) || (self.selectedWorksite() == null)) &&
+					   ((openJob.REGION_CODE() == self.selectedRegion()) || (self.selectedRegion() == null))
+            });
+        });
+		
+		self.jobBooks = ko.computed(function() {
+			var distinctBooks = [];
+			return ko.utils.arrayFilter(self.openJobs(), function(openJob) {
+				var bookName = openJob.BOOK_NAME();
+				var bookIndex = distinctBooks.indexOf(bookName);
+				if (bookIndex == -1) {
+					distinctBooks.push(bookName);
+					return true;
+				} else {
+					return false;
+				}
+			});
+		});
+		
+		self.jobClasses = ko.computed(function() {
+			var distinctClasses = [];
+			return ko.utils.arrayFilter(self.openJobs(), function(openJob) {
+				var className = openJob.JOB_CLASS_DESCRIPTION();
+				var classIndex = distinctClasses.indexOf(className);
+				if (classIndex == -1) {
+					distinctClasses.push(className);
+					return true;
+				} else {
+					return false;
+				}
+			});
+		});
+		
+		self.jobsAvailable = ko.computed(function() {
+			if (!self.biddingOpen()) {
+				return false;
+			}
+			for (var i = 0; i <self.openJobs().length; i++) {
+				if ((self.openJobs()[i].AVAILABLE() == 'T') && (self.openJobs()[i].WEB_BID_ENABLED() == 'T')) {
+					return true;
+				}
+			}
+			return false;
+		});
+        
+		self.addBidNumbers = function (numJobs) {
+			// populate bid numbers
+			var availCount = 1;
+			for (var i = 0; i <numJobs; i++) {
+				if (self.openJobs()[i].AVAILABLE() == 'T') {
+					self.bidNumbers().push(new BidNumber(self, availCount++));
+				}
+			}
+		}
+		
+        self.optionsAfterRender = function(option, bidNumber) {
+			if (typeof(bidNumber) == 'undefined') {
+				return;
+			}
+			var disable = bidNumber;
+            ko.applyBindingsToNode(option, {disable: bidNumber.disable }, bidNumber);
+		}
+		// expand/colapse support
+        self.toggleDetails = function(openJob) {
+            if (openJob.showDetails() == true) {
+                openJob.showDetails(false);
+            } else {
+                openJob.showDetails(true);
+            }
+        }
+        
+		self.expandAll = function() {
+			for (var i = 0; i <self.openJobs().length; i++) {
+				self.openJobs()[i].showDetails(true);
+			}
+		}
+		
+		self.colapseAll = function() {
+			for (var i = 0; i <self.openJobs().length; i++) {
+				self.openJobs()[i].showDetails(false);
+			}
+		}
+		
+		// sorting support
+        self.sortKey = ko.observable('');
+		self.sortDirection = ko.observable(1);
+
+		self.sort = function () {
+			switch(self.sortKey()) {
+				case 'bid'  :
+				    self.openJobs.sort(function(a, b) {
+					    var p1 = a.PRIORITY() ? a.PRIORITY() : 9999;
+					    var p2 = b.PRIORITY() ? b.PRIORITY() : 9999;
+					    return (p1 == p2 ? 0 : (p1 <p2 ? -1 : 1))
+					});
+					break;
+				case 'book' :
+					self.openJobs.sort(function(a, b) { 
+					    var c1 = a.BOOK_NAME() ? a.BOOK_NAME() : "";
+						var c2 = b.BOOK_NAME() ? b.BOOK_NAME() : "";
+					    return (c1 == c2 ? 0 : (c1 <c2 ? -1 : 1)) 
+					});
+					break;
+				case 'employer' :
+					self.openJobs.sort(function(a, b) { 
+						var e1 = a.EMPLOYER_NAME() ? a.EMPLOYER_NAME() : "";
+						var e2 = b.EMPLOYER_NAME() ? b.EMPLOYER_NAME() : "";
+						return (e1 == e2 ? 0 : (e1 <e2 ? -1 : 1)) 
+					});
+					break;
+				case 'city' :
+					self.openJobs.sort(function(a, b) { 
+					    var c1 = a.CITY() ? a.CITY() : "";
+						var c2 = b.CITY() ? b.CITY() : "";
+					    return (c1 == c2 ? 0 : (c1 <c2 ? -1 : 1)) 
+					});
+					break;
+				case 'start_date' :
+					self.openJobs.sort(function(a, b) { 
+					    var d1 = moment(a.START_DATE());
+					    var d2 = moment(b.START_DATE());
+						return (d1 == d2 ? 0 : (d1 <d2 ? -1 : 1)) 
+					});
+				    break;
+			}
+		}
+		
+		self.sortToggle = function(column) {
+			if (column == self.sortKey())
+			{
+				self.sortDirection(-1 * self.sortDirection());
+			} else {
+				self.sortKey(column);
+				self.sortDirection(1);
+			}
+			self.sort();
+			if (self.sortDirection() == -1) {
+				self.openJobs.reverse();
+			}
+		}
+		
+		self.jobIdsByBook = function(bookName) {
+		  var jobIds = [];
+		  for (var i = 0; i <self.openJobs().length; i++) {
+			if ((self.openJobs()[i].BOOK_NAME() == bookName) && (self.openJobs()[i].PRIORITY())) {
+			  var bid = new Object();
+			  bid.JOB_REQUEST_TABLE_ID = self.openJobs()[i].JOB_REQUEST_TABLE_ID();
+			  bid.PRIORITY = self.openJobs()[i].PRIORITY();
+			  jobIds.push(bid);
+			}
+		  }
+		  return jobIds;
+		}
+		
+		self.selectedCount = function() {
+			var count = 0;
+			for (var i = 0; i <self.openJobs().length; i++) {
+				if (self.openJobs()[i].PRIORITY()) {
+					count++;
+				}
+			}
+			return count;
+		}
+		
+		self.confirmUpdateCachedJobs = function () {
+			formUtilityViewModel.ajaxMessage("");
+			formUtilityViewModel.showConfirm('Are you sure you want to update the job cache?', self.updateCachedJobs, null); 
+		}
+		
+		self.updateCachedJobs = function () {
+			$.ajax({
+				url: './updatecachedjobs'			
+			}).done(function(data) { 
+				ajaxindicatorstop();
+				const res = $.parseJSON(data);
+				formUtilityViewModel.showMessage(res.message);					
+			});		
+		}
+		
+		self.setReloadIntervals = function () {
+			if (new Date() <moment(self.lastReloadInterval).add(50,'s')) {
+				if (self.cachingEnabled()) {
+					window.setInterval(
+						function () {
+							var date = new Date();
+							if ((date.getMinutes() % 15) == 0) {
+								self.lastReloadInterval = new Date();
+								self.reloadOnUpdatedJobCache();
+							}
+						}, 
+						60000 // 60 seconds
+					);
+				}
+			}
+		}
+
+		self.reloadOnUpdatedJobCache = function () {
+			$.ajax({
+				url: './lastjobcachetime'
+			}).done(function(data) {
+				ajaxindicatorstop();
+				const res = $.parseJSON(data);
+				if (res.lastJobCacheTime > self.lastCacheTime()) {
+					location.reload();
+				}
+			});
+		}
+		
+		self.confirmSave = function() {
+			if (self.bidAsDayBook()) {
+				if (self.dayBookSigned()) {
+					formUtilityViewModel.ajaxMessage("");
+					formUtilityViewModel.showConfirm('If you retract your availability for work on ' + self.availabilityDate() + ' <span style="color: red">you will not be eligible for dispatch.</span> Do you want to continue?', function() { ko.saveChanges(self); }, null);
+				} else {
+				  ko.saveChanges(self);	
+				}
+			} else if (self.selectedCount() == 0) {
+				var warningMessage = self.registeredBooks().length == 1 ? 
+				                     'You have not selected any jobs, therefore no bids will be entered for ' + self.registeredBooks()[0].BOOK_NAME() + '.  <span style="color: red">Warning:  All previous job bids will be cleared!</span> Do you want to continue?' :
+									 'You have not selected any jobs, therefore no bids will be entered.  <span style="color: red">Warning:  All previous job bids will be cleared!</span> Do you want to continue?'
+				formUtilityViewModel.ajaxMessage("");
+				formUtilityViewModel.showConfirm(warningMessage, function() { ko.saveChanges(self); }, null);
+			} else {
+				ko.saveChanges(self);
+			}
+		}
+
+		self.beforeSave = function() {
+			// bid as daybook uses JSON when posting
+			formUtilityViewModel.jsonContent(self.bidAsDayBook());
+		}
+
+		self.afterSave = function(returnedData) {
+			if (self.bidAsDayBook()) {
+				self.dayBookSigned(returnedData.dayBookSigned);
+			}
+		}
+	
+		self.getPostData = function(postData) {
+			if (self.bidAsDayBook()) {
+				postData.retractBid = self.dayBookSigned();
+			} else {
+				for (var i = 0; i <self.registeredBooks().length; i++) {
+					var bookName = self.registeredBooks()[i].BOOK_NAME();
+					var jobIds = self.jobIdsByBook(bookName);
+					var bids = new Object();
+					bids.BOOK_NAME = bookName;
+					bids.BIDS = jobIds;
+					postData.append('BOOK_' + i, ko.toJSON(bids));
+				}
+			}
+		}
+		
+
+	}
+	
+    console.log("Creating viewModel");
+    var viewModel = new ViewModel();
+	viewModel.addBidNumbers(viewModel.openJobs().length);
+	viewModel.setReloadIntervals();
+	viewModel.tick(); // update display
+/*	if (viewModel.registeredBooks().length == 1) {
+		viewModel.selectedBook(viewModel.registeredBooks()[0]);
+	}
+*/    console.log("viewModel created");
+</script> 
+ 
+        </div>
+      </div>
+    </div>
+<div id="alerts">
+    <!-- alert dialog -->
+    <div id="alertModal" class="medium reveal-modal" data-reveal>
+      <h4><span data-bind="html: alertCaption"></span></h4>
+      <p data-bind="html: ajaxMessage"></p>
+      <a class="close-reveal-modal" onclick="$('#alertModal').foundation('reveal', 'close'); formUtilityViewModel.showMessageCallback();">&#215;</a>
+      <p><a id="okButton" class="button radius" onclick="$('#alertModal').foundation('reveal', 'close'); formUtilityViewModel.showMessageCallback();">OK</a></p>
+    </div>
+  
+    <!-- confirm dialog -->
+    <div id="confirmModal" class="medium reveal-modal" data-reveal>
+      <h4><span data-bind="html: alertCaption"></span></h4>
+      <p data-bind="html: ajaxMessage"></p>
+      <a class="close-reveal-modal">&#215;</a>
+      <p><a class="button radius" onclick="$('#confirmModal').foundation('reveal', 'close'); formUtilityViewModel.confirmModalYesCallback();">Yes</a> <a class="button radius" onclick="$('#confirmModal').foundation('reveal', 'close'); formUtilityViewModel.confirmModalNoCallback();">No</a></p>
+    </div>
+  
+    <!-- relogin dialog -->
+    <div id="reloginDialog" class="medium reveal-modal" data-reveal>
+      <h4><span data-bind="text: alertCaption"></span></h4>
+      <p>Please enter your user name and password to re-establish your connection.</p>
+      <a class="close-reveal-modal">&#215;</a>
+      <form id="reloginForm" method="post" action="./login" onsubmit="return false;" data-abide>
+        <div class="name-field">
+          <label>User Name <small>required</small>
+            <input type="text" id="reloginUsername" name="username" placeholder="Enter you user name..." required>
+            <small class="error">A User Name is required.</small> </label>
+        </div>
+        <div class="password-field">
+          <label>Password <small>required</small>
+            <input type="password" id="reloginPassword" name="password" placeholder="Enter your password..." required>
+            <small class="error">A Password is required.</small> </label>
+        </div>
+        <p> <a class="button radius" onclick="$('#reloginDialog').foundation('reveal', 'close'); ko.saveChanges(viewModel);">OK</a> <a class="button radius" onclick="$('#reloginDialog').foundation('reveal', 'close');">Cancel</a> </p>
+      </form>
+    </div>
+
+    <!-- custom dialogs -->
+    
+  </div>
+  <!-- end id="alerts" -->
+  
+  <!-- ajax time waster -->
+  <div id="resultLoading" style="display:none">
+		<div>
+            <img style="height: 6em; width: 6em;" src="../css/generic/images/wsc_logo_animated.svg">
+            <div>Please Wait...</div>
+		</div>
+		<div class="bg"></div>
+</div>
+<script type="text/javascript">
+    try {
+        window.onbeforeunload = function () {
+               if (typeof(viewModel.modified) == "function" && viewModel.modified() == true) {
+                   return "Changes have not been saved. Do you wish to leave the page?";
+            }
+        }
+    
+        // global ajax busy indicator
+        $(document).ajaxStart(function () {
+            //show ajax indicator
+            ajaxindicatorstart('Please wait...');
+        }).ajaxStop(function () {
+            //hide ajax indicator
+            ajaxindicatorstop();
+        });
+    
+        window.addEventListener("beforeunload", function (event) {
+    //		console.log('Requesting new page...');
+    //		ajaxindicatorstart('Please wait...');
+        });
+    
+        window.addEventListener("unload", function (event) {
+            console.log('Unloading page...');
+            ajaxindicatorstop();
+        });
+    
+        console.log(ko.toJSON(formUtilityViewModel));
+        ko.applyBindings(formUtilityViewModel, document.getElementById('alerts'));
+    
+        console.log('test a');
+        console.log('test b');
+        console.log('viewModel is ' + typeof(viewModel));
+        if (typeof(viewModel) == "undefined")
+        {
+            var viewModel = new Object();
+        }
+        // console.log(ko.toJSON(viewModel));
+    
+        ko.applyBindings(viewModel, document.getElementById('mainContent'));
+    
+        $(document).foundation({
+            abide : {
+                patterns: {card : /^(?:4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14})$/}
+            },
+            offcanvas : {
+                open_method: 'overlap',
+                close_on_click: true
+            }
+        });
+    
+        // This function should be bound to the click binding of masked input boxes.
+        // This will help keep the user from advancing the cursor into the mask, instead it will keep the cursor at the end of the data
+        // or at least within the data entered.
+        checkCursor = function (e) {
+            var i = e.value.indexOf("_");
+            if (i != -1 && e.selectionStart > i ) {
+                console.log('selection out of bounds');
+                e.selectionStart = e.selectionEnd = i;
+                console.log('selection fixed');
+            } else {
+                console.log('selection OK');
+            }
+        }
+    
+    
+        $("#postalCode").mask("S0S 0S0").click(function(event) { checkCursor(event.target); });
+        $(".postalCode").mask("S0S 0S0").click(function(event) { checkCursor(event.target); });
+        $(".zipcode").mask("00000?-9999").click(function(event) { checkCursor(event.target); });
+        $(".zip").mask("00000").click(function(event) { checkCursor(event.target); });
+        $(".date").mask("00/00/0000").click(function(event) { checkCursor(event.target); });
+        $(".phone").mask("(000) 000-0000", { placeholder : "(___) ___-____"}).click(function(event) { checkCursor(event.target); });
+        $(".phone2").mask("000 000-0000").click(function(event) { checkCursor(event.target); });
+        $(".ssn").mask("000-00-0000", { placeholder : "___-__-____"}).click(function(event) { checkCursor(event.target); });
+        $(".ssnlast4").mask("****-**-0000", { placeholder : "***-**-____"}).click(function(event) { checkCursor(event.target); });;
+        $(".sinlast3").mask("***-***-000", { placeholder : "***-***-___"}).click(function(event) { checkCursor(event.target); });;
+        $(".sin").mask("000-000-000", { placeholder : "___-___-___"}).click(function(event) { checkCursor(event.target); });
+        $(".credit_card").mask("0000000000000999").click(function(event) { checkCursor(event.target); });
+        $(".cvc").mask("0009").click(function(event) { checkCursor(event.target); });
+        $(".expiration").mask("00/00").click(function(event) { checkCursor(event.target); });
+        $(".localCode").mask("0999").click(function(event) { checkCursor(event.target); });
+        if (typeof(formUtilityViewModel.autoSave() == 'function') && (formUtilityViewModel.autoSave() == true)) {
+            $("#dataForm").on('valid.fndtn.abide', function(e) { ko.saveChanges(viewModel); });
+        }
+        $("#dataForm").on('invalid.fndtn.abide', function() { console.log('invalid.fndtn.abide'); });
+        console.log('test d');
+        if (typeof(viewModel.reset) == "function") {
+            viewModel.reset();
+        }
+        // fix the off canvas menu for short pages
+        $(window).on("load resize", function(){
+          var height = $(this).height();
+          var topHeight = $("#smallTopBar").height();
+          var topTop = $("#smallTopBar").position().top;
+          $('.left-off-canvas-menu').height(height - topHeight - topTop);
+        });
+    } catch (err) {
+        alert(err.message);
+    }
+    
+    $(document).ready( function(){
+        $('#mainContent').toggleClass("invisible visible");
+    });
+    
+    </script>
+    
+</body>
+</html>

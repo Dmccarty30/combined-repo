@@ -1,0 +1,22 @@
+{
+  "localNumber": 9,
+  "source_url": "https://www.ibew9.org/",
+  "fetch_url": "https://www.ibew9.org/",
+  "fetched_at": "2026-07-22T12:50:47-04:00",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.ibew9.org/",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 40260,
+  "sha256": "555fb5205df14f026d16090d0facc1cff319c3843f754c6b9efbe8eb2af14491",
+  "error": null,
+  "elapsed_ms": 590,
+  "auth_signals": [
+    "login",
+    "member login",
+    "password",
+    "please log in",
+    "username"
+  ],
+  "ua": "IBEWJobBoardBot/1.0 (+gold-freeze; research; contact: tramp-workbook)"
+}

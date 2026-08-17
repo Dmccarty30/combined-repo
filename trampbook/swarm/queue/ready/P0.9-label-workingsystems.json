@@ -1,0 +1,34 @@
+{
+  "task_id": "P0.9-label-workingsystems",
+  "type": "gold_label",
+  "priority": "P0",
+  "gate": "G_gold_ready",
+  "depends_on": [
+    "P0.11"
+  ],
+  "inputs": {
+    "locals": [
+      77,
+      80,
+      84,
+      400
+    ],
+    "mode": "frozen_html",
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5",
+    "adapter_hint": "workingsystems"
+  },
+  "outputs_expected": [
+    "eval/gold/labels/77.jsonl",
+    "eval/gold/labels/80.jsonl",
+    "eval/gold/labels/84.jsonl",
+    "eval/gold/labels/400.jsonl"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Gold Curator",
+  "timebox_min": 90,
+  "parallelizable": true,
+  "objective": "Draft gold labels for WorkingSystems boards from frozen HTML.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

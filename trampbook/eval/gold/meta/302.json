@@ -1,0 +1,12 @@
+{
+  "localNumber": 302,
+  "fetch_url": "https://www.ibewlu302.com/dispatch/",
+  "fetched_at": "2026-07-22T13:32:50-04:00",
+  "ok": true,
+  "status": 200,
+  "bytes": 176509,
+  "ms": 2418,
+  "sha256": "5ff15fa3e9b801da892c732c5cb0a0b7b4bf7e08e65182e0dbba88b71e6f4ad2",
+  "ssl_insecure": false,
+  "error": null
+}

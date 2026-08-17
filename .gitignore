@@ -1,0 +1,157 @@
+# ============================================
+# Combined .gitignore — Node + Flutter/Dart
+# ============================================
+
+# === Environment & Secrets ===
+.env
+.env.*
+*.pem
+*.key
+*.keystore
+credentials*
+secrets*
+.mcp.json
+.mcp.json.backup
+.API_KEY_ROTATION_REQUIRED
+
+# === Node / JavaScript ===
+**/node_modules/
+.pnpm-store/
+package-lock.json
+pnpm-lock.yaml
+.npm
+.eslintcache
+*.tsbuildinfo
+jspm_packages/
+
+# === Build Outputs ===
+dist/
+build/
+*.dist
+.next/
+.nuxt/
+.out/
+.storybook-out/
+.cache/
+.parcel-cache/
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# === Flutter / Dart ===
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+app.*.symbols
+app.*.map.json
+/Journeyman-Jobs/android/app/debug
+/Journeyman-Jobs/android/app/profile
+/Journeyman-Jobs/android/app/release
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# === Database Files ===
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+
+# === IDE / Editor ===
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+*.swp
+*.swo
+*~
+
+# === OS Files ===
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# === Logs ===
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# === Runtime ===
+pids/
+*.pid
+*.seed
+*.pid.lock
+*.bak
+tmp/
+temp/
+.tmp.driveupload/
+
+# === Coverage / Testing ===
+coverage/
+*.lcov
+.nyc_output/
+
+# === Agent / AI Tooling ===
+.agent/
+.claude/
+.codegraph/
+.memory
+.swarm/
+.hive-mind/
+.claude-flow/
+.hermes/
+.manus/
+__manus__/
+claude-flow.config.json
+claude-flow
+hive-mind-prompt-*.txt
+memory/
+coordination/
+.webdev/
+.project-config.json
+
+# === Misc ===
+*.class
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+*.tgz
+.yarn-integrity
+.node_repl_history
+
+# === Script intermediates (trampbook) ===
+trampbook/scripts/**/__pycache__/
+trampbook/scripts/enrichment/bulk_raw/
+trampbook/scripts/enrichment/parent_raw/
+trampbook/scripts/enrichment/extracts/
+trampbook/scripts/enrichment/data/
+trampbook/scripts/enrichment/*.backup.*.json
+trampbook/scripts/enrichment/*_audit.json
+trampbook/scripts/enrichment/*_summary.json

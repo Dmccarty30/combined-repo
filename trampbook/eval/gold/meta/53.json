@@ -1,0 +1,12 @@
+{
+  "localNumber": 53,
+  "fetch_url": "https://members.ibewlocal53.org/workeropenjobs?contentonly=T",
+  "fetched_at": "2026-07-22T13:32:38-04:00",
+  "ok": true,
+  "status": 200,
+  "bytes": 76106,
+  "ms": 1174,
+  "sha256": "29e60478ed042982f853484342cbc9b865c5910084866276bc8454ff77785a32",
+  "ssl_insecure": false,
+  "error": null
+}

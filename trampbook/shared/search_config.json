@@ -1,0 +1,192 @@
+{
+  "schema_version": "1.0",
+  "description": "Tavily search query templates and domain filters for discovering missing IBEW local data. Consumed by t_a4fc5f2c (Tavily search script).",
+  "domain_filters": {
+    "official_domains": [
+      "ibew.org",
+      "ibewlocal*.org",
+      "local*ibew.org",
+      "ibew*.org",
+      "ibew*.com",
+      "ibew*.net"
+    ],
+    "priority_include_domains": [
+      "ibew.org",
+      "ibewlocal1.org",
+      "working systems.com",
+      "unionactive.com",
+      "unionservices.com"
+    ],
+    "exclude_domains": [
+      "facebook.com",
+      "twitter.com",
+      "x.com",
+      "instagram.com",
+      "tiktok.com",
+      "youtube.com",
+      "pinterest.com",
+      "linkedin.com",
+      "indeed.com",
+      "glassdoor.com",
+      "ziprecruiter.com",
+      "simplyhired.com",
+      "careerbuilder.com",
+      "monster.com",
+      "craigslist.org",
+      "amazon.com",
+      "ebay.com",
+      "reddit.com",
+      "wikipedia.org",
+      "yelp.com",
+      "bbb.org",
+      "opencorporates.com",
+      "dnb.com"
+    ],
+    "exclude_patterns": [
+      "*.pdf",
+      "*/wp-admin/*",
+      "*/wp-login*",
+      "*login*",
+      "*sign-in*",
+      "*members-only*",
+      "*member-area*",
+      "*about*",
+      "*contact*"
+    ]
+  },
+  "query_templates": [
+    {
+      "label": "Official Website Discovery",
+      "target_fields": ["website"],
+      "template": "IBEW Local {localNumber} {city} {state} official website",
+      "depth": "advanced",
+      "max_results": 5,
+      "include_domains": [],
+      "exclude_domains": ["facebook.com", "twitter.com", "indeed.com", "glassdoor.com"],
+      "priority": 1
+    },
+    {
+      "label": "Job Board Discovery",
+      "target_fields": ["jobBoard"],
+      "template": "IBEW Local {localNumber} {city} {state} job board job calls open positions",
+      "depth": "advanced",
+      "max_results": 8,
+      "include_domains": [],
+      "exclude_domains": ["facebook.com", "twitter.com", "indeed.com", "glassdoor.com", "linkedin.com"],
+      "priority": 1
+    },
+    {
+      "label": "Contact Info - Phone/Email/Address",
+      "target_fields": ["phone", "email", "address"],
+      "template": "IBEW Local {localNumber} {city} {state} union hall address phone contact",
+      "depth": "advanced",
+      "max_results": 5,
+      "include_domains": [],
+      "exclude_domains": ["facebook.com", "twitter.com"],
+      "priority": 1
+    },
+    {
+      "label": "Book Signing Requirements",
+      "target_fields": ["bookSignReq", "signBook2"],
+      "template": "IBEW Local {localNumber} {city} {state} book signing traveler out of work referral",
+      "depth": "advanced",
+      "max_results": 5,
+      "include_domains": [],
+      "exclude_domains": [],
+      "priority": 2
+    },
+    {
+      "label": "Resignation Dates and Procedure",
+      "target_fields": ["resignDates", "resignProcedure"],
+      "template": "IBEW Local {localNumber} {city} {state} resign book dates procedure withdrawal",
+      "depth": "advanced",
+      "max_results": 5,
+      "include_domains": [],
+      "exclude_domains": [],
+      "priority": 2
+    },
+    {
+      "label": "Referral Policies",
+      "target_fields": ["referralPolicies"],
+      "template": "IBEW Local {localNumber} {city} {state} dispatch referral policy rules procedures",
+      "depth": "advanced",
+      "max_results": 5,
+      "include_domains": [],
+      "exclude_domains": [],
+      "priority": 2
+    },
+    {
+      "label": "Job Line Phone",
+      "target_fields": ["jobLine"],
+      "template": "IBEW Local {localNumber} {city} {state} job line phone number recording",
+      "depth": "basic",
+      "max_results": 3,
+      "include_domains": [],
+      "exclude_domains": ["facebook.com", "twitter.com"],
+      "priority": 2
+    },
+    {
+      "label": "Dispatch Info",
+      "target_fields": ["dispatchInfo"],
+      "template": "IBEW Local {localNumber} {city} {state} dispatch hall opening referral hall",
+      "depth": "advanced",
+      "max_results": 5,
+      "include_domains": [],
+      "exclude_domains": [],
+      "priority": 3
+    },
+    {
+      "label": "Outside Agreements",
+      "target_fields": ["outsideAgreements"],
+      "template": "IBEW Local {localNumber} {city} {state} outside agreement reciprocal contractor list",
+      "depth": "advanced",
+      "max_results": 3,
+      "include_domains": [],
+      "exclude_domains": [],
+      "priority": 3
+    },
+    {
+      "label": "Hall Name and Classifications",
+      "target_fields": ["unionHallName", "classifications"],
+      "template": "IBEW Local {localNumber} {city} {state} local union hall name trades classifications",
+      "depth": "basic",
+      "max_results": 3,
+      "include_domains": [],
+      "exclude_domains": [],
+      "priority": 3
+    },
+    {
+      "label": "Site-Specific Deep Search (when website known)",
+      "target_fields": ["bookSignReq", "signBook2", "resignDates", "resignProcedure", "referralPolicies", "jobBoard", "outsideAgreements"],
+      "template": "site:{website} referral OR books OR resign OR dispatch OR job calls OR outside agreement",
+      "depth": "advanced",
+      "max_results": 10,
+      "include_domains": [],
+      "exclude_domains": [],
+      "priority": 1,
+      "requires_website": true
+    }
+  ],
+  "execution_order": {
+    "description": "Queries run in priority order. Tier-1 locals (all critical fields missing) get priority-1 queries first. Tier-2 locals (some critical fields present) get priority-2 after tier-1 batch completes.",
+    "batch_size": 10,
+    "rate_limit_delay_ms": 2000,
+    "max_concurrent_queries": 1
+  },
+  "result_scoring": {
+    "official_domain_boost": 3.0,
+    "ibew_org_boost": 2.0,
+    "snippet_keyword_weights": {
+      "local": 1.5,
+      "ibew": 1.5,
+      "hall": 1.2,
+      "referral": 1.3,
+      "book sign": 1.4,
+      "dispatch": 1.3,
+      "job board": 1.4,
+      "job calls": 1.4,
+      "resign": 1.3
+    },
+    "min_score_threshold": 0.3
+  }
+}

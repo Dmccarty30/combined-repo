@@ -1,0 +1,575 @@
+<!doctype html>
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/>
+<title>IBEW Local 80</title>
+<link rel="icon" href="../css/IBEW/generic/images/icon.png" type="image/png" sizes="16x16">
+<link rel="stylesheet" href="../css/common/font-awesome.css?build=44457">
+<link rel="stylesheet" href="../css/generic/fonts.css?build=44457">
+<link rel="stylesheet" href="../css/generic/app.css?build=44457">
+<link rel="stylesheet" href="../css/generic/tweaks.css?build=44457">
+<link rel="stylesheet" href="../css/generic/print.css?build=44457">
+<link rel="stylesheet" href="../css/generic/ui.css?build=44457">
+<link rel="stylesheet" href="../css/common/foundation-tweaks.css?build=44457">
+<link rel="stylesheet" href="../css/common/foundation-datepicker.css?build=44457">
+<link rel="stylesheet" href="../css/common/foundation-fonts/foundation-icons.css?build=44457">
+<link rel="stylesheet" href="../css/common/vue-datepicker.min.css?build=44457">
+<link rel="stylesheet" href="../css/common/vue-tweaks.css?build=44457">
+
+<script type="text/javascript">
+
+	/* for ie 8 & possibly earlier */
+	/* console.log blows up if the F12 console isn't showing */
+	if (typeof console === "undefined") {
+		var console = { log: function (logMsg) {} };
+	}
+
+</script>
+<script type="text/javascript" src="../js/common/wsi/wsiClientLog.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/modernizr.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/jquery.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/jquery.dpassword.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/jquery.mask.min.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/knockout-3.4.0.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/knockout.dirtyflag.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/moment.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/wsi/wsiAjaxBusy.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/wsi/wsiKnockoutBindings.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/foundation.min.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/foundation-datepicker.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/wsi/wsiKnockoutFoundationBindings.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/wsi/wsiKnockoutForms.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/knockout-mapping-2.4.1.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/vuesignaturepad.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/localforage.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/polyfill.min.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/url-search-params.js?build=44457"></script>
+<script type="text/javascript" src="../js/common/vendor/js.cookie.min.js?build=44457"></script>
+
+<script type="text/javascript">
+	formUtilityViewModel.sid("");
+
+</script>
+
+
+
+<script src="../js/common/vendor/js.cookie.min.js"></script>
+<script>    
+    var handleIEMessage = function() {
+        var usingIE = window.navigator.userAgent.match(/(MSIE|Trident)/); //check if using IE. Returns non-empty array if using IE
+        var IECookie = Cookies.get('IE_MESSAGE'); //check if IE cookie is set. Returns boolean
+        if (usingIE && !IECookie) {
+            Cookies.set('IE_MESSAGE', true, {expires: 7 }); //set cookie if using IE and cookie isn't set
+            showMessage(); //show message
+        }
+    };
+    var showMessage = function() {
+        var title = "<h1>Internet Explorer Detected</h1>";
+        var chromeLink = "<a style='color: blue;' href=\"https://www.google.com/chrome/\">Google Chrome</a>, ";
+        var edgeLink = "<a style='color: blue;' href=\"https://www.microsoft.com/en-us/edge\">Microsoft Edge</a>, ";
+        var fireFoxLink = "<a style='color: blue;' href=\"https://www.mozilla.org/en-US/firefox/\">Firefox</a>, ";
+        var caption = "<p>This browser (Internet Explorer) may not be compatible with this website. Please use " + chromeLink + edgeLink + fireFoxLink + "or another modern browser for a better experience.</p>";
+        formUtilityViewModel.showMessageEx(title, caption);
+    }
+    document.addEventListener("DOMContentLoaded", handleIEMessage);
+</script>
+</head>
+<body>
+    <div class="main-section">
+      <div id="mainRow" class="row">
+        <div id="mainContent" class="large-12 columns invisible">
+           
+          <style>
+	.iosImg {
+		width: 50px;
+	}
+	
+	.pwaModal {
+	/*  display: none; /* Hidden by default */
+		position: fixed; /* Stay in place */
+		z-index: 1; /* Sit on top */
+		padding-top: 100px; /* Location of the box */
+		left: 0;
+		top: 0;
+		width: 100%; /* Full width */
+		height: 100%; /* Full height */
+		overflow: auto; /* Enable scroll if needed */
+		background-color: rgb(0,0,0); /* Fallback color */
+		background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+	}
+	
+	/* Modal Content */
+	.pwaModal-content {
+		background-color: white;
+		margin: auto;
+		padding: 20px;
+		border: 1px solid #888;
+		width: 80%;
+	}
+	
+	/* The Close Button */
+	.pwaClose {
+		color: #aaaaaa;
+		float: right;
+		font-size: 28px;
+		font-weight: bold;
+	}
+	
+	.pwaClose:hover,
+	.pwaClose:focus {
+		color: #000;
+		text-decoration: none;
+		cursor: pointer;
+	}
+	tr:nth-child(even) {background: white !important}
+	tr:nth-child(odd) {background: white !important}
+	
+	.passwordToggleWrapper {
+		position: absolute; top: 0; right: 0;
+	}
+
+	.passwordWrapper {
+		position: relative;
+	}
+	</style>
+	
+	<!-- Modal content -->
+	<div id="pwa" class="pwaModal" data-bind="style: { display : promptPwaInstall() ? 'block' : 'none' }">
+		<div class="pwaModal-content">
+			<span class="pwaClose" onclick="viewModel.promptPwaInstall(false);">&times;</span>
+			<h5>IBEW Local 80</h5>
+			<p>You can install this site as an app.</p>  
+			<table width="100%" style="border-width: 0px">
+				<tr>
+					<td><img class="iosImg" src="../css/generic/images/iosshare.png"></img></td>
+					<td>First click the "Share" icon</td>
+				</tr>
+				<tr>
+					<td><img class="iosImg" src="../css/generic/images/iosadd.png"></img></td>
+					<td>Then click "Add to Home Screen" icon</td>
+				</tr>
+				<tr>
+					<td colspan="2"><input id="pwaCheck" type="checkbox" data-bind="checked: dontRemind"/><label for="pwaCheck">Don't ask me again.</label></td>
+				</tr>
+			</table>
+			<p style="margin-bottom: 0px">
+				<a style="margin-bottom: 0px" class="button radius small" onclick="viewModel.hidePwaPrompt();">OK</a>&nbsp;
+			</p>
+		</div>
+	</div>
+	<div id="divLogin">
+  <form id="dataForm" method="post" action="./ajaxlogin" onsubmit="return false;" data-abide>
+    <div class="row">
+      <div class="large-3 medium-2 columns hide-for-small"> &nbsp; </div>
+      <div class="large-6 medium-8 small-12 columns">
+        <br/>
+
+
+        <h5>User Login</h5>
+          <div class="name-field">
+            <label>User Name <small>required</small>
+              <input id="username" type="text" name="username" data-bind="textInput: USER_NAME" placeholder="Enter your User Name..." required>
+              <small class="error">A User Name is required.</small> </label>
+          </div>
+		<div class="password-field">
+			<label class="passwordWrapper">
+				Password <small>required</small>
+				<input id="password" name="password" data-bind="textInput: PASSWORD, attr: { type: PASSWORD_VIEWTYPE }"
+					placeholder="Enter your password..." required>
+				<div data-bind="click: passwordTextToggle" class="passwordToggleWrapper">
+					<i class="fi-eye"></i>
+					<small data-bind="text: PASSWORD_VIEWTOGGLE_MESSAGE"></small>
+				</div>
+				<small class="error">A Password is required.</small>
+			</label>
+		</div>
+		<div class="name-field" style="padding-bottom: 16px; padding-left: 10px;">
+			<label>
+				<input type="checkbox" data-bind="checked: rememberMe" /> Remember Me
+			</label>
+		</div>
+    <script type="text/javascript">
+		console.log('B');
+	</script>
+          <a id="loginButton" class="button radius expand" data-bind="click: saveChanges">Login</a>
+
+<style>
+  .ula {
+    text-decoration: underline;
+  }
+</style>
+
+<div class="panel callout">
+  <style>
+    .appsc {
+        text-align: center;
+    }
+
+    #mobileApps {
+        margin-bottom: 1em;
+    }
+
+    #mobileapps p {
+        margin-top: 1em;
+        font-weight: 600;
+    }
+    .badge {
+        height: 49px;
+    }
+    .hide {
+        display: none;
+    }
+    .apple { 
+        margin-top: 2px;
+    }
+</style>
+<div id="mobileApps" class="hide">
+    <div class="appsc">
+        <a id="googleBadge" class="badge hide" target="_blank" href="https://play.google.com/store/apps/details?id=com.workingsystems.apps.lpmobile&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1">
+            <img class="google" src="../css/generic/images/googlebadge.png" /> 
+        </a>
+        <a id="appleBadge" class="badge hide" target="_blank" href="https://apps.apple.com/us/app/laborpower/id1612891005?itsct=apps_box_badge&amp;itscg=30200">
+            <img class="apple" src="../css/generic/images/applebadge.png" />
+        </a>
+    </div>
+</div>
+<script>
+    const androidBrowser = /Android/i.test(navigator.userAgent);
+    const appleBrowser = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+    const mobileApp = false;
+
+    if (!mobileApp) {
+        document.getElementById('mobileApps').classList.remove('hide');
+        if (!androidBrowser) {
+            document.getElementById('appleBadge').classList.remove('hide');
+        }
+        if (!appleBrowser) {
+            document.getElementById('googleBadge').classList.remove('hide');
+        }
+        if (appleBrowser) {
+            const el = document.getElementById('appleBadge');
+            let url = el.href;
+            url = url.replace('https:','itms-apps:');
+            el.href = url;
+        }
+    }
+</script>
+  <ul>
+    <li>Your username is your Card Number.</li>    
+    <li>Your initial password is your last name and the last 
+      <!-- ko if: false -->
+      <span>3 digits of your SIN.</span>
+      <!-- /ko --> 
+      <!-- ko if: !false -->
+      <span>four digits of your SSN.</span>
+      <!-- /ko --> 
+    </li>
+    
+    <li>You will be required to change your password on your first login.</li>
+  </ul>
+  <!-- ko if: false -->
+    <p>Don't have an account? <a id="newAccount" class="ula" href="./newaccount" onclick="return formUtilityViewModel.checkConnection(event);"">Create one here</a>.</p> 
+  <!-- /ko --> 
+  <p>If you have forgotten your password, you can 
+    <!-- ko if: DEFERRED_RESET -->
+    <a id="resetLink" class="ula" href="./passwordrecovery" onclick="return formUtilityViewModel.checkConnection(event);" >Reset it here</a>.
+    <!-- /ko -->
+    <!-- ko if: !DEFERRED_RESET() -->
+    <a id="resetLink" class="ula" href="./resetpassword" onclick="return formUtilityViewModel.checkConnection(event);" >Reset it here</a>.
+    <!-- /ko -->
+  </p>
+  <p>Passwords are not case sensitive.</p>
+</div>
+
+
+      </div>
+      <div class="large-3 medium-2 columns hide-for-small"> <span>&nbsp;</span></div>
+    </div>
+    <input type="hidden" name="logincode" value="Dl6tAm4gjDurEckzswzLMw9RrgN7I4gzrAT4AIk9%2Fws%3D">
+  </form>
+</div>
+
+<script src="../js/common/vendor/js.cookie.min.js"></script>
+<script>
+	function ViewModel () { 
+    var self = this;
+	    self.USER_NAME = ko.observable("");
+		self.PASSWORD = ko.observable("");
+		self.PASSWORD_VIEWTYPE = ko.observable("password");
+		self.PASSWORD_VIEWTOGGLE_MESSAGE = ko.observable("Show Password");
+		self.LOGINCODE = ko.observable("Dl6tAm4gjDurEckzswzLMw9RrgN7I4gzrAT4AIk9%2Fws%3D");
+		self.RESET_NAME = ko.observable("");
+		self.REQUESTED_ACTION = ko.observable("workeropenjobs");
+		self.REQUESTED_PARAMS = ko.observable("contentonly=T");
+		self.DEFERRED_RESET = ko.observable(false);
+		self.rememberMe = ko.observable(false);
+		
+		self.saveChanges = function() { 
+			ko.saveChanges(self); 
+		};
+
+		self.passwordTextToggle = function() {
+			if (self.PASSWORD_VIEWTYPE() == "password")
+			{
+				self.PASSWORD_VIEWTYPE("text");
+				self.PASSWORD_VIEWTOGGLE_MESSAGE("Hide Password");
+			}
+			else {
+				self.PASSWORD_VIEWTYPE("password");
+				self.PASSWORD_VIEWTOGGLE_MESSAGE("Show Password");
+			}
+		};
+		
+		self.afterSave = function (returnedData) {
+			// test if we are embedded in a <labor-power> custom component and look for an after-login attribute
+            if (
+                window.parent && 
+                window.parent.document && 
+                window.parent.document.getElementsByTagName('labor-power').length > 0
+             ) {
+                const afterLogin = window.parent.document.getElementsByTagName('labor-power')[0].getAttribute('after-login');
+                if (afterLogin) {
+                    window.parent.document.location.href = afterLogin;
+                    return
+                }
+            } 
+                
+    		if (self.USER_NAME().toUpperCase() == self.RESET_NAME().toUpperCase()) {
+				formUtilityViewModel.nextPage("./changepwdreq");
+			} else if (self.REQUESTED_ACTION()) {
+				formUtilityViewModel.nextPage('./' + self.REQUESTED_ACTION());
+				formUtilityViewModel.nextParams(self.REQUESTED_PARAMS());
+			} else {
+				formUtilityViewModel.nextPage(returnedData.nextPage);
+			}
+			formUtilityViewModel.sid(returnedData.SID);			
+		};
+		
+		self.saveFailure = function (returnedData) {
+			formUtilityViewModel.showMessage(returnedData.message, function() { 
+				self.PASSWORD(""); 
+				if (returnedData.redirect) {
+					window.location = returnedData.redirect;
+				}
+			} );
+		}
+
+		self.hidePwaPrompt = function() {
+			self.promptPwaInstall(false);
+			if (self.dontRemind()) {
+				Cookies.set('PWA_PROMPT', false, {expires: 36525 });  // expires in 100 years
+			}
+		}
+
+		self.showPwaPrompt = function () {
+      if (!false) {
+			  return false;
+			}
+
+			// Detects if device is on iOS 
+			var userAgent = window.navigator.userAgent.toLowerCase();
+
+			// Detects if device is in standalone mode
+			var isInStandaloneMode = ('standalone' in window.navigator) && (window.navigator.standalone);
+
+		//	return /iphone|ipad|ipod/.test(userAgent) && !isInStandaloneMode;
+			return /iphone|ipad|ipod/.test(userAgent) && ( !isInStandaloneMode) && ( Cookies.get('PWA_PROMPT') != 'false' );
+		};
+
+		self.promptPwaInstall = ko.observable(self.showPwaPrompt()); 
+		self.dontRemind = ko.observable(false);
+	}
+
+console.log('test 2');
+	// override the default behavior of ko.saveChanges
+	console.log('test 3');
+	
+	var viewModel = new ViewModel();
+	formUtilityViewModel.successCaption("Login Successful");
+	formUtilityViewModel.failureCaption("Login Failed");
+	console.log('test 4');
+			
+	// allow the "Enter key" to submit the login form
+	$('#dataForm input').keydown(function(e) {
+    	if (e.keyCode == 13) {
+        	$('#dataForm').submit();
+	    }
+	});
+	
+
+ 	// When the user clicks anywhere outside of the modal, close it
+	window.onclick = function(event) {
+    if (event.target == document.getElementById('pwa')) {
+      viewModel.promptPwaInstall(false);
+    }
+  }
+
+</script> 
+
+ 
+        </div>
+      </div>
+    </div>
+<div id="alerts">
+    <!-- alert dialog -->
+    <div id="alertModal" class="medium reveal-modal" data-reveal>
+      <h4><span data-bind="html: alertCaption"></span></h4>
+      <p data-bind="html: ajaxMessage"></p>
+      <a class="close-reveal-modal" onclick="$('#alertModal').foundation('reveal', 'close'); formUtilityViewModel.showMessageCallback();">&#215;</a>
+      <p><a id="okButton" class="button radius" onclick="$('#alertModal').foundation('reveal', 'close'); formUtilityViewModel.showMessageCallback();">OK</a></p>
+    </div>
+  
+    <!-- confirm dialog -->
+    <div id="confirmModal" class="medium reveal-modal" data-reveal>
+      <h4><span data-bind="html: alertCaption"></span></h4>
+      <p data-bind="html: ajaxMessage"></p>
+      <a class="close-reveal-modal">&#215;</a>
+      <p><a class="button radius" onclick="$('#confirmModal').foundation('reveal', 'close'); formUtilityViewModel.confirmModalYesCallback();">Yes</a> <a class="button radius" onclick="$('#confirmModal').foundation('reveal', 'close'); formUtilityViewModel.confirmModalNoCallback();">No</a></p>
+    </div>
+  
+    <!-- relogin dialog -->
+    <div id="reloginDialog" class="medium reveal-modal" data-reveal>
+      <h4><span data-bind="text: alertCaption"></span></h4>
+      <p>Please enter your user name and password to re-establish your connection.</p>
+      <a class="close-reveal-modal">&#215;</a>
+      <form id="reloginForm" method="post" action="./login" onsubmit="return false;" data-abide>
+        <div class="name-field">
+          <label>User Name <small>required</small>
+            <input type="text" id="reloginUsername" name="username" placeholder="Enter you user name..." required>
+            <small class="error">A User Name is required.</small> </label>
+        </div>
+        <div class="password-field">
+          <label>Password <small>required</small>
+            <input type="password" id="reloginPassword" name="password" placeholder="Enter your password..." required>
+            <small class="error">A Password is required.</small> </label>
+        </div>
+        <p> <a class="button radius" onclick="$('#reloginDialog').foundation('reveal', 'close'); ko.saveChanges(viewModel);">OK</a> <a class="button radius" onclick="$('#reloginDialog').foundation('reveal', 'close');">Cancel</a> </p>
+      </form>
+    </div>
+
+    <!-- custom dialogs -->
+    
+  </div>
+  <!-- end id="alerts" -->
+  
+  <!-- ajax time waster -->
+  <div id="resultLoading" style="display:none">
+		<div>
+            <img style="height: 6em; width: 6em;" src="../css/generic/images/wsc_logo_animated.svg">
+            <div>Please Wait...</div>
+		</div>
+		<div class="bg"></div>
+</div>
+<script type="text/javascript">
+    try {
+        window.onbeforeunload = function () {
+               if (typeof(viewModel.modified) == "function" && viewModel.modified() == true) {
+                   return "Changes have not been saved. Do you wish to leave the page?";
+            }
+        }
+    
+        // global ajax busy indicator
+        $(document).ajaxStart(function () {
+            //show ajax indicator
+            ajaxindicatorstart('Please wait...');
+        }).ajaxStop(function () {
+            //hide ajax indicator
+            ajaxindicatorstop();
+        });
+    
+        window.addEventListener("beforeunload", function (event) {
+    //		console.log('Requesting new page...');
+    //		ajaxindicatorstart('Please wait...');
+        });
+    
+        window.addEventListener("unload", function (event) {
+            console.log('Unloading page...');
+            ajaxindicatorstop();
+        });
+    
+        console.log(ko.toJSON(formUtilityViewModel));
+        ko.applyBindings(formUtilityViewModel, document.getElementById('alerts'));
+    
+        console.log('test a');
+        console.log('test b');
+        console.log('viewModel is ' + typeof(viewModel));
+        if (typeof(viewModel) == "undefined")
+        {
+            var viewModel = new Object();
+        }
+        // console.log(ko.toJSON(viewModel));
+    
+        ko.applyBindings(viewModel, document.getElementById('mainContent'));
+    
+        $(document).foundation({
+            abide : {
+                patterns: {card : /^(?:4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14})$/}
+            },
+            offcanvas : {
+                open_method: 'overlap',
+                close_on_click: true
+            }
+        });
+    
+        // This function should be bound to the click binding of masked input boxes.
+        // This will help keep the user from advancing the cursor into the mask, instead it will keep the cursor at the end of the data
+        // or at least within the data entered.
+        checkCursor = function (e) {
+            var i = e.value.indexOf("_");
+            if (i != -1 && e.selectionStart > i ) {
+                console.log('selection out of bounds');
+                e.selectionStart = e.selectionEnd = i;
+                console.log('selection fixed');
+            } else {
+                console.log('selection OK');
+            }
+        }
+    
+    
+        $("#postalCode").mask("S0S 0S0").click(function(event) { checkCursor(event.target); });
+        $(".postalCode").mask("S0S 0S0").click(function(event) { checkCursor(event.target); });
+        $(".zipcode").mask("00000?-9999").click(function(event) { checkCursor(event.target); });
+        $(".zip").mask("00000").click(function(event) { checkCursor(event.target); });
+        $(".date").mask("00/00/0000").click(function(event) { checkCursor(event.target); });
+        $(".phone").mask("(000) 000-0000", { placeholder : "(___) ___-____"}).click(function(event) { checkCursor(event.target); });
+        $(".phone2").mask("000 000-0000").click(function(event) { checkCursor(event.target); });
+        $(".ssn").mask("000-00-0000", { placeholder : "___-__-____"}).click(function(event) { checkCursor(event.target); });
+        $(".ssnlast4").mask("****-**-0000", { placeholder : "***-**-____"}).click(function(event) { checkCursor(event.target); });;
+        $(".sinlast3").mask("***-***-000", { placeholder : "***-***-___"}).click(function(event) { checkCursor(event.target); });;
+        $(".sin").mask("000-000-000", { placeholder : "___-___-___"}).click(function(event) { checkCursor(event.target); });
+        $(".credit_card").mask("0000000000000999").click(function(event) { checkCursor(event.target); });
+        $(".cvc").mask("0009").click(function(event) { checkCursor(event.target); });
+        $(".expiration").mask("00/00").click(function(event) { checkCursor(event.target); });
+        $(".localCode").mask("0999").click(function(event) { checkCursor(event.target); });
+        if (typeof(formUtilityViewModel.autoSave() == 'function') && (formUtilityViewModel.autoSave() == true)) {
+            $("#dataForm").on('valid.fndtn.abide', function(e) { ko.saveChanges(viewModel); });
+        }
+        $("#dataForm").on('invalid.fndtn.abide', function() { console.log('invalid.fndtn.abide'); });
+        console.log('test d');
+        if (typeof(viewModel.reset) == "function") {
+            viewModel.reset();
+        }
+        // fix the off canvas menu for short pages
+        $(window).on("load resize", function(){
+          var height = $(this).height();
+          var topHeight = $("#smallTopBar").height();
+          var topTop = $("#smallTopBar").position().top;
+          $('.left-off-canvas-menu').height(height - topHeight - topTop);
+        });
+    } catch (err) {
+        alert(err.message);
+    }
+    
+    $(document).ready( function(){
+        $('#mainContent').toggleClass("invisible visible");
+    });
+    
+    $(window).unload(function(){
+        $('#mainContent').toggleClass("visible invisible");
+    });
+    
+    </script>
+    
+</body>
+</html>

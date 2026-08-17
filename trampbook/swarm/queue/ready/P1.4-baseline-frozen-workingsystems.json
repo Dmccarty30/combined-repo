@@ -1,0 +1,28 @@
+{
+  "task_id": "P1.4-baseline-frozen-workingsystems",
+  "type": "baseline_run",
+  "priority": "P0",
+  "gate": "G_baseline_complete",
+  "depends_on": [
+    "P1.1-baseline-harness"
+  ],
+  "inputs": {
+    "unit": "workingsystems",
+    "mode": "frozen_html",
+    "gold_manifest": "eval/gold/manifest.json",
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5"
+  },
+  "outputs_expected": [
+    "eval/runs/baseline/workingsystems/<run_id>/listings.jsonl",
+    "eval/runs/baseline/workingsystems/<run_id>/metrics.json",
+    "eval/runs/baseline/workingsystems/<run_id>/grade.json"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Baseline Runner",
+  "timebox_min": 60,
+  "parallelizable": true,
+  "objective": "Frozen-html baseline run for WorkingSystems gold boards.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

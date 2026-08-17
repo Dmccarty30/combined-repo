@@ -1,0 +1,32 @@
+{
+  "source_file": "local_649.jpg",
+  "local_number": 649,
+  "document_title": "IBEW Local 649 Wage Sheet",
+  "ocr_engine": "Tesseract",
+  "average_confidence": 89.6,
+  "total_blocks": 15,
+  "total_lines": 20,
+  "extracted_text": "$0.03\n\n$0.03 |_ 32\n\n$0.03 | $81.44 _| Al\n\nso.03 | $35.58 | 8044 M\nCir\n\nSel $1.92 $0.03 $93.83\n\n$0.03 $93.83 A\n\n$0.03 $81.94\n\n$0.03 $64.02 ABA\n\n$0.36 | $0.01 $0.03 | $57.82\n\n$0.03 $56.58\n\neach\n\nWorking Assesment 2.25% (D)\n\nLocal Pension\n\nIBEW Local Union 649\n3945 Humbert Road\nAlton, IL 62002-7114\n\n618-462-1627\n\nt. Louis, MO 63110\n0 or 877-281-2430",
+  "lines": [
+    "$0.03",
+    "$0.03 |_ 32",
+    "$0.03 | $81.44 _| Al",
+    "so.03 | $35.58 | 8044 M",
+    "Cir",
+    "Sel $1.92 $0.03 $93.83",
+    "$0.03 $93.83 A",
+    "$0.03 $81.94",
+    "$0.03 $64.02 ABA",
+    "$0.36 | $0.01 $0.03 | $57.82",
+    "$0.03 $56.58",
+    "each",
+    "Working Assesment 2.25% (D)",
+    "Local Pension",
+    "IBEW Local Union 649",
+    "3945 Humbert Road",
+    "Alton, IL 62002-7114",
+    "618-462-1627",
+    "t. Louis, MO 63110",
+    "0 or 877-281-2430"
+  ]
+}

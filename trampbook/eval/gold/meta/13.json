@@ -1,0 +1,18 @@
+{
+  "localNumber": 13,
+  "source_url": "https://www.ibewlocal13.com/referral-policy",
+  "fetch_url": "https://www.ibewlocal13.com/referral-policy",
+  "fetched_at": "2026-07-22T12:51:00-04:00",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.ibewlocal13.com/referral-policy",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 571540,
+  "sha256": "527d411111c36e151f7ece17f13a9216af8b502e23105729cfe91e969bb10a7b",
+  "error": null,
+  "elapsed_ms": 547,
+  "auth_signals": [
+    "password"
+  ],
+  "ua": "IBEWJobBoardBot/1.0 (+gold-freeze; research; contact: tramp-workbook)"
+}

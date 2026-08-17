@@ -1,0 +1,2165 @@
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head><script type="text/javascript" src="/js/cfform.js"></script>
+<script type="text/javascript" src="/js/masks.js"></script>
+
+
+<!-- Google tag (gtag.js) --> <script async src="https://www.googletagmanager.com/gtag/js?id=G-HRHWVFV8NZ"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-HRHWVFV8NZ'); </script>
+
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-W473NGN');</script>
+<!-- End Google Tag Manager -->
+
+
+<title>IBEW Local 194 | </title>
+<meta name="keywords" content="unionactive, union made, union website communication tool">
+<meta name="description" content="The Ultimate Website Management and Communications Tool for Unions">
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="stylesheet" type="text/css" href="http://ajax.googleapis.com/ajax/libs/dojo/1.7.1/dijit/themes/tundra/tundra.css">
+<link rel="stylesheet" title="site" type="text/css" href="site1.css">
+<link rel="stylesheet" title="site" type="text/css" href="custom_site.css">
+<link rel="stylesheet" title="site" type="text/css" href="adminsite.css">
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/dojo/1.14.1/dojo/dojo.js" djConfig="parseOnLoad:true"></script>
+<script src="js/site.js" type="text/javascript"></script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	if (window.ColdFusion) ColdFusion.required['firstname']=true;
+/* ]]> */</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	if (window.ColdFusion) ColdFusion.required['lastname']=true;
+/* ]]> */</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	if (window.ColdFusion) ColdFusion.required['zip']=true;
+/* ]]> */</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	if (window.ColdFusion) ColdFusion.required['email']=true;
+/* ]]> */</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	if (window.ColdFusion) ColdFusion.required['email_confirm']=true;
+/* ]]> */</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	if (window.ColdFusion) ColdFusion.required['employeeID']=true;
+/* ]]> */</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	if (window.ColdFusion) ColdFusion.required['username']=true;
+/* ]]> */</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	if (window.ColdFusion) ColdFusion.required['password']=true;
+/* ]]> */</script>
+<script type="text/javascript">
+<!--
+    _CF_checksignup = function(_CF_this)
+    {
+        //reset on submit
+        _CF_error_exists = false;
+        _CF_error_messages = new Array();
+        _CF_error_fields = new Object();
+        _CF_FirstErrorField = null;
+
+        //form element firstname required check
+        if( !_CF_hasValue(_CF_this['firstname'], "TEXT", false ) )
+        {
+            _CF_onError(_CF_this, "firstname", _CF_this['firstname'].value, "Error in firstname text.");
+            _CF_error_exists = true;
+        }
+
+        //form element lastname required check
+        if( !_CF_hasValue(_CF_this['lastname'], "TEXT", false ) )
+        {
+            _CF_onError(_CF_this, "lastname", _CF_this['lastname'].value, "Error in lastname text.");
+            _CF_error_exists = true;
+        }
+
+        //form element zip required check
+        if( !_CF_hasValue(_CF_this['zip'], "TEXT", false ) )
+        {
+            _CF_onError(_CF_this, "zip", _CF_this['zip'].value, "Error in zip text.");
+            _CF_error_exists = true;
+        }
+
+        //form element phone 'TELEPHONE' validation checks
+        if (!_CF_checkphone(_CF_this['phone'].value, false))
+        {
+            _CF_onError(_CF_this, "phone", _CF_this['phone'].value, "Enter Phone in this format: xxx-xxx-xxxx");
+            _CF_error_exists = true;
+        }
+
+        //form element email required check
+        if( _CF_hasValue(_CF_this['email'], "TEXT", false ) )
+        {
+            //form element email 'EMAIL' validation checks
+            if (!_CF_checkEmail(_CF_this['email'].value, true))
+            {
+                _CF_onError(_CF_this, "email", _CF_this['email'].value, "Please enter a valid email address: name@server.domain");
+                _CF_error_exists = true;
+            }
+
+        }else {
+            _CF_onError(_CF_this, "email", _CF_this['email'].value, "Please enter a valid email address: name@server.domain");
+            _CF_error_exists = true;
+        }
+
+        //form element email_confirm required check
+        if( _CF_hasValue(_CF_this['email_confirm'], "TEXT", false ) )
+        {
+            //form element email_confirm 'EMAIL' validation checks
+            if (!_CF_checkEmail(_CF_this['email_confirm'].value, true))
+            {
+                _CF_onError(_CF_this, "email_confirm", _CF_this['email_confirm'].value, "Please confirm email address");
+                _CF_error_exists = true;
+            }
+
+        }else {
+            _CF_onError(_CF_this, "email_confirm", _CF_this['email_confirm'].value, "Please confirm email address");
+            _CF_error_exists = true;
+        }
+
+        //form element employeeID required check
+        if( !_CF_hasValue(_CF_this['employeeID'], "TEXT", false ) )
+        {
+            _CF_onError(_CF_this, "employeeID", _CF_this['employeeID'].value, "Error in employeeID text.");
+            _CF_error_exists = true;
+        }
+
+        //form element username required check
+        if( !_CF_hasValue(_CF_this['username'], "TEXT", false ) )
+        {
+            _CF_onError(_CF_this, "username", _CF_this['username'].value, "Error in username text.");
+            _CF_error_exists = true;
+        }
+
+        //form element password required check
+        if( !_CF_hasValue(_CF_this['password'], "PASSWORD", false ) )
+        {
+            _CF_onError(_CF_this, "password", _CF_this['password'].value, "Error in password text.");
+            _CF_error_exists = true;
+        }
+
+
+        //display error messages and return success
+        if( _CF_error_exists )
+        {
+            if( _CF_error_messages.length > 0 )
+            {
+                // show alert() message
+                _CF_onErrorAlert(_CF_error_messages);
+                // set focus to first form error, if the field supports js focus().
+                if( _CF_this[_CF_FirstErrorField].type == "text" )
+                { _CF_this[_CF_FirstErrorField].focus(); }
+
+            }
+            return false;
+        }else {
+            return true;
+        }
+    }
+//-->
+</script>
+
+<script type="text/javascript">/* <![CDATA[ */
+	if (window.ColdFusion) ColdFusion.required['username']=true;
+/* ]]> */</script>
+<script type="text/javascript">
+<!--
+    _CF_checkform2 = function(_CF_this)
+    {
+        //reset on submit
+        _CF_error_exists = false;
+        _CF_error_messages = new Array();
+        _CF_error_fields = new Object();
+        _CF_FirstErrorField = null;
+
+        //form element username required check
+        if( !_CF_hasValue(_CF_this['username'], "TEXT", false ) )
+        {
+            _CF_onError(_CF_this, "username", _CF_this['username'].value, "Error in username text.");
+            _CF_error_exists = true;
+        }
+
+
+        //display error messages and return success
+        if( _CF_error_exists )
+        {
+            if( _CF_error_messages.length > 0 )
+            {
+                // show alert() message
+                _CF_onErrorAlert(_CF_error_messages);
+                // set focus to first form error, if the field supports js focus().
+                if( _CF_this[_CF_FirstErrorField].type == "text" )
+                { _CF_this[_CF_FirstErrorField].focus(); }
+
+            }
+            return false;
+        }else {
+            return true;
+        }
+    }
+//-->
+</script>
+</head>
+
+<body id="body" class="tundra">
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W473NGN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+
+       
+
+
+ <div><a name="top"></a></div>
+ <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+      <td align="center" valign="middle" class="toptable">
+      <table width="930" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><table border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    
+                   
+                  </tr>
+          </table></td>
+    <td align="right"><table border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td align="right" valign="middle"><table width="100%" border="0" cellspacing="0" cellpadding="2">
+          <tr>
+            <td width="50" align="right" valign="top">                    
+                      <form action="index.cfm?zone=/unionactive/search_page.cfm" method="post" name="form1" id="form1" style="margin:0px; padding:0px">
+                        <table width="100%" border="0" cellspacing="0" cellpadding="4">
+                          <tr>
+                            <td valign="middle"><input type="submit" name="Submit" value="Search" class="buttoncolortop" /></td>
+                            <td valign="middle"><input type="text" name="keyterm" size="15" maxlength="100" style="height:15px; background-image:url(js/dijit/themes/tundra/images/buttonEnabled.png);" />
+                                <input type="hidden" name="action" value="search" /></td>
+                          </tr>
+                        </table>
+                      </form>
+                   </td>
+            </tr>
+        </table></td>
+        <td width="20" valign="middle"><a href="" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/sitemap.cfm');return false;"><img src="images/sitemapicon.png" alt="Site Map Icon" width="16" height="16" hspace="2" vspace="0" border="0" style="margin-top:3px" title="Site Map" /></a></td>
+        <td width="20" valign="middle">
+         
+        <table border="0" cellspacing="0" cellpadding="0">
+          <tr>
+            <td align="right"><a href="" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/rss_feeds.cfm');return false;"><img src="images/rss-icon.png" alt="RSS Feed icon" width="16" height="16" hspace="2" vspace="0" border="0" style="margin-top:3px" title="RSS Feeds" /></a></td>
+            </tr>
+        </table>        </td>
+         <td valign="middle" width="40">
+        
+       
+        <!-- AddThis Button BEGIN -->
+<div class="addthis_toolbox addthis_default_style ">
+<a class="addthis_button_facebook" style="cursor:pointer"></a>
+<a class="addthis_button_twitter" style="cursor:pointer"></a></div>
+<script type="text/javascript" src="http://s7.addthis.com/js/250/addthis_widget.js##username=xa-4cdb90377b31f759"></script>
+<!-- AddThis Button END -->
+        </td>
+        </tr>
+    </table></td>
+  </tr>
+</table>
+</td>
+    </tr>
+</table>
+
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+    <tr>
+      <td><table width="100%" border="0" cellpadding="0" cellspacing="0">
+          <tr>
+            <td valign="top">    <div><a name="top"></a></div> 
+   <table width="100%" border="0" cellspacing="0" cellpadding="0" align="center">
+    <tr> 
+      <td valign="middle" > 
+        <table width="100%" border="0" align="center" cellpadding="0" cellspacing="0">
+          <tr> 
+            <td  valign="middle"> 
+              <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr> 
+                  <td > 
+                    
+                    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                      <tr> 
+                        <td width="90%"> 
+                          
+                          <img src="images/WH_IBEW_194.jpg" border=0 vspace="0" hspace="0" align="left"> 
+                                                  </td>
+                      </tr>
+                    </table>                  </td>
+                </tr>
+              </table>            </td>
+          </tr>
+        </table>      </td>
+    </tr>
+  </table>
+
+<script type="text/javascript" src="menu/nodefire.js"></script>
+
+
+	
+		<!--[if lte IE 6]><style type="text/css">.nfPure .nfItem{width:0px;}</style><![endif]-->
+		<!--[if lte IE 7]><style type="text/css">.nfMain,.nfMain .nfLink,.nfMain .nfSubS{zoom:1;}.nfPure .nfLink:hover{z-index:1101;}.nfPure .nfItem{display:inline !important;}</style><![endif]-->
+		<style type="text/css">.nfMain, .nfSubC, .nfSubS{list-style:none;margin:0px;padding:0px;}.nfMain{position:relative;z-index:500;}.nfMain .nfSubC{visibility:hidden;position:absolute;}.nfMain .nfItem, .nfMain .nfLink{list-style:none;position:relative;display:block;white-space:nowrap;margin:0px;}.nfMain:after{content: ".";display:block;height:0px;clear:both;overflow:hidden;}.nfPure .nfItem:hover, .nfPure .nfItem:hover>.nfSubC{z-index:1101;visibility:inherit;}.nfPure .nfLink:focus{z-index:1102;}.nfMain .nfJSActiveItem{z-index:1101;}.nfMain .nfJSShowSub{z-index:1101;visibility:inherit;}.nfMain .nfItem div.nfLink {cursor:default;}.nfMain .nfItem {float:left;}.nfMain .nfItem .nfItem {float:none;}.nfMain .nfItem .nfSubC {top:100%;left:0px;width:auto;}.nfMain .nfSubC .nfItem .nfSubC {top:0px;left:100%;width:auto;}</style>
+        
+    
+    
+		<link rel="stylesheet" href="menu/styles.css" type="text/css">
+
+        
+        <ul id="myMenu" class="nfMain nfPure">
+        
+<li class="nfItem"><a href="index.cfm" class="nfLink">Home</a></li>
+
+	
+    <li class="nfItem"><a href="http://www.IBEW194.ORG/index.cfm?zone=/unionactive/form_page.cfm&formID=71296" class="nfLink">Application for Membership</a>
+    
+		
+	
+	</li>
+
+		
+    <li class="nfItem"><a href="http://www.ibew194.org/index.cfm?zone=/unionactive/private_view_page.cfm&page=JATC20Information" class="nfLink">Apprenticeship Information</a>
+    
+		
+	
+	</li>
+
+		
+    <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=ILLNESS202F20DEATHS" class="nfLink">Illness / Deaths / Births</a>
+    
+		
+		<ul class="nfSubC nfSubS">
+             
+             <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=817463&page=ILLNESS202F20DEATHS" class="nfLink">February Meeting</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=805708&page=ILLNESS202F20DEATHS" class="nfLink">January Meeting</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=805098&page=ILLNESS202F20DEATHS" class="nfLink">December Meeting</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=782181&page=ILLNESS202F20DEATHS" class="nfLink">November Meeting</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=782178&page=ILLNESS202F20DEATHS" class="nfLink">October Meeting</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=782174&page=ILLNESS202F20DEATHS" class="nfLink">September Meeting</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=766835&page=ILLNESS202F20DEATHS" class="nfLink">August Meeting</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=766833&page=ILLNESS202F20DEATHS" class="nfLink">July Meeting</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=766832&page=ILLNESS202F20DEATHS" class="nfLink">June Meeting</a>
+             
+              
+
+		</ul>
+        
+        
+	
+	</li>
+
+		
+    <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=City20License20Fees" class="nfLink">City License Fees</a>
+    
+		
+		<ul class="nfSubC nfSubS">
+             
+             <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=70968&page=City20License20Fees" class="nfLink">Bossier City License Fees</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=104049&page=City20License20Fees" class="nfLink">SHREVEPORT</a>
+             
+              
+
+		</ul>
+        
+        
+	
+	</li>
+
+		
+    <li class="nfItem"><a href="index.cfm?zone=/unionactive/office_locations.cfm" class="nfLink">Office Locations</a>
+    
+		
+	
+	</li>
+
+		
+<li class="nfItem"><a href="?zone=/unionactive/contact.cfm" class="nfLink">Contact Us</a></li>
+
+    
+</ul>
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+
+		/* ~~~~~~~ Create a new menu widget object with the API. ~~~~~~~~~~~~~*/
+
+		//Menu configuration properties (hide and show timers in Milliseconds)
+		var config = {showTimerMS:250,hideTimerMS:250};
+
+		//Pass the menu object construcor an ID or object representing the root node of your structure
+		var myMenu = new NF.widget.menu("myMenu", config);
+	
+
+
+		/*~~~~~~~~ Sub Show Animation w/Replicator ~~~~~~~~~~~~~*/
+
+		//Create an animation clip for showing the menu.  Animate the CSS clip style from the center out.
+		var clip = new NF.anim.clip({clip:{start:{value:'50% 50% 50% 50%', refNode:"self"}, end:{value:'0% 100% 100% 0%', refNode:"self"}}}, {frames:6,reset:true,hook:"NFplayOnSubShow"});
+
+		//Create a new replicator where the master object is the clip. (Applies the clip effect to all sub menus)
+		var subAnim_Show_Replicator = new NF.replicator("transition", {master:clip,widgetClass:"nfSubC",widgetLevel:'level>=1'});
+		myMenu.addReplicator(subAnim_Show_Replicator);
+
+
+
+		/*~~~~~~~~ Sub Hide Animation w/Replicator ~~~~~~~~~~~~~*/
+
+		//Create an animation clip for hiding the menu.  Animate the CSS clip style from the edges to the center.
+		clip = new NF.anim.clip({clip:{start:{value:'0% 100% 100% 0%', refNode:"self"}, end:{value:'50% 50% 50% 50%', refNode:"self"}}}, {frames:6,reset:true,hook:"NFplayOnSubHide"});
+
+		//Create a new replicator where the master object is the clip. (Applies the clip effect to all sub menus)
+		var subAnim_Hide_Replicator = new NF.replicator("transition", {master:clip,widgetClass:"nfSubC",widgetLevel:'level>=1'});
+		myMenu.addReplicator(subAnim_Hide_Replicator);
+
+	
+
+
+		/* ~~~~~~~ Activate the menu object. (Converts the pure CSS menu to a script enhanced widget) ~~~~~~~~~~~~~*/
+
+		//Activate the menu
+		myMenu.activate();
+
+	
+	</script></td>
+          </tr>
+        </table></td>
+    </tr>
+  
+  <tr>
+    <td valign="top" class="tableinner"><table width="100%" border="0" class="maintable" cellpadding="0" cellspacing="0">
+        <tr>
+          
+            <td valign="top" bgcolor="#000000" class="leftcolumn">
+            <table width="100%" border="0" cellspacing="0" cellpadding="0" class=newback>
+                <tr>
+                  <td><div id="leftcolumnspot" dojotype="dijit.layout.ContentPane" style="overflow:visible;">
+
+		
+                      <table width="100%" border="0" cellpadding="0" cellspacing="0" class="lefttable">
+                      
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" id="datemodulecontainer" class=datemodulecontainer>
+  <TR> 
+    <TD class=LTEdge2></td>
+    <TD align="center" class="whatsnewTopEdge"></td>
+    <TD class=RTEdge2></td>
+  </TR>
+ <TR> 
+    <TD class=LeftEdge><img src="images/spacer.png" width="10" height="10" /></td>
+                <TD class="datemodulebox">                      
+           
+            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" align="center" class="datemodulecontent">
+             
+              <TR> 
+                <TD align="center"> 
+                  <span class=datemoduletitle>July 22, 2026</span>
+                               </TD>
+              </TR>
+            </TABLE>  
+                     
+               </TD>
+             <TD class=RightEdge><img src="images/spacer.png" width="10" height="10" /></td>
+  </TR> 
+  <TR> 
+    <TD class=BLEdge></td>
+    <TD class=BottomEdge></td>
+    <TD class=BREdge></td>
+  </TR> 
+</TABLE>
+
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> <script type="text/javascript" src="fullsidemenu/nodefire.js"></script>
+
+
+
+	<!--Menu Widget Core CSS [Do not modify!]-->
+
+		<!--[if lte IE 6]><style type="text/css">.nfPure .nfItem{width:0px;}</style><![endif]-->
+		<!--[if lte IE 7]><style type="text/css">.nfMain,.nfMain .nfLink,.nfMain .nfSubS{zoom:1;}.nfPure .nfLink:hover{z-index:1101;}.nfPure .nfItem{display:inline !important;}</style><![endif]-->
+		<style type="text/css">
+#sidemenu.nfMain, #sidemenu.nfSubC, #sidemenu.nfSubS {
+	list-style:none;
+	margin:0px;
+	padding:0px;
+}
+#sidemenu.nfMain {
+	position:relative;
+	z-index:1;
+}
+#sidemenu.nfMain .nfSubC {
+	visibility:hidden;
+	position:absolute;
+}
+#sidemenu.nfMain .nfItem, #sidemenu.nfMain .nfLink {
+	list-style:none;
+	position:relative;
+	display:block;
+	white-space:nowrap;
+	margin:0px;
+}
+#sidemenu.nfMain:after {
+	content: ".";
+	display:block;
+	height:0px;
+	clear:both;
+	overflow:hidden;
+}
+#sidemenu.nfPure .nfItem:hover, #sidemenu.nfPure .nfItem:hover>.nfSubC {
+	z-index:1101;
+	visibility:inherit;
+}
+#sidemenu.nfPure .nfLink:focus {
+	z-index:1102;
+}
+.nfMain .nfJSActiveItem {
+	z-index:1101;
+}
+#sidemenu.nfMain .nfJSShowSub {
+	z-index:1101;
+	visibility:inherit;
+}
+#sidemenu.nfMain .nfItem div.nfLink {
+	cursor:default;
+}
+#sidemenu.nfMain .nfItem {
+	float:left;
+}
+#sidemenu.nfMain .nfItem .nfItem {
+	float:none;
+}
+#sidemenu.nfMain .nfItem .nfSubC {
+	top:100%;
+	left:0px;
+	width:auto;
+}
+#sidemenu.nfMain .nfSubC .nfItem .nfSubC {
+	top:0px;
+	left:100%;
+	width:auto;
+}
+</style>
+        
+<link rel="stylesheet" href="sidemenu/styles.css" type="text/css">   
+
+<style type="text/css">
+#sidemenu.nfMain .nfItem {float:none;width:auto;}
+#sidemenu.nfMain .nfItem .nfSubC {top:0px;left:100%;width:auto;}
+#sidemenu.nfMain .nfParent .nfLink {background-image:url('../fullsidemenu/images/arrow1_right.gif');background-position:97% 52%;background-repeat:no-repeat;}
+</style>
+        
+	<!--Menu Widget CSS Styles [edit styles.css to change the look of the menu]-->
+	
+		     
+        
+        <ul id="sidemenu" class="nfMain nfPure">
+
+  <li class="nfItem"><div tabindex=0 class="nfLink" style="background-color:#666666; color:#FFFFFF">Member Resources</div></li>
+  
+  
+  <li class="nfItem"><a href="?zone=/unionactive/member_main.cfm" class="nfLink">Member Home</a></li>
+  
+  
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Election20information" class="nfLink">Election information</a>
+ 
+ 	
+ <ul class="nfSubC nfSubS">
+<li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=904062&page=Election20information" class="nfLink">2023 Election Results</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=835249&page=Election20information" class="nfLink">2020 IBEW 194 Officer Election Results</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=831318&page=Election20information" class="nfLink">2020 Notice of Nominations and Elections</a></li>
+    
+     </ul>
+    
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Profit20Sharing20Plan" class="nfLink">Profit Sharing Plan</a>
+ 
+ 	
+ <ul class="nfSubC nfSubS">
+<li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=499500&page=Profit20Sharing20Plan" class="nfLink">PENSION APPLICATION FORM 2015</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=499499&page=Profit20Sharing20Plan" class="nfLink">PENSION APPLICATION INSTRUCTIONS 2015</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=487774&page=Profit20Sharing20Plan" class="nfLink">Notice To Interested Parties</a></li>
+    
+     </ul>
+    
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=TRAINING" class="nfLink">Training</a>
+ 
+ 	
+ <ul class="nfSubC nfSubS">
+<li class="nfItem"><a href="http://www.shreveportelectricaljatc.org/" class="nfLink">JATC Web Site</a></li>
+    
+     </ul>
+    
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Dispatch20and20Jobline20" class="nfLink">Dispatch and Jobline </a>
+ 
+ 	
+ <ul class="nfSubC nfSubS">
+<li class="nfItem"><a href="http://www.ibew194.org/index.cfm?zone=/unionactive/calendar.cfm" class="nfLink">Calendar</a></li>
+    
+     </ul>
+    
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Claiborne20Electric" class="nfLink">Claiborne Electric Members</a>
+ 
+ 	
+ <ul class="nfSubC nfSubS">
+<li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=860204&page=Claiborne20Electric" class="nfLink">2020-2025 Contract</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=532356&page=Claiborne20Electric" class="nfLink">Wage Appendix 2015-2020</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=532355&page=Claiborne20Electric" class="nfLink">Contract 2015-2020</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=268129&page=Claiborne20Electric" class="nfLink">Agreement 2010-2015</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=46511&page=Claiborne20Electric" class="nfLink">Collective Bargaining Agreement</a></li>
+    
+     </ul>
+    
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Health202620Welfare" class="nfLink">Health & Welfare</a>
+ 
+ 	
+ <ul class="nfSubC nfSubS">
+<li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=530207&page=Health202620Welfare" class="nfLink">Prescripton Drug Coverage & Medicare</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=530206&page=Health202620Welfare" class="nfLink">LA Chip Program</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=499496&page=Health202620Welfare" class="nfLink">SUMMARY OF BENEFITS</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=46424&page=Health202620Welfare" class="nfLink">MESSAGE FROM THE TRUSTEES</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=173937&page=Health202620Welfare" class="nfLink">PRIVACY NOTICE 2010</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=46172&page=Health202620Welfare" class="nfLink">Eligibility Rules</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=499498&page=Health202620Welfare" class="nfLink">SCHEDULE OF BENEFITS</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=46171&page=Health202620Welfare" class="nfLink">Prescription Drug Card Benefits</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=499453&page=Health202620Welfare" class="nfLink">ENROLLMENT FORM</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=499458&page=Health202620Welfare" class="nfLink">PROTECTED HEALTH INFORMATION (PHI)</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=499459&page=Health202620Welfare" class="nfLink">STATEMENT OF CLAIM FORM</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=46174&page=Health202620Welfare" class="nfLink">Statement of Erisa Rights</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=46173&page=Health202620Welfare" class="nfLink">Coordination of Benefits</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=499457&page=Health202620Welfare" class="nfLink">HRA REIMBURSEMENT FORM</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=499463&page=Health202620Welfare" class="nfLink">DISABILITY CLAIM FORM</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=499462&page=Health202620Welfare" class="nfLink">SUBROGATION AGREEMENT</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=455422&page=Health202620Welfare" class="nfLink">NEBF IRS determination</a></li>
+    
+     </ul>
+    
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/officers.cfm" class="nfLink">Officers & Staff</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/calendar.cfm" class="nfLink">Events Calendar</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/message_board.cfm" class="nfLink">Message Board</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/classified_ads.cfm" class="nfLink">Classified Ads</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionActive/Contract.cfm" class="nfLink">Contracts</a>
+ 
+ 	
+ <ul class="nfSubC nfSubS">
+<li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=721930&page=Contracts" class="nfLink">Special Called Meeting of July 23, 2018</a></li>
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=721929&page=Contracts" class="nfLink">Special Called Meeting of July 23, 2018</a></li>
+    
+     </ul>
+    
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionActive/constitution.cfm" class="nfLink">Const./Bylaws</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/committees.cfm" class="nfLink">Committees</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/downloads.cfm" class="nfLink">Downloads</a>
+ 
+ 
+</li>
+ <li class="nfItem"><a href="?zone=/unionactive/user_signup.cfm" class="nfLink">Login</a></li>
+    
+</ul>
+
+
+
+
+
+
+<script type="text/javascript">
+
+
+
+		/* ~~~~~~~ Create a new menu widget object with the API. ~~~~~~~~~~~~~*/
+
+		//Menu configuration properties (hide and show timers in Milliseconds)
+		var config = {showTimerMS:250,hideTimerMS:250};
+
+		//Pass the menu object construcor an ID or object representing the root node of your structure
+		var sidemenu = new NF.widget.menu("sidemenu", config);
+	
+
+
+		/* ~~~~~~~ Show Sub Animation Effect ~~~~~~~~~~~~~*/
+
+		//Create a show sub animation clip (Use the CSS clip style to reveal the sub)
+		var showClip = new NF.anim.clip({height:{start:'0px', end:{value:"100%",refNode:"self"}}}, {frames:10, reset:true, hook:'NFplayOnSubShow',  startStyles:{overflow:'hidden'}, endStyles:{overflow:'visible'}});	
+	
+		//Create a hide sub animation clip
+		var hideClip = new NF.anim.clip({height:{start:{value:"100%",refNode:"self"}, end:'0px'}}, {frames:10, reset:true, hook:'NFplayOnSubHide', startStyles:{overflow:'hidden'}});	
+		
+		//Get all sub menu containers
+		var subs = NF.widget.hierStructure.getSubsByLevel($("sidemenu"), "level==0");
+	
+		//Apply the hide and show clips to the menu subs as transitions
+		NF.anim.transition.applyTimeline(subs, showClip);
+		NF.anim.transition.applyTimeline(subs, hideClip);
+
+
+
+		
+		/* ~~~~~~~ Activate the menu object. (Converts the pure CSS menu to a script enhanced widget) ~~~~~~~~~~~~~*/
+
+		//Activate the menu
+		sidemenu.activate();
+
+
+	
+	</script>
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> 
+
+
+<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" class=modulecontainer>
+  <TR> 
+    <TD colspan="3" align="center" class=TopEdge> <span class="moduletitle"><strong>UnionActive 
+    Newswire</strong></span></td>
+  </TR>
+  <TR> 
+    <TD class=LeftEdge>&nbsp;</td>
+    <TD>
+      <table width="100%" border="0" cellspacing="0" cellpadding="2" class=modulebox>
+        <tr> 
+          <td> 
+            <table width="100%" border="0" cellspacing="0" cellpadding="0" class=modulecontent>
+              <tr> 
+                <td> <a href="?zone=/unionactive/add_website.cfm" class=modulecontent>Join 
+            the Newswire!</a><br />
+
+            <span style="font-size:10px;">Updated: Feb. 05 (22:04)</span><br><br />
+
+            <table width="100%" border="0" cellspacing="3" cellpadding="4">
+               
+                <tr>
+    <td> <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+                        <td><a href="http://www.teamsterslocal776.org/index.cfm?zone=/unionactive/view_article.cfm&homeID=991186" target="_blank" class="IAFFUAmodulebox">CPR/AED Training</a></td>
+  </tr>
+  <tr>
+    <td><span class="grayfont"><b>Teamsters Local 776</b></span></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></td>
+  </tr> 
+                <tr>
+    <td> <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+                        <td><a href="http://www.teamsters162.com/index.cfm?zone=/unionactive/view_article.cfm&homeID=991195" target="_blank" class="IAFFUAmodulebox">Attention PDX Coffee Roasters</a></td>
+  </tr>
+  <tr>
+    <td><span class="grayfont"><b>Teamsters Local 162</b></span></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></td>
+  </tr> 
+                <tr>
+    <td> <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+                        <td><a href="http://www.iueclocal10.org/index.cfm?zone=/unionactive/view_article.cfm&homeID=991156" target="_blank" class="IAFFUAmodulebox">Local 10 Cherry Blossom T-shirts & hoodies</a></td>
+  </tr>
+  <tr>
+    <td><span class="grayfont"><b>IUEC Local 10</b></span></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></td>
+  </tr> 
+                <tr>
+    <td> <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+                        <td><a href="http://www.clevelandapwu.org/index.cfm?zone=/unionactive/view_article.cfm&homeID=991122" target="_blank" class="IAFFUAmodulebox">February is Black History Month!</a></td>
+  </tr>
+  <tr>
+    <td><span class="grayfont"><b>APWU Cleveland Area Local</b></span></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></td>
+  </tr> 
+                <tr>
+    <td> <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+                        <td><a href="http://www.clevelandapwu.org/index.cfm?zone=/unionactive/view_article.cfm&homeID=991119" target="_blank" class="IAFFUAmodulebox">Talk is cheap! Safety Matters!</a></td>
+  </tr>
+  <tr>
+    <td><span class="grayfont"><b>APWU Cleveland Area Local</b></span></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></td>
+  </tr> 
+                <tr>
+    <td> <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+                        <td><a href="http://www.clevelandapwu.org/index.cfm?zone=/unionactive/view_article.cfm&homeID=991118" target="_blank" class="IAFFUAmodulebox">2026 King/Valliere Scholarship </a></td>
+  </tr>
+  <tr>
+    <td><span class="grayfont"><b>APWU Cleveland Area Local</b></span></td>
+  </tr>
+  <tr>
+    <td></td>
+  </tr>
+</table></td>
+  </tr>
+</table>
+            <div align="right"><b><a href="?zone=/unionactive/unionactive_newswire.cfm">More 
+              News</font></a></b></div></td>
+              </tr>
+            </table>          </td>
+        </tr>
+    </table>    </TD>
+    <TD class=RightEdge>&nbsp;</td>
+  </TR>
+  <TR> 
+    <TD class=BLEdge>&nbsp;</td>
+    <TD class=BottomEdge>&nbsp;</td>
+    <TD class=BREdge>&nbsp;</td>
+  </TR>
+</TABLE>
+
+
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" id="modulecontainer" class=modulecontainer>
+  <TR> 
+    <TD class=LTEdge> </td>
+    <TD align="center" class=TopEdge><span class="moduletitle"><strong>Labor Headlines</strong></span></td>
+    <TD class=RTEdge></td>
+  </TR>
+  <TR> 
+    <TD class=LeftEdge><img src="images/spacer.png" width="10" height="10" /></td>
+    <TD>
+      <table width="100%" border="0" cellspacing="0" cellpadding="2" class=modulebox>
+        <tr> 
+          <td> 
+            <table width="100%" border="0" cellspacing="0" cellpadding="0" id="modulecontent" class=modulecontent>
+              <tr> 
+                <td><font size=2><p><a href='http://www.labourstart.org/'>US labour news headlines from LabourStart</a></p>
+<a href='https://www.stripes.com/veterans/2026-07-21/federal-employee-union-sweeping-veterans-bill-22326648.html'>Nationâ€™s largest federal employee union campaigned against veterans benefits package</a><br /><div style="height:12px"></div>
+<a href='https://iatse.net/swaybox-workers-in-louisiana-vote-to-unionize-winning-one-of-the-largest-organizing-campaigns-in-recent-film-and-television-history/'>Swaybox Workers in Louisiana Vote to Unionize, Winning One of the Largest Organizing Campaigns in Recent Film and Television History</a><br /><div style="height:12px"></div>
+<a href='https://www.govexec.com/oversight/2026/07/inspector-general-group-would-be-axed-under-new-house-gop-bill/414923/?oref=govexec_today_nl&utm_source=Sailthru&utm_medium=email&utm_campaign=GovExec%20Today:%20July%2022%2C%202026&utm_term=newsletter_ge_today'>Inspector general group would be axed under new House GOP bill</a><br /><div style="height:12px"></div>
+<a href='https://www.youtube.com/watch?v=AUALgl8NdqY'>Union leader say vote on new Royals stadium would be bad</a><br /><div style="height:12px"></div>
+<a href='https://www.gamesindustry.biz/union-slams-microsoft-for-unfair-labor-practice-alleging-xbox-unlawfully-laid-off-staff'>Union slams Microsoft for 'unfair labor practice', alleging Xbox 'unlawfully' laid off staff</a><br /><div style="height:12px"></div>
+
+</font></td>
+              </tr>
+            </table>          </td>
+        </tr>
+    </table>    </TD>
+    <TD class=RightEdge><img src="images/spacer.png" width="10" height="10" /></td>
+  </TR>
+  <TR> 
+    <TD class=BLEdge></td>
+    <TD class=BottomEdge></td>
+    <TD class=BREdge></td>
+  </TR>
+</TABLE>
+
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                        
+                    </table>
+                    
+        
+          
+            
+                    </div>
+
+                    
+                    </td>
+                </tr>
+              </table></td>
+          
+          <td valign="top"><table width="100%" border="0" cellpadding="0" cellspacing="0" class=maincolumn>
+              <tr>
+                <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td height="500" valign="top">
+					  <div id="maincolumnspot" style="z-index:1; overflow:visible;" dojotype="dijit.layout.ContentPane">
+					   <script type="text/javascript">
+function checkPasswordStrength(pwd)
+{
+	var strength_text = document.getElementById('strength_text');
+	var strength_id = document.getElementById('strength_id');
+	var progress_bar = document.getElementById('progress_bar');
+ 
+	var strong = new RegExp('^(?=.{8,})(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*\\W).*$', 'g');
+	var medium = new RegExp('^(?=.{6,})(((?=.*[A-Z])(?=.*[a-z]))|((?=.*[A-Z])(?=.*[0-9]))|((?=.*[a-z])(?=.*[0-9]))).*$', 'g');
+	var enough = new RegExp('(?=.{6,}).*', 'g');
+ 
+	if (strength_text == null)
+	{
+		return;
+	}
+ 
+	strength_id.value = 0;
+ 
+	var width = pwd.length * 10;
+ 
+	if (pwd.length == 0)
+	{
+		strength_text.innerHTML = '&nbsp;';
+		progress_bar.style.backgroundColor = '#FFFFFF';
+	}
+	else if (false == enough.test(pwd))
+	{
+		strength_text.innerHTML = 'Too short';
+		progress_bar.style.backgroundColor = '#DC143C';
+	}
+	else if (strong.test(pwd))
+	{
+		strength_text.innerHTML = 'Strong';
+		width = 100;
+		progress_bar.style.backgroundColor = '#228B22';
+		strength_id.value = 3;
+	}
+	else if (medium.test(pwd))
+	{
+		strength_text.innerHTML = 'Medium';
+		width = 70;
+		progress_bar.style.backgroundColor = '#FF8C30';
+		strength_id.value = 2;
+	}
+	else
+	{
+		width = 60;
+		strength_text.innerHTML = 'Weak';
+		progress_bar.style.backgroundColor = '#FFD700';
+		strength_id.value = 1;
+	}
+ 
+	progress_bar.style.width = width + '%';
+ 
+	document.getElementById('password_strength').style.display = (pwd.length == 0)?'none':'';
+}
+
+dojo.addOnLoad(function(){
+	topofpage();
+		});
+</script>
+ 
+ 
+ 
+
+<script type="text/javascript">
+
+
+  dojo.require("dijit.Tooltip");
+
+
+  
+</script>
+<style type="text/css">
+<!--
+.style3 {color: #666666}
+
+.rowcss{
+	background-color:#ececec;
+	
+	background: -webkit-linear-gradient(left, #ececec 0%, #ffffff 100%); 
+	background:  linear-gradient(left, #ececec 0%, #ffffff 100%);}
+	
+	.textbox{width:90% !important; max-width:90% !important}
+	
+	
+-->
+</style>
+
+
+
+
+
+
+
+<p class="errortext">You 
+  Must Login To Access This Area.<br />
+Please Login or Signup Below:</p>
+
+<form action="index.cfm" method="post" name="form1" id="login">
+  <table width="100%" border="0" cellspacing="0" cellpadding="1" class="darkfont" style="border-radius:6px; border:1px solid #CCC; padding:8px; margin-bottom:8px;background: -webkit-linear-gradient(top, #ececec 0%, #ffffff 100%); background:  linear-gradient(to bottom, #ececec 0%, #ffffff 100%);">
+    <tr>
+      <td>
+        <table width="100%" border="0" cellspacing="0" cellpadding="3">
+          <tr>
+            <td><b>Existing User Login</b></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td><table width="100%" border="0" cellspacing="0" cellpadding="6" class="darkfont">
+    <tr> 
+      <td><b>Username:</b><br><input class="textbox" type="text" name="username" size="30" maxlength="30" style="width:90%; max-width:220px" />      </td>
+      </tr>
+    <tr> 
+      <td><b>Password:</b><br><input class="textbox" type="password" name="password" size="30" maxlength="30" style="width:90%; max-width:220px" />      </td>
+      </tr>
+    <tr> 
+      <td> 
+        <input type="submit" value="Login" class="buttoncolor" />
+        <input type="hidden" name="action" value="login" />
+        
+        
+            <input type="hidden" name="zone" value="/unionactive/view_page.cfm" />
+            
+              <input type="hidden" name="homeID" value="1" />
+              
+              <input type="hidden" name="subhomeID" value="1" />
+              <input type="hidden" name="tophomeID" value="1" />
+              
+              <input type="hidden" name="thisdate" value="{ts '2026-07-01 00:00:00'}" />
+              
+              <input type="hidden" name="formID" value="1" />
+              
+              <input type="hidden" name="page" value="Dispatch20and20Jobline" />
+              
+        
+        &nbsp;&nbsp; <a href="?zone=/unionactive/lost_login.cfm">Forgot 
+          Username/Password?</a></td>
+      </tr>
+  </table>
+  
+  
+  
+     
+              
+              
+              </td>
+    </tr>
+  </table>
+  
+</form>
+
+<table width="100%" border="0" cellspacing="0" cellpadding="1" style="border-radius:6px; border:1px solid #CCC; padding:8px;margin-bottom:8px;">
+  <tr> 
+    <td> 
+      <table width="100%" border="0" cellspacing="0" cellpadding="3">
+        <tr> 
+          <td><b>New 
+            User Registration!</b></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+<form name="signup" id="signup" action="index.cfm" method="post" onsubmit="return _CF_checksignup(this)">
+  <table cellpadding="8" cellspacing=0 border="0" width="100%" style="border-radius:6px; border:1px solid #CCC; margin-bottom:15px">
+    <tr> 
+      <td> 
+          Register 
+            with IBEW194.ORG to stay up to date on important issues affecting you. 
+            You will have full access to the members resources and the ability 
+            to manage your own settings. You will also have the option to be added 
+            to relevant mailing lists in order to receive important emails on 
+            current issues.
+          <p> Complete the form below to register. You must be a current member 
+            in order to register with this site. Once you submit the form, your 
+            registration will be verified by an official, and your account will 
+            be activated upon successful verification. Expect up to 24-48 hours 
+            for your account to become active. Thank you!</p>
+           </td>
+    </tr>
+    <tr> 
+      <td nowrap="nowrap" class="rowcss"><b>First 
+        Name:</b> *<br>
+        <b>
+          <input name="firstname" id="firstname"  type="text" maxlength="30"  style="width:90%;max-width:220px"  class="textbox"  />
+         </b></td>
+    </tr>
+    <tr> 
+      <td nowrap="nowrap" class="rowcss"><b>Last 
+        Name:</b> *<br> 
+        <b>
+          <input name="lastname" id="lastname"  type="text" maxlength="30"  style="width:90%;max-width:220px"  class="textbox"  />
+         </b></td>
+      </tr>
+    <tr> 
+      <td class="rowcss"><b>Address: </b> 
+        <br>
+        
+          <input type="text" name="address" class="textbox" style="width:90%;max-width:220px" maxlength="90" />
+              </td>
+      </tr>
+    <tr> 
+      <td class="rowcss"><b>City:</b> <br> 
+        
+          <input type="text" name="city" class="textbox" style="width:90%;max-width:220px" maxlength="90" />
+      
+      <b> State/Province:</b><br>
+
+        <select name="State">
+          <option selected="selected">          </option>
+          <option>AB          </option>
+          <option>AK          </option>
+          <option>AL          </option>
+          <option>AR          </option>
+          <option>AS          </option>
+          <option>AZ          </option>
+          <option>BC          </option>
+          <option>CA          </option>
+          <option>CO          </option>
+          <option>CT          </option>
+          <option>DC          </option>
+          <option>DE          </option>
+          <option>FL          </option>
+          <option>GA          </option>
+          <option>GU          </option>
+          <option>HI          </option>
+          <option>IA          </option>
+          <option>ID          </option>
+          <option>IL          </option>
+          <option>IN          </option>
+          <option>KS          </option>
+          <option>KY          </option>
+          <option>LA          </option>
+          <option>MA          </option>
+          <option>MB          </option>
+          <option>MD          </option>
+          <option>ME          </option>
+          <option>MH          </option>
+          <option>MI          </option>
+          <option>MN          </option>
+          <option>MO          </option>
+          <option>MS          </option>
+          <option>MT          </option>
+          <option>NB          </option>
+          <option>NC          </option>
+          <option>ND          </option>
+          <option>NE          </option>
+          <option>NF          </option>
+          <option>NH          </option>
+          <option>NJ          </option>
+          <option>NM          </option>
+          <option>NS          </option>
+          <option>NT          </option>
+          <option>NU          </option>
+          <option>NV          </option>
+          <option>NY          </option>
+          <option>OH          </option>
+          <option>OK          </option>
+          <option>ON          </option>
+          <option>OR          </option>
+          <option>PA          </option>
+          <option>PE          </option>
+          <option>PR          </option>
+          <option>QC          </option>
+          <option>RI          </option>
+          <option>SC          </option>
+          <option>SD          </option>
+          <option>SK          </option>
+          <option>TN          </option>
+          <option>TX          </option>
+          <option>UT          </option>
+          <option>VA          </option>
+          <option>VI          </option>
+          <option>VT          </option>
+          <option>WA          </option>
+          <option>WI          </option>
+          <option>WV          </option>
+          <option>WY          </option>
+          <option>YT        </option>
+        </select>
+            </td>
+      </tr>
+    <tr> 
+      <td class="rowcss"><b>Postal 
+        Code: </b>  
+         *
+        
+        <br>
+        <input name="zip" id="zip"  type="text" maxlength="9"  style="max-width:500px !important"  size="9"  />
+        - 
+        <input type="text" name="zip4" size="4" maxlength="4" style="max-width:100px !important" />
+             </td>
+      </tr>
+    <tr> 
+      <td class="rowcss"><b>County:</b>   
+        <br>
+        
+          <input type="text" name="county" class="textbox" style="width:90%;max-width:220px" maxlength="90" />
+              </td>
+      </tr>
+    <tr> 
+      <td class="rowcss"><b class="colorstic">Country:</b>  <br> 
+        
+          <input type="text" name="country" class="textbox" style="width:90%;max-width:220px" maxlength="90" value="United States" />
+            </td>
+      </tr>
+    <tr> 
+      <td valign="top" class="rowcss"><b>Phone:</b> <br> 
+        <input name="phone" id="phone"  type="text" maxlength="90"  size="15"  />      <br /></td>
+      </tr>
+    <tr>
+      <td valign="top" class="rowcss"><b>Cell Phone:</b> <br>
+        <input name="cellphone" id="cellphone"  type="text" maxlength="90"  size="15"  onkeyup="mask_onValueChanged();" onfocus="mask_onSetFocus(this, '9999999999');" onblur="mask_onKillFocus();" /><br />
+        <span class="smallfonttext">Format (no spaces or dashes): xxxxxxxxxx</span>
+        
+          <strong><br />
+            Select Your Cell Phone Provider:<br />
+            <label>
+              <select name="CellProvider" id="CellProvider">
+                <option value="none" selected="selected">-Select One-</option>
+<option value="msg.acsalaska.com">ACS Wireless</option>
+ <option value="mms.aiowireless.net">AIO Wireless</option>
+ <option value="ALASKADIGITEL.COM">Alaska Digital</option>
+         <option value="sms.alltelwireless.com">Alltel</option>
+         <option value="mms.alltelwireless.com">Alltel MMS</option>
+              <option value="paging.acswireless.com">Ameritech</option>
+              <option value="txt.att.net">AT&amp;T</option>
+              <option value="mms.att.net">AT&amp;T MMS</option>
+             
+              <option value="txt.bellmobility.ca">Bell Mobility</option>
+              <option value="txt.bell.ca">Bell Mobility Canada</option>
+              <option value="myboostmobile.com">Boost</option>
+              <option value="cellcom.quiktxt.com">Cellcom</option>
+              <option value="mobile.celloneusa.com">CellularOne</option>
+              <option value="mycellone.com">CellularOne West</option>
+              <option value="csouth1.com">Cellular South</option>
+              <option value="cwemail.com">Centennial Wireless</option>
+               <option value="gocbw.com">Cincinnati Bell Wireless</option>
+               <option value="txt.att.net">Consumer Cellular</option>
+               <option value="messaging.sprintpcs.com">Credo Mobile</option>
+              <option value="mms.cricketwireless.net">Cricket</option>
+              <option value="sms.edgewireless.com">Edge Wireless</option>
+              <option value="fido.ca">Fido Canada</option>
+              <option value="mms.att.net">FirstNet At&T</option>
+              <option value="vtext.com">FirstNet (Verizon)</option>
+              <option value="gmail.com">Gmail</option>
+              <option value="msg.fi.google.com">Google Project Fi</option>
+              <option value="inland3g.com">Inland Cellular</option>
+              <option value="msg.koodomobile.com">Koodo Canada</option>
+              <option value="mymetropcs.com">Metro PCS</option>
+              <option value="m1.com.sg">MobileOne</option>
+              <option value="SMS.MTAWIRELESS.COM">MTA Telecom</option>
+              <option value="text.mtsmobility.com">MTS Mobility</option>
+              <option value="sms.nex-techwireless.com">Nex-Tech</option>
+              <option value="messaging.nextel.com">Nextel</option>
+              <option value="pcs.ntelos.com">Ntelos</option>
+              <option value="pcs.rogers.com">Rogers/Tbaytel Mobility</option>
+              <option value="sms.pscel.com">PCS Wireless</option>
+              <option value="pager.qualcomm.com">Qualcomm</option>
+              <option value="qwestmp.com">Qwest</option>
+              <option value="text.republicwireless.com">Republic Wireless</option>
+              <option value="sms.sasktel.com">Sasktel Mobility</option>
+               <option value="smtext.com">Simple Mobile</option>
+              <option value="pm.sprint.com">Sprint MMS</option>
+              <option value="messaging.sprintpcs.com">Sprint PCS</option>
+              <option value="mypixmessages.com">StraightTalk</option>
+              <option value="pcs.rogers.com">Tbaytel Mobility/Rodgers</option>
+              <option value="msg.telus.com">Telus Mobility</option>
+              <option value="mms.thumbcell.com">Thumb Cellular</option>
+             <option value="message.ting.com">Ting</option> 
+              <option value="tmomail.net">T-Mobile</option>
+              <option value="tmail.com">T-Mobile Sidekick</option>
+              <option value="vtext.com">Total Wireless</option>
+              <option value="mmst5.tracfone.com">Tracfone Direct</option>
+              <option value="union-tel.com">Union Wireless</option>
+              <option value="email.uscc.net">US Cellular</option>
+              <option value="viaerosms.com">Viaero Wireless</option>
+              <option value="vtext.com">Verizon Wireless</option>
+              <option value="vzwpix.com">Verizon Wireless MMS</option>
+              <option value="vmobl.com">Virgin Mobile</option>
+              <option value="vmobile.ca">Virgin Mobile Canada</option>
+              <option value="txt.windmobile.ca">Wind Mobile</option>
+              <option value="vtext.com">Xfinity Mobile</option>
+              
+              </select>
+            </label>
+            <br />
+            Send Me Text Message Alerts:<br />
+            <label>
+              <select name="AllowTextAlerts" id="AllowTextAlerts">
+                <option value="1" selected="selected">YES</option>
+                <option value="0">NO</option>
+              </select>
+            </label>
+            </strong>
+            
+        
+        
+        </td>
+      </tr>
+    <tr> 
+      <td valign="top" class="rowcss"><b>E-Mail 
+        Address:</b> <b> *</b> <br>
+ <input name="email" type="text" maxlength="75"  style="width:90%;max-width:220px"  class="textbox"  id="email"  />      <br />
+        <b>
+          <input type="checkbox" name="viewemail" value="1" />
+</b>Allow other members to view my email address</td>
+      </tr>
+    <tr>
+      <td valign="top" nowrap="nowrap" class="rowcss"><b>Confirm E-Mail 
+        Address:</b> <b> *</b><br>
+        <input name="email_confirm" id="email_confirm"  type="text" maxlength="75"  style="width:90%;max-width:220px"  class="textbox"  />
+        <br /></td>
+      </tr>
+   
+    <tr> 
+      <td class="rowcss"><b>
+        
+          Member #
+          
+        :</b>  * <br>
+        <b>
+          <input name="employeeID" id="employeeID"  type="text" maxlength="30"  style="width:90%;max-width:220px"  class="textbox"  />
+</b></td>
+      </tr>
+    
+    <tr> 
+      <td class="rowcss"><b>
+        
+          Local #
+          
+        :</b> <b>
+          <br>
+          <select name="localnum">
+            <option value="" selected="selected">--Select One--</option>
+            
+              <option value="194">IBEW Local </option>
+              
+            </select>
+</b></td>
+      </tr>
+    
+    <tr> 
+      <td class="rowcss"><b>
+        
+          Trade
+          
+        :</b> <br>
+        <b>
+          <select name="Trade">
+            <option value="" selected="selected">--Select One--</option>
+            
+              <option value="AIW">Apprentice Inside Wiremen</option>
+              
+              <option value="AL">Apprentice Lineman</option>
+              
+              <option value="BACU">Claiborne Electri</option>
+              
+              <option value="ex board">Eboard </option>
+              
+              <option value="JIW">Journeyman Inside Wireman</option>
+              
+              <option value="JL">Journeyman Lineman</option>
+              
+              <option value="NC">Negotiations Committee</option>
+              
+              <option value="S">Signman</option>
+              
+              <option value="BAVU">Valley Electric</option>
+              
+            </select>
+</b></td>
+      </tr>
+    
+   
+    <tr> 
+      <td valign="top" nowrap class="rowcss"><b>Choose 
+        Username:</b> *<br> 
+        <b>
+          <input name="username" id="username"  type="text" maxlength="30"  style="width:90%;max-width:220px"  class="textbox"  />
+           <br />
+  </b>(DO NOT 
+        use spaces)</td>
+      </tr>
+    <tr> 
+      <td valign="top" nowrap="nowrap" class="rowcss"><b>Choose 
+        Password:</b> * <br>
+        <b>
+        <input name="password" id="password"  type="password" maxlength="30"  style="width:90%;max-width:220px"  class="textbox"  onkeyup="checkPasswordStrength(this.value)"  />
+</b></td>
+      </tr>
+    <tr>
+      <td valign="top" class="rowcss"><table border="0" cellspacing="0" cellpadding="0">
+        <tr>
+          <td valign="top"><!-- Start: Password strength display area-->
+            Password Strength:<br />
+            <div id="password_strength" style="display: none; margin-top: 5px; margin-left:5px;">
+              <div style="width: 130px; border: #CCCCCC 1px solid;">
+                <div id="progress_bar" style="height: 10px; border: #FFFFFF 0px solid; font-size: 1px; background-color: #FFD700;"></div>
+              </div>
+              <span id="strength_text" style="font-family: Arial; font-size: 12px; color: #888888;">Weak</span>
+              <input type="hidden" name="strength_id" id="strength_id" value="1" />
+            </div>
+            <br />
+            <span class="strew style3">Strong passwords 
+              contain 3 of the following items and at least 6 characters: <br />
+              <br />
+              - Uppercase Letters <br />
+              - Lowercase Letters <br />
+              - Numbers<br />
+              - Symbols</span>
+            <!-- End: Password strength display area--></td>
+        </tr>
+      </table></td>
+    </tr>
+    
+    <input type="hidden" name="op" value="new user" />
+    <tr> 
+      <td> <b>Click 
+        the Preview button below to review the registration information on the next page.</b><b><br />
+  <input type="submit" value="Preview Registration Info" class="buttoncolor" />
+  
+    <input type="hidden" name="zone" value="/unionactive/user_preview_signup.cfm" />
+    <input type="hidden" name="code" value="none" />
+    <input type="hidden" name="CreateDate" value="{ts '2026-07-22 10:13:24'}" />
+   <br />
+        * Required Fields</b></td>
+      </tr>
+  </table>
+</form>
+<script  type="text/javascript">
+// set focus to each field with a mask, to apply default mask to initial value
+if( document.getElementById )
+{
+    document.getElementById('cellphone').focus();
+    // set focus to first field in the form
+    if( document.getElementById('firstname').type == "text" )
+    {
+        document.getElementById('firstname').focus();
+    }
+}
+if( document.all )
+{
+    document.all['cellphone'].focus();
+    // set focus to first field in the form
+    if( document.all('firstname').type == "text" )
+    {
+        document.all['firstname'].focus();
+    }
+}
+</script>
+
+
+
+<!--Log User-->
+<!--Log User-->
+
+                        </div>
+                      </td>
+                    </tr>
+                  </table></td>
+              </tr>
+          </table></td>
+            
+          
+          
+            <td valign="top" bgcolor="#000000" class="rightcolumn">
+            
+            <div id="rightcolumnspot" dojotype="dijit.layout.ContentPane" style="z-index:-5; overflow:visible">
+          
+            
+                
+                <table width="100%" border="0" cellpadding="0" cellspacing="0" class="righttable">
+                
+                
+                  <tr>
+                    <td class="modulebottomspace">
+                    <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                    <tr>
+                          <td>
+                               
+  <table width="100%" border="0" cellspacing="0" cellpadding="0" id="loginmodulecontainer" class="loginmodulecontainer">
+  <tr> 
+    <td class="LTEdge"></td>
+    <td align="center" class="TopEdge"><span class="loginmoduletitle">Member Login</span></td>
+    <td class="RTEdge"></td>
+  </tr>
+  <tr> 
+    <td class="LeftEdge"><img src="images/spacer.png" width="10" height="10" /></td>
+<td>                      
+    <table width="100%" border="0" cellspacing="0" cellpadding="2" class="loginmodulebox">
+<tr> 
+            <td> 
+                  
+            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="loginmodulecontent">
+<tr> 
+                  
+                  <td nowrap="nowrap"> <form name="form2" id="form2" action="index.cfm" method="post" onsubmit="return _CF_checkform2(this)">
+                    <table width="100%" border="0" cellspacing="0" cellpadding="4" class="loginmodulecontent">
+                <tr>
+                        <td>Username: <br />
+                    <input name="username" id="username"  type="text" size="14"  class="loginfield"  />
+                    <br />
+                          Password:<br />
+                          
+                          <input name="password" id="password"  type="password" size="14"  class="loginfield"  />
+                    <br />
+                    <input type="submit" name="Submit2" value="Login" class="buttoncolor" />
+                    <input type="hidden" name="action" value="login" />
+ 
+          <input type="hidden" name="zone" value="/unionactive/view_page.cfm" />
+        
+  <input type="hidden" name="homeID" value="1" />
+
+  <input type="hidden" name="formID" value="1" />
+
+  <input type="hidden" name="page" value="Dispatch20and20Jobline" />
+
+                           <br />
+                           Not registered yet?<br />
+  <a href="?zone=/unionactive/user_signup.cfm" class="loginmodulecontent">Click Here 
+    to sign-up</a><br />
+    <br />
+                         
+                         <a href="?zone=/unionactive/lost_login.cfm" class="loginmodulecontent" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/lost_login.cfm');return false;">Forgot Your 
+                          Login?</a></td>
+                </tr>
+              </table>  </form>
+           </td>
+         
+                    </tr>
+                  </table>                </td>
+              </tr>
+            </table>                </td>
+      <td class="RightEdge"><img src="images/spacer.png" width="10" height="10" /></td>
+  </tr>
+  <tr> 
+    <td class="BLEdge"></td>
+    <td class="BottomEdge"></td>
+    <td class="BREdge"></td>
+  </tr>
+</table>
+ 
+                                                   </td>
+                        </tr>
+                      </table></td>
+                  </tr>
+                  
+                  <tr>
+                    <td class="modulebottomspace">
+                    <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                    <tr>
+                          <td>
+                              <div><a href="http://ibew194.workingsystems.com" target="_blank"><img alt="" src="/Pay%20Dues%20Online%20image%20red.png" style="width: 200px; height: 200px;" /></a></div>
+
+                                                   </td>
+                        </tr>
+                      </table></td>
+                  </tr>
+                  
+                  <tr>
+                    <td class="modulebottomspace">
+                    <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                    <tr>
+                          <td>
+                              <div><a href="https://www.facebook.com/ibew.oneninefour"><img alt="" src="/find-us-on-facebook-logo.jpg" style="width: 200px; height: 60px;" /></a></div>
+
+                                                   </td>
+                        </tr>
+                      </table></td>
+                  </tr>
+                  
+                  <tr>
+                    <td class="modulebottomspace">
+                    <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                    <tr>
+                          <td>
+                              <DIV id="smallcalendarspot" style="height:194px; overflow:visible">
+
+  
+
+<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" id="calendarmodulecontainer">
+  <TR> 
+    <TD class=LTEdge> </td>
+    <TD class=TopEdge><table width="100%" border="0" cellspacing="0" cellpadding="0" class=topedge>
+      <tr>
+        <td width="2%" nowrap="nowrap"><a href="?zone=/unionactive/calendar.cfm&amp;thisdate={ts '2026-06-01 00:00:00'}" class="calendarmoduletitle" onclick="flipcalendar('index_blank.cfm?zone=Modules/calendar_small_mod.cfm&thisdate229=06/01/2026');return false;">&lt;&lt;</a></td>
+        <td width="96%" align="center" nowrap="nowrap">
+      
+          <a href="?zone=/unionactive/calendar.cfm" class="calendarmoduletitle" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/calendar.cfm&thisdate=07/01/2026');return false;"><b>July 2026</b></a>
+          
+          </td>
+        <td width="2%" align="right" nowrap="nowrap"><a href="?zone=/unionactive/calendar.cfm&amp;thisdate={ts '2026-08-01 00:00:00'}" class="calendarmoduletitle" onclick="flipcalendar('index_blank.cfm?zone=Modules/calendar_small_mod.cfm&thisdate229=08/01/2026');return false;">&gt;&gt;</a></td>
+      </tr>
+    </table></td>
+    <TD class=RTEdge></td>
+  </TR>
+  <TR> 
+    <TD class=LeftEdge><img src="images/spacer.png" width="10" height="10" /></td>
+  <TD>                      
+            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="2" class=calendarmodulebox>
+              <TR> 
+                <TD> 
+                  <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" class=calendarmodulecontent>
+                    <TR> 
+                      <TD><table border="0" cellspacing="0" cellpadding="0" align="center" width="100%">
+          <tr> 
+            <td> 
+              <table border="0" cellspacing="1" cellpadding="2" align="center" width="100%" class=calendarmodulecontainer>
+                <tr align="center"> 
+                  <td background="images/messageboard_head_03.jpg"><b><span>S</span></b></td>
+                  <td background="images/messageboard_head_03.jpg"><b><span>M</span></b></td>
+                  <td background="images/messageboard_head_03.jpg"><b><span>T</span></b></td>
+                  <td background="images/messageboard_head_03.jpg"><b><span>W</span></b></td>
+                  <td background="images/messageboard_head_03.jpg"><b><span>T</span></b></td>
+                  <td background="images/messageboard_head_03.jpg"><b><span>F</span></b></td>
+                  <td background="images/messageboard_head_03.jpg"><b><span>S</span></b></td>
+                </tr>
+                
+                <tr align="center" valign="top"> 
+                  
+                  <td bgcolor="#ececec"> 
+                    <b><a href="?zone=/unionactive/view_calendar_multi.cfm&calendarID=13613054&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                    
+                    </span></a></b> </td>
+                  
+                  <td bgcolor="#ffffff"> 
+                    <b><a href="?zone=/unionactive/view_calendar_multi.cfm&calendarID=13613054&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                    
+                    </span></a></b></td>
+                  
+                  <td bgcolor="#ffffff"> 
+                    <b><a href="?zone=/unionactive/view_calendar_multi.cfm&calendarID=13613054&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                    
+                    </span></a></b></td>
+                  
+                  <td bgcolor="#7fff00"> 
+                    <b><a href="?zone=/unionactive/view_calendar_multi.cfm&calendarID=13613054&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                    1 
+                    </span></a></b></td>
+                  
+                  <td bgcolor="#7fff00"> 
+                    <b><a href="?zone=/unionactive/view_calendar_multi.cfm&calendarID=13613730&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                    2 
+                    </span></a></b></td>
+                  
+                  <td  bgcolor="#ff0000"> 
+                    <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13616768&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#ffffff;font-size:12px;"> 
+                    3 
+                    </span></a></b></td>
+                  
+                  <td bgcolor="#ff0000"> 
+                    <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13616769&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#ffffff;font-size:12px;"> 
+                    4 
+                    </span></a></b></td>
+                </tr>
+                
+                  <tr align="center" valign="top"> 
+                    
+                    <td bgcolor="#ececec"> 
+                      <b><span > 
+                      5 
+                      </span></b></td>
+                    
+                    <td bgcolor="#c0c0c0"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13452583&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      6 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13616857&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      7 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13617795&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      8 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13618524&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      9 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13618619&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      10 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#ececec"> 
+                      <b><span > 
+                      11 
+                      </span></b></td>
+                  </tr>
+                
+                  <tr align="center" valign="top"> 
+                    
+                    <td bgcolor="#ececec"> 
+                      <b><span > 
+                      12 
+                      </span></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13619864&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      13 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13630767&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      14 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13631839&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      15 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13631843&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      16 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13631844&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      17 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#ececec"> 
+                      <b><span > 
+                      18 
+                      </span></b></td>
+                  </tr>
+                
+                  <tr align="center" valign="top"> 
+                    
+                    <td bgcolor="#ececec"> 
+                      <b><span > 
+                      19 
+                      </span></b></td>
+                    
+                    <td bgcolor="#7b68ee"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=12746795&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#ffff00;font-size:12px;"> 
+                      20 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13632807&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      21 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#7fff00"> 
+                      <b><a href="?zone=/unionactive/view_calendar.cfm&calendarID=13632811&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="color:#000000;font-size:12px;"> 
+                      22 
+                      </span></a></b></td>
+                    
+                    <td bgcolor="#ffffff"> 
+                      <b><span > 
+                      23 
+                      </span></b></td>
+                    
+                    <td bgcolor="#ffffff"> 
+                      <b><span > 
+                      24 
+                      </span></b></td>
+                    
+                    <td bgcolor="#ececec"> 
+                      <b><span > 
+                      25 
+                      </span></b></td>
+                  </tr>
+                
+                  <tr align="center" valign="top"> 
+                    
+                    <td bgcolor="#ececec"> 
+                      <b><span > 
+                      26 
+                      </span></b></td>
+                    
+                    <td bgcolor="#ffffff"> 
+                      <b><span > 
+                      27 
+                      </span></b></td>
+                    
+                    <td bgcolor="#ffffff"> 
+                      <b><span > 
+                      28 
+                      </span></b></td>
+                    
+                    <td bgcolor="#ffffff"> 
+                      <b><span > 
+                      29 
+                      </span></b></td>
+                    
+                    <td bgcolor="#ffffff"> 
+                      <b><span > 
+                      30 
+                      </span></b></td>
+                    
+                    <td bgcolor="#ffffff"> 
+                      <b><span > 
+                      31 
+                      </span></b></td>
+                    
+                    <td bgcolor="#ececec"> 
+                      <b><span > 
+                      
+                      </span></b></td>
+                  </tr>
+                
+              </table>            </td>
+          </tr>
+        </table></TD>
+                    </TR>
+                  </TABLE>                </TD>
+              </TR>
+            </TABLE>
+      </TD>
+             <TD class=RightEdge><img src="images/spacer.png" width="10" height="10" /></td>
+  </TR>
+  <TR> 
+    <TD class=BLEdge></td>
+    <TD class=BottomEdge></td>
+    <TD class=BREdge></td>
+  </TR>
+</TABLE>
+
+
+</DIV>
+
+                                                   </td>
+                        </tr>
+                      </table></td>
+                  </tr>
+                  
+                  <tr>
+                    <td class="modulebottomspace">
+                    <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                    <tr>
+                          <td>
+                              
+
+<table width="100%" border="0" cellspacing="0" cellpadding="0" id="upcomingmodulecontainer" class="upcomingmodulecontainer">
+  <tr> 
+    <td class="LTEdge"> </td>
+    <td align="center" class="TopEdge"><span class="upcomingmoduletitle">Upcoming Events</span></td>
+    <td class="RTEdge"></td>
+  </tr>
+  <tr> 
+    <td class="LeftEdge"><img src="images/spacer.png" width="10" height="10" /></td>
+<td>                      
+<table width="100%" border="0" cellspacing="0" cellpadding="2" class="upcomingmodulebox">
+<tr> 
+          <td> 
+                  
+            <table width="100%" border="0" cellspacing="0" cellpadding="0" class="upcomingmodulecontent">
+               
+                <tr> 
+                  <td> 
+                    <table width="100%" border="0" cellspacing="2" cellpadding="0">
+                      <tr>
+                        <td><a href="#top" class="upcomingmodulecontent" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/view_calendar.cfm&amp;startdate=07/01/2026&amp;calendarID=13632811&amp;thisdate=07/01/2026');">10 Calls for Caddo Electric at Fiberbond working 5-10's +8 every other Saturday PAYING $10% ABOVE SCALE</a><br />
+                            <b>Jul 22, 2026</b><br />
+                          </td>
+                      </tr>
+                    </table>                  </td>
+                </tr>
+               
+                <tr> 
+                  <td> 
+                    <table width="100%" border="0" cellspacing="2" cellpadding="0">
+                      <tr>
+                        <td><a href="#top" class="upcomingmodulecontent" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/view_calendar.cfm&amp;startdate=07/01/2026&amp;calendarID=13632812&amp;thisdate=07/01/2026');">20 Open JW Long Call for EMS Electric working at FiberBond 5-10's + every other sat ( WITH 10% WAGE INCREASE ABOVE SCALE )</a><br />
+                            <b>Jul 22, 2026</b><br />
+                          </td>
+                      </tr>
+                    </table>                  </td>
+                </tr>
+               
+                <tr> 
+                  <td> 
+                    <table width="100%" border="0" cellspacing="2" cellpadding="0">
+                      <tr>
+                        <td><a href="#top" class="upcomingmodulecontent" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/view_calendar.cfm&amp;startdate=07/01/2026&amp;calendarID=13632813&amp;thisdate=07/01/2026');">Payne Electric needs 1 JW for Service work</a><br />
+                            <b>Jul 22, 2026</b><br />
+                          </td>
+                      </tr>
+                    </table>                  </td>
+                </tr>
+               
+                <tr> 
+                  <td> 
+                    <table width="100%" border="0" cellspacing="2" cellpadding="0">
+                      <tr>
+                        <td><a href="#top" class="upcomingmodulecontent" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/view_calendar.cfm&amp;startdate=07/01/2026&amp;calendarID=13632814&amp;thisdate=07/01/2026');">Copeland needs 1 JW working 4-10's at King Oaks V Apts. for 4-6 months (ROMEX CALL)</a><br />
+                            <b>Jul 22, 2026</b><br />
+                          </td>
+                      </tr>
+                    </table>                  </td>
+                </tr>
+               
+                <tr> 
+                  <td> 
+                    <table width="100%" border="0" cellspacing="2" cellpadding="0">
+                      <tr>
+                        <td><a href="#top" class="upcomingmodulecontent" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/view_calendar.cfm&amp;startdate=07/01/2026&amp;calendarID=13632817&amp;thisdate=07/01/2026');">Jack Spring Electrical needs 1 JL long call.</a><br />
+                            <b>Jul 22, 2026</b><br />
+                          </td>
+                      </tr>
+                    </table>                  </td>
+                </tr>
+              
+                  </table>                </td>
+              </tr>
+            </table>                </td>
+    <td class="RightEdge"><img src="images/spacer.png" width="10" height="10" /></td>
+  </tr>
+  <tr> 
+    <td class="BLEdge"></td>
+    <td class="BottomEdge"></td>
+    <td class="BREdge"></td>
+  </tr>
+</table>
+
+              
+
+                                                   </td>
+                        </tr>
+                      </table></td>
+                  </tr>
+                  
+                  <tr>
+                    <td class="modulebottomspace">
+                    <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                    <tr>
+                          <td>
+                              
+
+<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" id="linksmodulecontainer" class="linksmodulecontainer">
+<TR> 
+    <TD class=LTEdge> </td>
+    <TD align="center" class=TopEdge><span class="linksmoduletitle">Important Links</span></td>
+    <TD class=RTEdge></td>
+  </TR>
+  <TR> 
+    <TD class=LeftEdge><img src="images/spacer.png" width="10" height="10" /></td>
+<TD>                      
+            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="2" class="linksmodulebox">
+              <TR> 
+                <TD> 
+                  <TABLE WIDTH="100%" BORDER="0" CELLSPACING="4" CELLPADDING="5">
+                    
+                      <tr>
+    <td><A href="http://www.aflcio.org/" target="_blank" class="linksmodulecontent">National AFL-CIO</A></td></tr>
+                      <tr>
+    <td><A href="http://www.ibew.org" target="_blank" class="linksmodulecontent"><img src="/images/IBEW_LOGO50.jpg" border=0 alt="Visit www.ibew.org!"></A></td></tr>
+                      <tr>
+    <td><A href="http://ibewfifthdistrict.org/" target="_blank" class="linksmodulecontent">IBEW 5TH DISTRICT</A></td></tr>
+                      <tr>
+    <td><A href="http://www.ibewhourpower.com" target="_blank" class="linksmodulecontent"><img src="/images/HP_LOGO50.jpg" border=0 alt="Visit www.ibewhourpower.com!"></A></td></tr>
+                      <tr>
+    <td><A href="http://www.ibewhourpower.com/" target="_blank" class="linksmodulecontent">IBEW HOURPOWER</A></td></tr>
+                      <tr>
+    <td><A href="http://www.njatc.org" target="_blank" class="linksmodulecontent"><img src="/images/NJATC_LOGO50.jpg" border=0 alt="Visit www.njatc.org!"></A></td></tr>
+                      <tr>
+    <td><A href="https://www.electricaltrainingalliance.org" target="_blank" class="linksmodulecontent">Electrical Training Alliance</A></td></tr>
+                      <tr>
+    <td><A href="http://www.electrictv.net" target="_blank" class="linksmodulecontent"><img src="/images/ETV_LOGO75.jpg" border=0 alt="Visit www.electrictv.net!"></A></td></tr>
+                      <tr>
+    <td><A href="http://www.electrictrifyingcareers.com" target="_blank" class="linksmodulecontent"><img src="/images/EC_LOGO50.jpg" border=0 alt="Visit www.electrictrifyingcareers.com!"></A></td></tr>
+                      <tr>
+    <td><A href="http://www.thequalityconnection.org" target="_blank" class="linksmodulecontent"><img src="/images/QC_LOGO50.jpg" border=0 alt="Visit www.thequalityconnection.org!"></A></td></tr>
+                      <tr>
+    <td><A href="http://www.bctd.org" target="_blank" class="linksmodulecontent"><img src="/images/BCTD_LOGO50.jpg" border=0 alt="Visit www.bctd.org!"></A></td></tr>
+                      <tr>
+    <td><A href="http://www.necanet.org/" target="_blank" class="linksmodulecontent">NECA</A></td></tr>
+                      <tr>
+    <td><A href="http://www.savrx.com" target="_blank" class="linksmodulecontent">SAVRX</A></td></tr>
+                      <tr>
+    <td><A href="http://www.nebfonline.org" target="_blank" class="linksmodulecontent">National Electrical Benefit Fund</A></td></tr>
+                      <tr>
+    <td><A href="http://www.unionplus.org" target="_blank" class="linksmodulecontent">Union Plus Benefits</A></td></tr>
+                      <tr>
+    <td><A href="http://www.bossierfcu.org" target="_blank" class="linksmodulecontent">ENVISION CREDIT UNION</A></td></tr>
+                      <tr>
+    <td><A href="http://www.UnionSportsmen.org" target="_blank" class="linksmodulecontent">Union Sportsmen's Alliance</A></td></tr>
+                  </TABLE>                </TD>
+              </TR>
+            </TABLE>                </TD>
+              <TD class=RightEdge><img src="images/spacer.png" width="10" height="10" /></td>
+  </TR>
+  <TR> 
+    <TD class=BLEdge></td>
+    <TD class=BottomEdge></td>
+    <TD class=BREdge></td>
+  </TR>
+</TABLE>
+
+                                                   </td>
+                        </tr>
+                      </table></td>
+                  </tr>
+                  
+              </table>
+              
+              
+              </div>
+              
+              
+              </td>
+          
+          
+          
+        </tr>
+      </table></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" class="tableinner">
+       <table width="100%" border="0" cellspacing="0" cellpadding="0" class="bottomtable">
+        <tr>
+          <td rowspan="2" align="left" valign="top" nowrap>
+            
+            <b>International Brotherhood of Electrical Workers Local 194</b><br>
+            Copyright &copy; 2026, All Rights Reserved.<br>
+            Powered By <b><A href="http://www.unionactive.com" target="_blank" class="bottomtablelink">UnionActive&#153;</A></b>
+            
+              <br><br>
+  
+
+
+
+<TABLE cellspacing="0" cellpadding="1" style="border-color:#666666; border:1px; border-style:solid">
+  <TR> 
+    <TD> 
+      <TABLE width="100%" border="0" cellspacing="0" cellpadding="3">
+        <TR> 
+          <TD> 
+            <DIV align="center"> 373111 hits since Sep 01, 2006 </DIV>
+          </TD>
+        </TR>
+      </TABLE>
+    </TD>
+  </TR>
+</TABLE>
+
+</td>
+          <td width="180" align="center" valign="top"><a href="http://www.unions-america.com" target="_blank">
+            <img src="images/UALOGO.jpg" alt="Visit Unions-America.com!" width="186" height="82" hspace="0" vspace="0" border="0" title="Visit Unions-America.com"></a></td>
+          </tr>
+        <tr>
+          <td align="right" valign="top"><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td align="right"><br>
+  <a href="#top"><img src="../images/footer_anchor.png" onClick="topofpage();return false" alt="Top of Page image" border="0" title="Top of Page" width="25" height="15"></a></td>
+              
+              </tr>
+  </table></td>
+          </tr>
+        </table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
+
+
+

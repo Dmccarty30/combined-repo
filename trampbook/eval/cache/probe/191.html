@@ -1,0 +1,1811 @@
+<!DOCTYPE html>
+<html>
+<head><script type="text/javascript" src="/js/cfform.js"></script>
+<script type="text/javascript" src="/js/masks.js"></script>
+
+
+<title>IBEW Local 191 | Dispatch</title>
+
+<script src='https://cdnjs.cloudflare.com/ajax/libs/jquery/2.1.3/jquery.min.js'></script>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta charset="UTF-8">
+<base href="/" />
+<link rel="stylesheet" type="text/css" href="https://ajax.googleapis.com/ajax/libs/dojo/1.14.1/dijit/themes/tundra/tundra.css">
+<link rel="icon" href="/favicon.png" sizes="32x32" />
+<link rel="stylesheet" href="custom_site.css" type='text/css'>
+<link rel="stylesheet" href="adminsite.css" type='text/css'>
+<link rel="stylesheet" href="https://server7.unionactive.com/css/w3.css" type='text/css'>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link href='https://fonts.googleapis.com/css?family=Lato:400,700' rel='stylesheet' type='text/css'>
+<link rel="stylesheet" href="site2a.css" type='text/css'>
+<script src="//ajax.googleapis.com/ajax/libs/dojo/1.14.1/dojo/dojo.js" djConfig="parseOnLoad:true"></script>
+<script src="js/site.js" type="text/javascript"></script>
+
+
+<script type="text/javascript">
+	dojo.require("dojox.widget.Dialog");
+
+function showlogin() {
+	
+dijit.byId('loginbox').show();
+}
+
+
+</script>
+
+<style type="text/css">
+body, html {
+	font-family: "Lato", serif !important;
+	font-size: 18px;
+	margin: 0;
+	padding: 0;
+	color: #333;
+	background-color: #fff;
+	line-height:normal !important
+}
+
+
+img {margin-bottom:auto !important}
+#titletext{font-size:28px; margin-top:18%}
+.resp33{width:33% !important; }
+
+
+.tableinner {
+!important; position:relative;
+
+	background-clip:padding-box;
+	/*box-shadow: 0px 0px 0px 25px rgba(255,255,255,255);*/
+		max-width:1400px;
+		
+}
+
+#tableinnerpaddiv{padding:15px}
+
+@media only screen and (max-width: 1150px){
+	.leftcolumn{ display:none}
+	.rightcolumn{ display:none}
+	#maincolumnspot img {width:auto !important; max-width:100% !important}
+	#tableinnerpaddiv{padding:15px}
+}
+
+
+@media only screen and (max-width: 760px){
+
+	#titletext{font-size:12px; margin-top:6%}
+.resp33{width:auto !important; }
+
+#maincolumnspot img  {max-width:100% !important; height:auto !important; }
+/*table  { width:100% !important; height:auto !important; }*/
+iframe  { width:100% !important; }
+
+.responsive tr td {width:100% !important; height:auto !important; display:block !important;}
+
+#maincolumnspot a:link {
+
+  /* These are technically the same, but use both */
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+
+  -ms-word-break: break-all;
+  /* This is the dangerous one in WebKit, as it breaks things wherever */
+  word-break: break-all;
+  /* Instead use this non-standard one: */
+  word-break: break-word;
+
+  /* Adds a hyphen where the word breaks, if supported (No Blink) */
+  -ms-hyphens: auto;
+  -moz-hyphens: auto;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+
+}
+}
+
+.highlighthead {
+	font-size: 16px;
+	font-weight:bold;
+	font-family:Verdana, Geneva, sans-serif;
+}
+
+</style>
+
+<script type="text/javascript">
+<!--
+    _CF_checkCFForm_1 = function(_CF_this)
+    {
+        //reset on submit
+        _CF_error_exists = false;
+        _CF_error_messages = new Array();
+        _CF_error_fields = new Object();
+        _CF_FirstErrorField = null;
+
+
+        //display error messages and return success
+        if( _CF_error_exists )
+        {
+            if( _CF_error_messages.length > 0 )
+            {
+                // show alert() message
+                _CF_onErrorAlert(_CF_error_messages);
+                // set focus to first form error, if the field supports js focus().
+                if( _CF_this[_CF_FirstErrorField].type == "text" )
+                { _CF_this[_CF_FirstErrorField].focus(); }
+
+            }
+            return false;
+        }else {
+            return true;
+        }
+    }
+//-->
+</script>
+</head>
+
+<body id="body" class="tundra">
+
+<link rel="stylesheet" href="menu/styles2_top7.css" type="text/css">
+
+<script type="text/javascript">
+
+
+		
+function wipeinwhatsnew() {
+	
+	if (document.getElementById("whatsnewspace").style.display == 'none') { 
+	
+	var wipeArgs = {
+                node: "whatsnewspace"
+            }
+            dojo.fx.wipeIn(wipeArgs).play();
+			document.getElementById("arrowspot").style.backgroundPosition = '0px 0px'
+			
+}else{
+	
+	var wipeArgs = {
+                node: "whatsnewspace"
+            }
+            dojo.fx.wipeOut(wipeArgs).play();
+			dojo.style("whatsnewspace", "height", "");
+            dojo.style("whatsnewspace", "display", "block");
+			document.getElementById("arrowspot").style.backgroundPosition = '0px -10px'
+			
+}
+            
+        }
+		
+		function openRightMenu() {
+    document.getElementById("rightMenu").style.display = "block";
+}
+function closeRightMenu() {
+    document.getElementById("rightMenu").style.display = "none";
+}
+						 
+</script>
+<style type="text/css">
+<!--
+
+
+
+.searchbutton {
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	width: 100px;
+	height: 25px;
+	background-color: transparent;
+	 cursor:pointer;
+}
+.searchbox {
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	margin: 0px;
+	padding: 0px;
+	width: 100%;
+	outline:none;
+}
+.largeletter {
+	font-size: 85px;
+}
+
+.toplogo{  -moz-transition: all 250ms linear;
+  -webkit-transition: all 250ms linear;
+  -o-transition: all 250ms linear;
+  transition: all 250ms linear;
+ width: 140px;  margin-top:8px;  margin-bottom:8px !important;
+ position:relative; z-index:20;}
+  
+  #menuback{  -moz-transition: all 500ms linear;
+  -webkit-transition: all 500ms linear;
+  -o-transition: all 500ms linear;
+  transition: all 500ms linear; position:fixed; background-color:rgba(255,255,255,1.00); color:rgba(0,0,0,1.00);}
+  
+  #firstmenuback{position:relative;}
+  
+  #menubackholder{display:none; }
+
+.topnavtablesize {margin-bottom:0px; padding-left:4px; padding-right:8px;}
+
+.dropbtn a:hover {color:#fff !important}
+
+#headertitle{font-size:26px;-moz-transition: all 250ms linear;
+  -webkit-transition: all 250ms linear;
+  -o-transition: all 250ms linear;
+  transition: all 250ms linear; margin-left:5px; display:inline; margin-top:0px; font-weight:bold; margin-top:5px}
+  #headertitlemobile{display:none}	
+	 #mobilelogin{display:none}
+	 
+	 #topnav{
+	  background-color:rgba(255,255,255,1.00);
+	}
+
+.iconssocial{font-size:18px !important;
+ 
+	}
+	
+.iconssocial:hover{color:#E3BE00 !important}
+
+#accountbutton{display:none}
+
+.phonetext:Link {text-decoration:none; color:rgba(255,255,255,1.00); font-size:14px;}
+
+#backholdsup{margin-top:145px !important;}	
+
+.nfSubS{float:left; left: -50px !important;}
+.nfSubC .nfSubS{float:left; left: -270px !important;}
+.nfParent {background-image: url('/images/down-arrow.png');background-position:98% 50%; background-repeat:no-repeat;}
+.socialarea{display:inline-block;}
+.titletext{margin-left:0px; color:rgba(255,255,255,1.00);}
+
+.topnavlogospot{display:none}
+
+@media only screen and (max-width: 1150px){
+.menudivplace { display:none
+}
+.menudivplacelower { display:none
+}
+.titletext{margin-left:0px;}
+	.topnavtablesize {margin-bottom:0px; 
+	}
+	
+	.topnavlogospot{width:auto}
+	
+	#mobilehamburger{display:block}
+	
+.tablediv{display:block}	
+#backholdsup{margin-top:0px !important;
+	}
+#menuback{position:relative !important}
+#headertitle{font-size:20px !important; margin-left:2px; margin-top:0px}
+#menubackholder{display:none !important; visibility:hidden !important; height:0px !important; position:relative !important}
+.hideme{display:none !important; height:0px !important; max-height:0px}
+
+ #headertitlemobile{display:block; font-size:18px}
+ #mobilelogin{display:block; position:absolute; right:20px; top:80px}
+ .topbarbuttons{display:none}	
+	.topnavlogospot{display:block}
+}
+
+@media only screen and (max-width: 736px){
+
+	#toplogo{display:block}
+  #firstmenuback{position:relative}
+  	#backholdsup{margin-top:0px !important;
+	}
+	#menuback{position:relative}
+}
+
+
+@media only screen and (min-width: 1151px){
+
+.tablediv{display:table}	
+#mobilehamburger{display:none}
+#menuback{padding-top:0px; padding-bottom:0px;display:inline-block}
+}
+
+
+.titlegrievtrac{color:#FFF}
+-->
+</style>
+<a name="top"></a>
+
+<div style="display:table; width:100%; top:0; z-index:100;box-shadow: 0 6px 25px 0 rgba(0,0,0,0.06);" id="menuback">
+
+<div style="position:relative">
+    <div align="center" class="secondarybackcolor">
+    
+    
+    
+    <DIV style="max-width:98%; position:relative" align="right">
+    
+
+       
+    <style type="text/css">
+.iconssocial{font-size:35px;
+ -webkit-transition: 0.4s;
+    transition: 0.4s;
+	color:rgba(195,195,195,1.00)
+	}
+	
+.iconssocial:hover{color:rgba(0,49,148,1.00)
+	}	
+	
+	.iconspot{float:right}
+@media only screen and (max-width: 738px){
+	.respcell{width:100% !important}
+	.iconspot{margin-left: auto;
+    margin-right: auto; float:inherit; text-align:center;}
+}
+</style>
+
+
+<div style="position: relative;" class="socialarea">
+<table border="0" cellspacing="0" cellpadding="0" class="resptable" align="center">
+  <tbody>
+    <tr class="resprow">
+      <td class="respcell">
+        
+        <div class="iconspot" style="max-width:400px">  
+      <table border="0" cellspacing="5" cellpadding="1" style="max-width:400px !important">
+  <tr>
+  <td align="center">
+	<div align="center" style="margin-left:10px">
+	<a href="?zone=/unionactive/contact.cfm" title="Contact Us">
+    <i class="fa fa-envelope iconssocial">&nbsp;</i>
+    </a>
+    </div>
+    </td>
+    
+    <td align="center">
+	<div align="center" style="margin-left:10px">
+	<a href="http://facebook.com/IBEWLocal191/" title="Find us on Facebook" target="_blank">
+    <i class="fa fa-facebook-official iconssocial">&nbsp;</i>
+    </a>
+    </div>
+    </td> 
+    
+    
+   
+	
+  </tr>
+</table>
+</div>
+
+    </td>
+    </tr>
+  </tbody>
+</table>
+</div>
+ 
+
+
+</DIV>
+</DIV>
+
+<div align="center" style="background-color:rgba(255,255,255,1.00)">
+<div id="topnav">
+
+
+<div class="tableback">
+
+
+<table border="0" cellpadding="0" cellspacing="0" class="topnavtablesize" style="height:100px">
+  <tr>
+       <td nowrap="nowrap" valign="bottom" class="topnavlogospot">
+    <div align="left" style="width:100%">
+    
+    <div align="center" class="tablediv" style="width:100%">
+    
+	
+    
+   <div class="w3-mobile w3-cell" align="center"> <a href="/"><img src="/pics/IBEW 191 Oval.png" class="" width="110" border=0 title="Home" style="width:110px !important; margin:8px 0px 8px 0px !important" /></a></div>
+
+ 
+	
+	
+    
+    </div></div>
+   </td>
+    <td align="left" id="hamburgercell" valign="middle">
+    <div style="position:absolute; top:0; right:0; z-index:8888">
+    <button class="w3-button w3-xxxlarge w3-right mainelementcolor" onclick="showtransp()" id="mobilehamburger" style="background-color:transparent">&#9776;</button></div>
+    
+
+    
+    <div class="menudivplace">
+    
+    
+    <div>
+    
+
+
+<div style="width:100%; z-index:500;" id="firstmenuback" align="center">
+
+<div style="width:100%;" class="topnavtablesize menudivplacelower" align="center">
+<style>
+ /* Navbar container */
+.navbar {
+  font-family: Arial;
+  margin:0px;
+ display:table;
+ margin-top:45px;
+}
+
+/* Links inside the navbar */
+.navbar a {
+
+  font-size: 14px;
+  text-align: center;
+  text-decoration: none;
+      -webkit-transition: 0.4s;
+    transition: 0.4s;
+	letter-spacing:2px;
+}
+
+/* The dropdown container */
+.dropdown {
+  float: left; margin-top:-20px;
+}
+
+/* Dropdown button */
+.dropdown .dropbtn {
+  font-size: 16px;
+  border: none;
+  outline: none;
+    padding: 14px 0px 14px 0px;
+  background-color: inherit;
+  font: inherit; /* Important for vertical align on mobile phones */
+  margin: 0px; /* Important for vertical align on mobile phones */
+   -webkit-transition: 0.4s;
+    transition: 0.4s;
+	height:50px;
+}
+
+.dropbtn a {padding:14px;}
+
+
+/* Add a red background color to navbar links on hover */
+.navbar a:hover, .dropdown:hover .dropbtn {
+
+}
+
+.dropbtn a:hover{color:#000 !important;}
+
+/* Dropdown content (hidden by default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  width: 100%;
+  left: 0;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 2;
+}
+
+/* Mega Menu header, if needed */
+.dropdown-content .header {
+  background: red;
+  padding: 16px;
+  color: black;
+}
+
+/* Show the dropdown menu on hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* Create three equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 25%;
+  padding: 10px;
+  margin-top:10px;margin-bottom:0px;
+}
+
+/* Style links inside the columns */
+.column a {
+  float: none;
+  color: white;
+  padding: 8px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  font-size:14px;
+}
+
+/* Add a background color on hover */
+.column a:hover {
+	background-color:inherit;
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+} 
+
+.column:hover {
+	background-color:rgba(255,255,255,0.12);
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+} 
+.row{width:auto; max-width:1100px; min-height:100px; margin-bottom:15px; margin-top:5px}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+
+/*sub menu hover box*/
+.dropbtn-sub {
+
+}
+
+.dropdown-sub {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content-sub {
+  display: none;
+  position: absolute;
+  min-width: 260px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  border:solid 1px #fff;
+  text-transform:uppercase;
+  z-index: 1;
+}
+
+.dropdown-content-sub a {
+  display: block; padding:12px;
+}
+
+
+
+.dropdown-sub:hover .dropdown-content-sub {display: block;}
+
+
+</style>
+
+
+
+ <div class="navbar">
+ <div class="dropdown">  <button class="dropbtn" style="text-transform:uppercase;"><a href="/">Home</a></button></div>
+
+  <!-- main menu-->
+ 
+  
+  <div class="dropdown">
+   
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="?zone=/unionactive/view_page.cfm&page=3Cspan20style3D22color3A23FFFF003B223E3Cstrong3EJoin20The20IBEW213C2Fstrong3E3C2Fspan3E" >Join IBEW</a>
+ </button>
+   
+  
+   
+    
+
+      </div>
+  
+  
+  
+  <div class="dropdown">
+   
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="https://www.nwejatc.org/" >Apprenticeship</a>
+ </button>
+   
+  
+   
+    
+
+      </div>
+  
+  
+  
+  <div class="dropdown">
+   
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="?zone=/unionactive/view_page.cfm&page=About" >Staff</a>
+ </button>
+   
+  
+   
+    
+
+      </div>
+  
+  
+  
+  <div class="dropdown">
+   
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="?zone=/unionactive/view_page.cfm&page=Dispatch" >Dispatch</a>
+ </button>
+   
+  
+   
+    
+
+      </div>
+  
+  
+  
+  <div class="dropdown">
+   
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="https://ibew-local-191.connectplus.app/" >ConnectPlus+</a>
+ </button>
+   
+  
+   
+    
+
+      </div>
+  
+  
+ <div class="dropdown" style="margin-top:0px !important">
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="index.cfm">
+  <img style="margin-top:-85px" class="toplogo" width="110" src="/pics/IBEW 191 Oval.png" title="Home" border="0"></a>
+ </button>
+  
+      </div>
+      
+  
+  <div class="dropdown">
+   
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="?zone=/unionactive/view_page.cfm&page=Scholarship" >Scholarship</a>
+ </button>
+   
+  
+   
+    
+
+      </div>
+  
+  
+  
+  <div class="dropdown">
+   
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="https://unionly.io/o/ibew191/store/products" >Store</a>
+ </button>
+   
+  
+   
+    
+
+      </div>
+  
+  
+  
+  <div class="dropdown">
+   
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="?zone=/unionactive/view_page.cfm&page=Scholarship" >Scholarship</a>
+ </button>
+   
+  
+   
+    
+
+      </div>
+  
+  
+  
+  <div class="dropdown">
+   
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="?zone=/unionactive/gallery_view.cfm" >Photo Gallery</a>
+ </button>
+   
+  
+   
+    
+
+      </div>
+  
+  
+  
+  <div class="dropdown">
+   
+              
+  <button class="dropbtn" style="text-transform:uppercase;"><a href="?zone=/unionactive/view_page.cfm&page=In20Memory" >IN MEMORY OF</a>
+ </button>
+   
+  
+   
+    
+
+      </div>
+  
+  
+  
+  
+  <!-- member resource menu-->
+  
+  
+
+  <!-- Eboard menu-->  
+  
+  
+      </div>
+</div>
+
+</div></div>
+
+</div>
+
+
+    
+    </td>
+    </tr>
+ 
+</table>
+
+
+
+ <div >
+         	<script type="text/javascript">
+		function myclosehamburger() {
+	
+document.getElementById("transpwinmenu").style.display = 'none';
+
+}
+
+	function showtransp() {
+	
+document.getElementById("transpwinmenu").style.display = 'block';
+
+}
+
+function showarticles(showartdiv) {
+	
+	
+	if (document.getElementById(showartdiv).style.display == 'none') {
+		
+	var x = document.getElementsByClassName("articleboxes");
+	var i;
+		for (i = 0; i < x.length; i++) {
+ 		 x[i].style.display = "none";
+		}
+
+	document.getElementById(showartdiv).style.display = 'block';
+	
+	}else{
+		document.getElementById(showartdiv).style.display = 'none';
+		
+	}
+}
+	</script>
+     
+           <style type="text/css">
+#articledivs{padding:8px; padding-left:15px; cursor:pointer; border:1px solid rgba(112,112,112,1.0); background-color:rgba(255,255,255,1.00); text-indent:-0.4em}
+#articledivs a:link{color:#333;}
+#articledivs a:hover{color:#000}
+#articledivs a:visited{color:#333}
+
+.mobilemenulinksapp a:link{color:#fff; padding-left:8px}
+.mobilemenulinksapp a:hover{color:#DDDDDD}
+.mobilemenulinksapp a:visited{color:#fff}
+.mobilemenulinksapp{padding:8px; cursor:pointer; border:1px solid rgba(112,112,112,0.3); background-color:rgba(66,66,66,1.00)}
+#transpwinmenu{-moz-transition: all 100ms linear;
+  -webkit-transition: all 100ms linear;
+  -o-transition: all 100ms linear;
+  transition: all 100ms linear;}
+</style>
+
+
+<div id="transpwinmenu" style="width:100%; height:100%;  background-color:rgba(177,177,177,0.8); position:fixed; top:0; left:0; display:none; z-index:999999" class="w3-animate-top">
+     
+    
+
+<div style="font-size:18px; color:#fff; margin-top:30px; overflow-y:scroll; height:85%;" align="center">
+
+<table cellspacing="0" cellpadding="0" width="90%" align="center">
+<tr><td>
+<div align="right"> <button onclick="myclosehamburger()" class="w3-bar-item w3-button w3-xxlarge w3-hover-red" style="background-color:#333; color:#fff" title="Close">&times;</button></div>
+</td></tr>
+
+       
+
+       <tr><td valign="top" class="mobilemenulinksapp w3-hover-red" onClick="parent.location='?zone=/unionactive/view_page.cfm&page=3Cspan20style3D22color3A23FFFF003B223E3Cstrong3EJoin20The20IBEW213C2Fstrong3E3C2Fspan3E'">
+
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+  
+  <a href="?zone=/unionactive/view_page.cfm&page=3Cspan20style3D22color3A23FFFF003B223E3Cstrong3EJoin20The20IBEW213C2Fstrong3E3C2Fspan3E" >Join IBEW</a>
+  
+  
+  
+  </div>
+  
+	
+    
+    
+        
+    
+    
+    
+    </td></tr>
+
+		
+
+       <tr><td valign="top" class="mobilemenulinksapp w3-hover-red" onClick="parent.location='https://www.nwejatc.org/'">
+
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+  
+  <a href="https://www.nwejatc.org/" >Apprenticeship</a>
+  
+  
+  
+  </div>
+  
+	
+    
+    
+        
+    
+    
+    
+    </td></tr>
+
+		
+
+       <tr><td valign="top" class="mobilemenulinksapp w3-hover-red" onClick="parent.location='?zone=/unionactive/view_page.cfm&page=About'">
+
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+  
+  <a href="?zone=/unionactive/view_page.cfm&page=About" >Staff</a>
+  
+  
+  
+  </div>
+  
+	
+    
+    
+        
+    
+    
+    
+    </td></tr>
+
+		
+
+       <tr><td valign="top" class="mobilemenulinksapp w3-hover-red" onClick="parent.location='?zone=/unionactive/view_page.cfm&page=Dispatch'">
+
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+  
+  <a href="?zone=/unionactive/view_page.cfm&page=Dispatch" >Dispatch</a>
+  
+  
+  
+  </div>
+  
+	
+    
+    
+        
+    
+    
+    
+    </td></tr>
+
+		
+
+       <tr><td valign="top" class="mobilemenulinksapp w3-hover-red" onClick="parent.location='https://ibew-local-191.connectplus.app/'">
+
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+  
+  <a href="https://ibew-local-191.connectplus.app/" >ConnectPlus+</a>
+  
+  
+  
+  </div>
+  
+	
+    
+    
+        
+    
+    
+    
+    </td></tr>
+
+		
+
+       <tr><td valign="top" class="mobilemenulinksapp w3-hover-red" onClick="parent.location='?zone=/unionactive/view_page.cfm&page=Scholarship'">
+
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+  
+  <a href="?zone=/unionactive/view_page.cfm&page=Scholarship" >Scholarship</a>
+  
+  
+  
+  </div>
+  
+	
+    
+    
+        
+    
+    
+    
+    </td></tr>
+
+		
+
+       <tr><td valign="top" class="mobilemenulinksapp w3-hover-red" onClick="parent.location='https://unionly.io/o/ibew191/store/products'">
+
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+  
+  <a href="https://unionly.io/o/ibew191/store/products" >Store</a>
+  
+  
+  
+  </div>
+  
+	
+    
+    
+        
+    
+    
+    
+    </td></tr>
+
+		
+
+       <tr><td valign="top" class="mobilemenulinksapp w3-hover-red" onClick="parent.location='?zone=/unionactive/view_page.cfm&page=Scholarship'">
+
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+  
+  <a href="?zone=/unionactive/view_page.cfm&page=Scholarship" >Scholarship</a>
+  
+  
+  
+  </div>
+  
+	
+    
+    
+        
+    
+    
+    
+    </td></tr>
+
+		
+
+       <tr><td valign="top" class="mobilemenulinksapp w3-hover-red" onClick="parent.location='?zone=/unionactive/gallery_view.cfm'">
+
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+  
+  <a href="?zone=/unionactive/gallery_view.cfm" >Photo Gallery</a>
+  
+  
+  
+  </div>
+  
+	
+    
+    
+        
+    
+    
+    
+    </td></tr>
+
+		
+
+       <tr><td valign="top" class="mobilemenulinksapp w3-hover-red">
+
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+  
+  <a href="?zone=/unionactive/view_page.cfm&page=In20Memory" >IN MEMORY OF</a>
+  
+  
+  
+  </div>
+  
+	
+    
+    
+        
+        <div id="articleboxIn20Memory" style="display:none;" class="articleboxes">
+         
+              
+          <div id="articledivs">    <a href="?zone=/unionactive/view_article.cfm&HomeID=991364&page=In20Memory" class="nfLink" >2026</a>
+          </div>
+              
+              
+              
+          <div id="articledivs">    <a href="?zone=/unionactive/view_article.cfm&HomeID=950697&page=In20Memory" class="nfLink" >2025</a>
+          </div>
+              
+              
+              
+          <div id="articledivs">    <a href="?zone=/unionactive/view_article.cfm&HomeID=950699&page=In20Memory" class="nfLink" >2024</a>
+          </div>
+              
+              
+              
+          <div id="articledivs">    <a href="?zone=/unionactive/view_article.cfm&HomeID=950700&page=In20Memory" class="nfLink" >2023</a>
+          </div>
+              
+              
+              
+          <div id="articledivs">    <a href="?zone=/unionactive/view_article.cfm&HomeID=950702&page=In20Memory" class="nfLink" >2022</a>
+          </div>
+              
+              
+              
+          <div id="articledivs">    <a href="?zone=/unionactive/view_article.cfm&HomeID=950703&page=In20Memory" class="nfLink" >2021</a>
+          </div>
+              
+              
+              
+          <div id="articledivs">    <a href="?zone=/unionactive/view_article.cfm&HomeID=950706&page=In20Memory" class="nfLink" >2020</a>
+          </div>
+              
+              
+              
+          <div id="articledivs">    <a href="?zone=/unionactive/view_article.cfm&HomeID=950707&page=In20Memory" class="nfLink" >2019</a>
+          </div>
+              
+              
+              
+          <div id="articledivs">    <a href="?zone=/unionactive/view_article.cfm&HomeID=950708&page=In20Memory" class="nfLink" >2018</a>
+          </div>
+              
+              
+              
+          <div id="articledivs">    <a href="?zone=/unionactive/view_article.cfm&HomeID=950709&page=In20Memory" class="nfLink" >2017</a>
+          </div>
+              
+              
+        
+        </div>
+        
+    
+    
+    
+    </td></tr>
+
+		
+  
+<tr><td valign="top" class="mobilemenulinksapp w3-hover-red" onClick="parent.location='?zone=/unionactive/contact.cfm'">
+<div style="text-indent: -0.4em;
+  padding-left: 0.5em;">
+<a href="?zone=/unionactive/contact.cfm">Contact Us</a>
+</div>
+</td></tr> 
+</table>
+
+<div style="clear:left"></div>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+<DIV id="menubackholder" class="hideme"></DIV>
+
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+
+
+<div id="loginhover" class="w3-modal" style="z-index:9999">
+    <div class="w3-modal-content w3-card-4 w3-animate-top" style="max-width:600px" align="left">
+
+      <div class="w3-center"><br>
+        <span onclick="document.getElementById('loginhover').style.display='none'" class="w3-button w3-xlarge w3-hover-red w3-display-topright" title="Close Modal">&times;</span>
+        
+      </div>
+
+      <form name="CFForm_1" id="CFForm_1" action="index.cfm" method="post" class="w3-container" onsubmit="return _CF_checkCFForm_1(this)">
+        <div class="w3-section">
+          <label><b>Username</b></label>
+          <input class="w3-input w3-border w3-margin-bottom" type="text" placeholder="Enter Username" name="username" required>
+          <label><b>Password</b></label>
+          <input class="w3-input w3-border" type="password" placeholder="Enter Password" name="password" required>
+          <button class="w3-block buttoncolor" type="submit">Login</button>
+          
+        </div>
+        
+          <input type="hidden" name="action" value="login" />
+ </form>
+
+
+      <div class="w3-container w3-border-top w3-padding-16 w3-light-grey">
+        <button onclick="document.getElementById('loginhover').style.display='none'" type="button" class="w3-button w3-red">Cancel</button>
+        <span class="w3-right w3-padding w3-hide-small"><a href="?zone=/unionactive/lost_login.cfm">Forgot Login?</a></span>
+      </div>
+
+    </div>
+  </div>
+
+<div class="widecolview" align="center" style="width:100%; padding:0px; margin:0px;">
+
+
+
+<div align="left" class="tableinner" style="display:table;">
+
+ <div style="width:100%;" align="center" id="backholdsup" >
+</div>
+<div id="tableinnerpaddiv">
+<table width="100%" cellpadding="" cellspacing="0" id="maintablenavlist" style="z-index:5" class="resptable">
+<tr class="resprow">
+
+
+
+
+	<td class="maincolumn respcell" valign="top" style="padding-bottom:50px">
+	
+                         
+					  <div id="maincolumnspot" style="z-index:1; position:relative" dojotype="dojox.layout.ContentPane" executeScripts="true">
+					   <style type="text/css">
+
+.headlines3{width:33%; min-width:350px}
+
+#pageheaderspace{height: 275px; text-align:center !important;
+animation: fadeInAnimation ease 0.5s;
+	 opacity:0;
+	  animation-fill-mode:forwards;
+	  animation-delay:1s;}
+	  
+	  	@media only screen and (max-width: 1100px){
+
+.headlines3{min-width:300px}
+	.mobilewide{width:100%}
+}
+	
+	@media only screen and (max-width: 738px){
+	#previewimagetablehead {width:100%;}
+.headlines3{width:100%; min-width:100%}
+.mobilewide{width:100%}
+}
+
+
+
+	@media only screen and (min-width: 1200px){
+	.headlines3{max-width:500px !important;}
+
+}
+
+.securediv{
+	background-color:#ececec; color:#000}
+.resp33{width:33%;}
+.securediv:hover{
+	background-color:#ffcc00; color:#000}
+.holdarches{max-width:400px}	
+
+	@media only screen and (min-width: 790px){
+	#previewimagetablehead {
+	width:100%;
+
+}
+}
+
+	@media only screen and (max-width: 789px){
+.resp33{width:100%;	width: 100% !important;
+		max-width: 100% !important; 
+		margin-right:0px; display:block}
+		.holdarches{max-width:100%}
+}
+
+.w3-modal-content{width:auto !important; overflow:auto}
+.maincolumn .w3-modal{z-index:50; overflow:auto; top:140px}
+#tableinnerpaddiv {
+  padding: 0px;
+}
+.subpageheader{font-size:14px}
+#innerdarkdiv .pageheader {color:#fff !important}
+.pageheader{padding-top:80px !important}
+	</style>
+    
+    
+<!-- check public/private -->
+
+<!-- END check public/private -->
+
+
+<style>
+#pageheaderspace{height: 175px;}
+.pageheader{padding-top:40px !important}
+</style>
+
+
+
+<div align="center" style="">
+
+
+
+<div style="width:100%; height:100%; position:relative;" align="center" class="secondarybackcolor">
+
+<div style="width:100%; height:100%; position:relative">
+
+
+  
+</div>
+
+</div>
+
+
+
+
+ <div style="padding-top:10px; max-width:1400px" align="left">
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="5">
+  <tr>
+    <td> 
+ <div align="center">
+<div class="pagecontent" align="left"><p style="text-align: center;"><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><a href="http://dispatch.ibew191.com/wsiscript/jobrefisapi191.dll/">LaborPower/Jobs for Dispatch</a>&nbsp;-&nbsp;<a href="/docs/Referral%20Rules-%209-8-2025.pdf">Referral Procedure Rules</a>&nbsp;-&nbsp;<a href="/Dispatch/Material%20Handlers%20Referral%20Policy%2011-2025.pdf">Material Handlers Referral Policy</a>&nbsp;- <a href="/docs/Local%20191%20Inside%20Wire%20Tool%20List.pdf">Inside Wire Tool List</a> -&nbsp;</span><a href="https://form.jotform.com/dispatcheverett/covid-19-original-sign-in" target="_blank">Registration (Original Sign In)</a>&nbsp;-&nbsp;<a href="http://form.jotform.com/dispatcheverett/Confirmation" target="_blank">Monthly Confirmation</a></span></p>
+
+<p style="text-align: center;"><a href="/Dispatch/2026%20Holiday%20Closure%20Schedule.pdf"><span style="font-size:18px;">2026 Holiday Closure Schedule</span></a></p>
+
+<hr />
+<p style="text-align: center;">
+<style type="text/css">@media only screen and (max-width: 730px){
+.pdfview{height:500px !important}
+</style>
+</p>
+
+<div align="center"><span style="font-family:tahoma,geneva,sans-serif;"><strong><span style="font-size:20px;"><span style="background-color:#FFFF00;">In NEED of:&nbsp;Electronic Techs (WA EL-06&#39;s) and Residential JW&#39;s (WA EL-02&#39;s)!!!</span></span></strong></span></div>
+
+<p><span style="font-size: 14px;">Informational Note:&nbsp; Jobs are available for bidding online using Laber Power/Jobs for Dispatch between the hours of 5pm and 7am.&nbsp; You will be able to bid only&nbsp;the jobs for the Book and Zones in which you are registered.&nbsp; <strong>You must click the &quot;SUBMIT&quot; button at the bottom of the page to place your bid.</strong>&nbsp; You will receive a confirmation email.&nbsp; Dispatch starts at 8:30am.&nbsp; Jobs bid online are dispatched via email.&nbsp; You will either receive your dispatch or an email informing you that the call was filled before it got to you.</span></p>
+
+<p><span style="font-size: 14px;"><strong>Local 191 Referral Procedure Rules</strong> are available on the &quot;<strong>Dispatch</strong>&quot; tab under &quot;<strong>Referral Procedure</strong>&quot;.</span></p>
+
+<p style="text-align: center;"><span style="font-size:20px;"><span style="color:#0000FF;"><b>Dispatch Complete&nbsp;Wednesday 7-22-2026 @ 8:50AM</b></span></span></p>
+
+<p style="text-align: center;"><span style="font-size:26px;"><u style="font-size: 18px;"><em><b>ZONE 1-Snohomish County</b></em></u></span></p>
+
+<p style="text-align: center;"><span style="font-size: 18px;"><b><span style="background-color:#00FFFF;">1 OPEN--1 Journey Electronic Tech-SeaCom-Shop &amp; Various-Everett</span></b></span></p>
+
+<p style="text-align: center;"><span style="font-size:18px;"><u><strong><em>ZONE 2-Island, San Juan, Skagit &amp; Whatcom Counties</em></strong></u></span></p>
+
+<p style="text-align: center;"><strong><span style="font-size:18px;">No Calls</span></strong></p>
+
+<p style="text-align: center;"><b style="font-size: 18px;"><u style="font-style: italic;">ZONE 3-Chelan, Douglas, Grant and Okanogan Counties</u></b></p>
+
+<p style="text-align: center;"><span style="font-size:18px;"><strong><span style="background-color:#00FF00;">10 Filled-2-142--10 Journey Inside Wire-Valley Electric-MSFT EAT E. Wenatchee Campus &amp; Various Locations</span></strong></span></p>
+
+<p style="text-align: center;"><span style="font-size: 18px;"><b><span style="background-color:#00FFFF;">1 Open-</span><span style="background-color:#00FF00;">1 Filled</span><span style="background-color:#00FFFF;">--2 Residential Wire-Absolute Choice Electric-Shop &amp; Various-Moses Lake</span></b></span></p>
+
+<p style="text-align: center;"></p>
+
+<p style="text-align: center;"></p>
+
+<p style="text-align: center;"><span style="font-size:18px;"><u><em><strong>Short Calls(Dispatched on Rotation Basis after last person dispatched):</strong></em></u></span></p>
+
+<p style="text-align: center;"><strong><span style="font-size:18px;">Inside Wire Short call starts at: Registration date 3/9/2026 @ 09:16</span></strong></p>
+
+<p style="text-align: center;"><strong><span style="font-size:18px;">Electronic Tech Short call Starts at: Top of Bk 1-Last call went to Book 2</span></strong></p>
+
+<p></p>
+
+<p><strong>Number of members on out of work books per Contract/Classification:</strong>&nbsp;</p>
+
+<table border="1" cellpadding="1" cellspacing="1" height="235" style="width: 100%;" width="652">
+	<tbody>
+		<tr>
+			<td><strong>Contract/Classification</strong></td>
+			<td>
+			<p style="text-align: center;"><strong>Book 1</strong></p>
+			</td>
+			<td style="text-align: center;"><strong>Book 2</strong></td>
+			<td style="text-align: center;"><strong>Book 3</strong></td>
+			<td style="text-align: center;"><strong>Book 4</strong></td>
+		</tr>
+		<tr>
+			<td>Inside Wireman (O1)</td>
+			<td style="text-align: center;">183</td>
+			<td style="text-align: center;">151</td>
+			<td style="text-align: center;">0</td>
+			<td style="text-align: center;">0</td>
+		</tr>
+		<tr>
+			<td>Electronic Technician (06)</td>
+			<td style="text-align: center;">6</td>
+			<td style="text-align: center;">2</td>
+			<td style="text-align: center;">0</td>
+			<td style="text-align: center;">0</td>
+		</tr>
+		<tr>
+			<td>Residential Wireman (02)</td>
+			<td style="text-align: center;">6</td>
+			<td style="text-align: center;">3</td>
+			<td style="text-align: center;">0</td>
+			<td style="text-align: center;">0</td>
+		</tr>
+		<tr>
+			<td>Journey Instrument Tech</td>
+			<td style="text-align: center;">4</td>
+			<td style="text-align: center;">4</td>
+			<td style="text-align: center;"></td>
+			<td style="text-align: center;"></td>
+		</tr>
+		<tr>
+			<td>Material Handler</td>
+			<td style="text-align: center;">10</td>
+			<td style="text-align: center;">50</td>
+			<td style="text-align: center;"></td>
+			<td style="text-align: center;"></td>
+		</tr>
+		<tr>
+			<td>Light Fixture Maintenance</td>
+			<td style="text-align: center;">2</td>
+			<td style="text-align: center;">2</td>
+			<td style="text-align: center;"></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>Special Projects</td>
+			<td style="text-align: center;">0</td>
+			<td style="text-align: center;">2</td>
+			<td style="text-align: center;"></td>
+			<td></td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="margin-bottom: 0.0001pt; text-align: center;">&nbsp; &nbsp; &nbsp; &nbsp;</p>
+
+<p style="margin-bottom: 0.0001pt;"><span style="font-size: 14px;">&nbsp;</span><strong style="font-size: 14px;">Number of <u>Inside Wiremen </u>on Books per Zone</strong></p>
+
+<table border="1" cellpadding="1" cellspacing="1" height="121" style="width: 100%;" width="330">
+	<tbody>
+		<tr>
+			<td style="text-align: center;"><em><span style="font-size:14px;"><strong>ZONE&#39;S</strong></span></em></td>
+			<td style="text-align: center;"><strong><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;"><span style="font-family:tahoma,geneva,sans-serif;">Book</span> 1&nbsp;&nbsp;</span></span></strong></td>
+			<td style="text-align: center;"><strong><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;"><span style="font-family:tahoma,geneva,sans-serif;">Book</span> 2&nbsp;&nbsp;</span></span></strong></td>
+			<td style="text-align: center;"><strong><span style="font-family:times new roman,serif;"><span style="font-size:12.0pt;"><span style="font-family:tahoma,geneva,sans-serif;">Book</span> 3</span></span></strong></td>
+			<td style="text-align: center;"><strong><span style="font-family:tahoma,geneva,sans-serif;"><span style="font-size:14px;">Book</span></span> 4</strong></td>
+		</tr>
+		<tr>
+			<td style="text-align: center;"><strong>1</strong>-Snohomish County</td>
+			<td style="text-align: center;">102</td>
+			<td style="text-align: center;">
+			<p>82</p>
+			</td>
+			<td style="text-align: center;">0</td>
+			<td style="text-align: center;">0</td>
+		</tr>
+		<tr>
+			<td style="text-align: center;"><strong>2</strong>-Island, San Juan, Skagit &amp; Whatcom Counties</td>
+			<td style="text-align: center;">117</td>
+			<td style="text-align: center;">
+			<p>72</p>
+			</td>
+			<td style="text-align: center;">0</td>
+			<td style="text-align: center;">0</td>
+		</tr>
+		<tr>
+			<td style="text-align: center;"><strong>3-</strong>Chelan, Douglas, Grant &amp; Okanogan Counties</td>
+			<td style="text-align: center;">43</td>
+			<td style="text-align: center;">
+			<p>118</p>
+			</td>
+			<td style="text-align: center;">0</td>
+			<td style="text-align: center;">0</td>
+		</tr>
+	</tbody>
+</table>
+
+<hr />
+<h1><span style="font-size:20px;"><span style="font-family:tahoma,geneva,sans-serif;"><strong>AREA WAGE REPORTS 2025</strong></span></span></h1>
+
+<div class="buttondiv">
+<form action="https://www.ibew191.com/docs/IW%2D191%20Wage%20Chart%20Eff%2001%2D01%2D2025%20to%2005%2D31%2D2025%20Org%20Dues%20Change.pdf" method="post" name="CTA1" target="_blank">
+<div class="buttondiv" style="text-align: center;"><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><a href="/docs/Area%20Wage%20Reports/IW-191%20Wage%20Chart%20Eff%2006-01-2025%20to%2005-31-2026.pdf" target="_blank">Inside Wireman</a> - <a href="/docs/Area%20Wage%20Reports/LE-SC%20191%20Wage%20Chart%20Eff%2006-01-2025%20to%2005-31-2026.pdf" target="_blank">Limited Energy</a> - <a href="/docs/Area%20Wage%20Reports/RES%20191%20Wage%20Chart%20Eff%202025-06-01%20to%2005-31-2026.pdf" target="_blank">Residential</a> - <a href="/docs/Area%20Wage%20Reports/MH%20191%20Wage%20Chart%20Eff%202025-06-01%20to%202026-05-31.pdf" target="_blank">Material Handler</a> - <a href="/docs/Area%20Wage%20Reports/IT%20191%20Wage%20Chart%20Eff%202025-05-31%20to%202026-05-31.pdf" target="_blank">Instrumentation Technician</a> - <a href="/docs/Area%20Wage%20Reports/LFM%20Wage%20Chart%201-1-25.pdf" target="_blank">Light Fixture Maintenance</a> - <a href="/docs/Area%20Wage%20Reports/IW-191%20SPECIAL%20PROJECT%20Wage%20Chart%20Eff%2006-01-2025%20to%2005-31-2026.pdf" target="_blank">Special Projects</a></span></span></div>
+</form>
+</div>
+
+<hr />
+<h1><span style="font-size:20px;"><span style="font-family:tahoma,geneva,sans-serif;"><strong>AREA WAGE REPORTS 2026</strong></span></span></h1>
+
+<div class="buttondiv">
+<form action="https://www.ibew191.com/docs/IW%2D191%20Wage%20Chart%20Eff%2001%2D01%2D2025%20to%2005%2D31%2D2025%20Org%20Dues%20Change.pdf" method="post" name="CTA1" target="_blank">
+<div class="buttondiv" style="text-align: center;"><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><a href="/Dispatch/Wage%20Charts/eff%2006012026/IW%20191%20Wage%20Chart%20Eff%202026-06-01%20to%202027-05-31.pdf" target="_blank">Inside Wireman</a> - <a href="/Dispatch/Wage%20Charts/eff%2006012026/LE%20191%20Wage%20Sheet%20Eff%202026-06-01%20to%202027-05-31.pdf" target="_blank">Limited Energy</a> - <a href="/Dispatch/Wage%20Charts/eff%2006012026/RES%20191%20Wage%20Chart%20Eff%202026-06-01%20to%202027-05-31.pdf" target="_blank">Residential</a> - <a href="/Dispatch/Wage%20Charts/eff%2006012026/MH%20191%20Wage%20Chart%20Eff%202026-06-01%20to%202027-05-31.pdf">Material Handler</a> - <a href="/Dispatch/Wage%20Charts/eff%2006012026/IT%20191%20Wage%20Chart%20Eff%202026-06-01%20to%202027-05-31.pdf" target="_blank">Instrumentation Technician</a> - <a href="/Dispatch/Wage%20Charts/eff%2006012026/LFM%20191%20Wage%20Chart%20Eff%202026-06-01%20to%202027-05-31.pdf">Light Fixture Maintenance</a> - <a href="/Dispatch/Wage%20Charts/eff%2006012026/IW%20191%20SPECIAL%20PROJECT%20Wage%20Chart%20Eff%202026-06-01%20to%202027-05-31.pdf" target="_blank">Special Projects</a></span></span></div>
+</form>
+</div>
+
+<h1><span style="font-size:20px;"><span style="font-family:tahoma,geneva,sans-serif;"><strong>FORMS</strong></span></span></h1>
+
+<form action="https://secure.jotform.us/form/21627273801147" method="post" name="CTA1" target="_blank">
+<table align="center" border="1" cellpadding="1" cellspacing="1" style="width:100%;">
+	<thead>
+		<tr>
+			<th scope="col" style="text-align: center;"><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><strong>MEMBERS</strong></span></span></th>
+			<th scope="col" style="text-align: center;"><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><strong>CONTRACTORS</strong></span></span></th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td style="text-align: center;">
+			<p><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><a href="https://form.jotform.com/230616679151054" target="_blank">Removal&nbsp;From Book Form</a></span></span></p>
+
+			<p><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><a href="https://secure.jotform.us/form/21627273801147" target="_blank">Zone Change Form</a></span></span></p>
+
+			<p><a href="/Dispatch/Voluntary%20Vacation%20Deduct%20Form%20.pdf" target="_blank"><font face="tahoma, geneva, sans-serif"><span style="font-size: 18px;">Vacation Opt In/Out Deduction&nbsp;Form</span></font></a></p>
+
+			<p><a href="/Dispatch/Portability%20Form-%20Member%20Fillable.pdf"><font face="tahoma, geneva, sans-serif"><span style="font-size: 18px;">IBEW Local 191 Member Portability Form</span></font></a></p>
+
+			<p><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><a href="https://form.jotform.com/240856260258055" target="_blank">Remove From Sick List Form</a></span></span></p>
+
+			<p><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><a href="https://form.jotform.com/240856967688076" target="_blank">IBEW Local 191 Traveling Form</a></span></span></p>
+
+			<p><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><a href="https://form.jotform.com/240857053032046" target="_blank">IBEW Local 191 Vacation Form</a></span></span></p>
+
+			<p><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><a href="https://docs.google.com/forms/d/e/1FAIpQLScXF69vdFHQQm_TFolYLxRplV3HZs3E8Z4xyiSJpNO9xe1fgw/viewform" target="_blank">Job Site Visit Form</a></span></span></p>
+			</td>
+			<td style="text-align: center;">
+			<p><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;"><a href="/docs/Dispatch%20Forms/Request%20for%20Labor-fillable%202024.pdf" target="_blank">Labor Request Form</a></span></span></p>
+
+			<p><a href="/Dispatch/Portability%20Form-%20Contractor%20Fillable.pdf"><span style="font-size:18px;"><span style="font-family:tahoma,geneva,sans-serif;">IBEW Local 191 Contractor Portability Form</span></span></a></p>
+
+			<p><a href="/Dispatch/Voluntary%20Vacation%20Deduct%20Form%20.pdf" target="_blank"><font face="tahoma, geneva, sans-serif"><span style="font-size: 18px;">Vacation Opt In/Out Deduction Form</span></font></a></p>
+
+			<p><a href="/Dispatch/Termination%20notice%20Fillable%20form%202025.pdf" target="_blank"><font face="tahoma, geneva, sans-serif"><span style="font-size: 18px;">Employee Termination Notice</span></font></a></p>
+
+			<p><a href="/Dispatch/Dues%20Checkoff%20Authorization%20Fillable%20Form.pdf" target="_blank"><font face="tahoma, geneva, sans-serif"><span style="font-size: 18px;">Dues Checkoff Authorization Form</span></font></a></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+</form>
+
+<p></p>
+<style type="text/css"><!--
+.iconaccord{font-size:18px; display:inline}
+.slowroll{display:none}
+.slowrollshow{display:block}
+.buttondiv{border:solid 1px #fff}
+-->
+</style>
+</div>
+</div><br />
+ 
+ 
+ <br>
+
+ 
+
+<!-- module area -->
+
+
+
+
+
+<div id="pagecolumnspot" dojotype="dojox.layout.ContentPane" style="z-index:-5; overflow:visible" executeScripts="true">
+			 
+<style>
+
+
+.pdfview{height:900px}
+
+
+@media only screen and (max-width: 730px){
+.pdfview{height:500px}
+
+}
+</style>
+
+
+
+<script type="text/javascript">
+
+	 function updatepagecolumn(updateurl){
+			 dojo.style("pagecolumnspot", "opacity", "0");	
+			 var xhrArgs = {
+			    url: updateurl,
+				handleAs: "text",
+                load: function(data) {
+				dijit.byId("pagecolumnspot").attr('content', data);
+				  dojo.fadeIn({
+                    node: "pagecolumnspot",
+					duration:400
+				}).play();
+				
+                }
+            };
+            var deferred = dojo.xhrGet(xhrArgs);
+			
+			}
+		
+			function addpagemod(){
+			 dojo.style("pagecolumnspot", "opacity", "0");	
+			 var xhrArgs = {
+			    url: "page_column.cfm",
+				form: "pagecoladdmodpage",
+				handleAs: "text",
+                load: function(data) {
+                dijit.byId("pagecolumnspot").attr('content', data);
+				  dojo.fadeIn({
+                    node: "pagecolumnspot",
+					duration:400
+				}).play();
+				
+                }
+            };
+            var deferred = dojo.xhrPost(xhrArgs);
+			
+			}
+			
+	
+
+</script>
+
+
+
+                
+                <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                
+                
+              </table>
+              
+              
+         </div>
+
+
+
+<!-- end module area -->
+
+
+
+
+
+
+
+<div align="center">
+            
+            
+            <div style="padding:0px; max-width:1400px">
+            
+            
+<table border="0" cellspacing="0" cellpadding="2" style="height:100%">
+  <tr> 
+                  <td valign="bottom"> 
+                    
+        
+        
+        
+        
+        
+        
+        
+        <table border="0" cellspacing="0" cellpadding="15" style="height:100%" align="center">
+   
+      </table>
+        
+        
+
+                  </td>
+                </tr>
+              
+            </table>
+
+        
+<br />
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+<br />
+
+<br />
+
+
+  <div align="center" class="pagedates">
+    
+Page Last Updated: Jul 22, 2026 (08:50:43)
+    
+ </div>
+</td>
+  </tr>
+</table>
+
+</div>
+</div>
+
+
+
+
+                
+           
+                       
+                     
+                        </div>
+	</td>
+
+
+</tr>
+</table>
+
+</div>
+</div>
+</div>
+
+
+
+<div style="width:100%; padding:0px; padding-bottom:50px; padding-top:20px; background-color: rgba(0,0,0,0.8); margin-top:-18px" align="center" class="bottomtable">
+ 
+<div align="center">
+<div style="max-width:1400px" align="left">
+<table width="100%" border="0" cellpadding="15" cellspacing="5" class="resptable" style="font-size:20px; letter-spacing:2px; line-height:35px">
+  <tbody>
+    <tr class="resprow">
+      <td align="left" valign="top" class="respcell" style="margin-top:30px">
+      <div>
+     <a href="/"><img src="/pics/IBEW 191 Oval.png" style="max-width:200px !important" border=0 title="Home" /></a>
+     </div>
+      
+   </td>
+      
+      <td align="center" valign="top" class="respcell" style="margin-top:30px">
+
+<style type="text/css">
+.iconssocialbottom{font-size:35px;
+ -webkit-transition: 0.4s;
+    transition: 0.4s;
+
+	}
+	
+.iconssocialbottom:hover{color:rgba(195,195,195,1.00);
+	}	
+	
+	.iconspot{float:right}
+@media only screen and (max-width: 738px){
+	.respcell{width:100% !important}
+	.iconspot{margin-left: auto;
+    margin-right: auto; float:inherit; text-align:center;}
+}
+</style>
+
+
+<div style="position: relative; display:inline-block;" class="socialarea">
+<table border="0" cellspacing="0" cellpadding="0" class="resptable" align="center">
+  <tbody>
+    <tr class="resprow">
+      <td class="respcell">
+        
+        <div class="iconspot" style="max-width:400px">  
+      <table border="0" cellspacing="5" cellpadding="1" style="max-width:400px !important">
+  <tr>
+  <td align="center">
+	<div align="center">
+	<a href="?zone=/unionactive/contact.cfm" title="Contact Us">
+    <i class="fa fa-envelope iconssocialbottom">&nbsp;</i>
+    </a>
+    </div>
+    </td>
+    
+    <td align="center">
+	<div align="center">
+	<a href="http://facebook.com/IBEWLocal191/" title="Find us on Facebook" target="_blank">
+    <i class="fa fa-facebook-official iconssocialbottom">&nbsp;</i>
+    </a>
+    </div>
+    </td> 
+    
+    
+   
+	
+  </tr>
+</table>
+</div>
+
+    </td>
+    </tr>
+  </tbody>
+</table>
+</div>
+
+</td>
+      
+      
+      <td valign="top" class="respcell" style="margin-top:30px; text-align:right">
+        <a href="http://www.unions-america.com" target="_blank"><img src="/images/UALOGO.jpg" border=0 title="Visit Unions-America.com"></a>
+  <br>
+  <table width="100%" border="0" cellspacing="0" cellpadding="3">
+  <tbody>
+    <tr>
+      <td><a href="?zone=/unionactive/login.cfm">Staff</a></td>
+      <td align="right"><a href="#top"><img src="../images/footer_anchor.png" onClick="topofpage();return false" alt="Top of Page image" border="0" title="Top of Page" width="25" height="15"></a></td>
+    </tr>
+  </tbody>
+</table>
+
+      </td>
+      </tr>
+      
+      </tbody>
+      </table>
+      
+      <table width="100%" border="0" cellspacing="0" cellpadding="8" class="responsive" style="max-width:800px">
+  <tbody>
+    <tr>
+      <td> <div style="color:#fff">  <strong>Marysville Main Office</strong></div>
+<div>
+
+     <span style="color:#fff">
+3100 164th Street NE<br>
+Marysville, WA 98271<br>
+<i class="fa fa-phone iconssocial" >&nbsp;</i> <a href="tel:425-259-3195">425-259-3195</a><br>
+     </span>
+     </div></td>
+     
+      <td> <div style="color:#fff">  <strong>Wenatchee Unit Office</strong></div>
+<div>
+
+     <span style="color:#fff">
+27 N. Chelan Avenue<br>
+Wenatchee, WA 98801 <br>
+<i class="fa fa-phone iconssocial" >&nbsp;</i> <a href="tel:509-663-1163">509-663-1163</a><br>
+     </span>
+     </div>
+     </td>
+     
+      <td><div style="color:#fff">  <strong>Bellingham Unit Office</strong></div>
+<div>
+
+     <span style="color:#fff">
+1700 State Street, Suite 104<br>
+Bellingham, WA 98225 <br>
+<i class="fa fa-phone iconssocial" >&nbsp;</i> <a href="tel:360-734-3372">425-259-3195</a><br>
+     </span>
+     </div></td>
+    </tr>
+  </tbody>
+</table>
+      
+      <div style="width:100%"><div style="padding:20px; color:#666">Powered By <A href="http://www.unionactive.com" target="_blank" class="bottomtablelink">UnionActive</A> - Copyright &copy; 2026. All Rights Reserved.</div></div>
+</div></div>
+
+</div>
+
+
+ <script src="/js/index.js"></script>
+
+</body>
+</html>

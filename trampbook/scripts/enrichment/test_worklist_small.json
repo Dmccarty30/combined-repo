@@ -1,0 +1,16 @@
+{
+  "description": "Test worklist for Crawl4AI extraction pipeline (t_dec7aaf8) - small test",
+  "locals": [
+    {
+      "localNumber": 999,
+      "city": "Test",
+      "state": "NY",
+      "website": "https://example.com",
+      "phone": "",
+      "email": "",
+      "jobBoardUrl": "",
+      "missing": ["phone", "email", "address"],
+      "priority_tier": "critical"
+    }
+  ]
+}

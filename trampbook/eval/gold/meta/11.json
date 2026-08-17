@@ -1,0 +1,12 @@
+{
+  "localNumber": 11,
+  "fetch_url": "http://www.ibew11.org/contractors-network",
+  "fetched_at": "2026-07-22T13:34:34-04:00",
+  "ok": true,
+  "status": 200,
+  "bytes": 67556,
+  "ms": 350,
+  "sha256": "2d0995df27816d3637fe6974c49e425d71d6aad7d25b1d280b0fffa7010e6688",
+  "ssl_insecure": false,
+  "error": null
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML+RDFa 1.0//EN"
+  "http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr">
+
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="Generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="shortcut icon" href="https://www.swlcat.org/files/favicon.ico" type="image/vnd.microsoft.icon" />
+  <title>Page not found | Southwest Line Constructors</title>
+  <style type="text/css" media="all">
+@import url("https://www.swlcat.org/modules/system/system.base.css?tc25i6");
+@import url("https://www.swlcat.org/modules/system/system.menus.css?tc25i6");
+@import url("https://www.swlcat.org/modules/system/system.messages.css?tc25i6");
+@import url("https://www.swlcat.org/modules/system/system.theme.css?tc25i6");
+</style>
+<style type="text/css" media="all">
+@import url("https://www.swlcat.org/modules/field/theme/field.css?tc25i6");
+@import url("https://www.swlcat.org/modules/node/node.css?tc25i6");
+@import url("https://www.swlcat.org/modules/user/user.css?tc25i6");
+@import url("https://www.swlcat.org/sites/all/modules/extlink/extlink.css?tc25i6");
+@import url("https://www.swlcat.org/sites/all/modules/views/css/views.css?tc25i6");
+</style>
+<style type="text/css" media="all">
+@import url("https://www.swlcat.org/sites/all/modules/ctools/css/ctools.css?tc25i6");
+@import url("https://www.swlcat.org/sites/all/modules/nice_menus/css/nice_menus.css?tc25i6");
+@import url("https://www.swlcat.org/sites/all/modules/nice_menus/css/nice_menus_default.css?tc25i6");
+@import url("https://www.swlcat.org/sites/all/modules/responsive_menus/styles/responsive_menus_simple/css/responsive_menus_simple.css?tc25i6");
+</style>
+<style type="text/css" media="all">
+@import url("https://www.swlcat.org/sites/all/themes/line/swlcat.css?tc25i6");
+</style>
+  <script type="text/javascript" src="https://www.swlcat.org/misc/jquery.js?v=1.4.4"></script>
+<script type="text/javascript" src="https://www.swlcat.org/misc/jquery-extend-3.4.0.js?v=1.4.4"></script>
+<script type="text/javascript" src="https://www.swlcat.org/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.4.4"></script>
+<script type="text/javascript" src="https://www.swlcat.org/misc/jquery.once.js?v=1.2"></script>
+<script type="text/javascript" src="https://www.swlcat.org/misc/drupal.js?tc25i6"></script>
+<script type="text/javascript" src="https://www.swlcat.org/sites/all/modules/nice_menus/js/jquery.bgiframe.js?v=2.1"></script>
+<script type="text/javascript" src="https://www.swlcat.org/sites/all/modules/nice_menus/js/jquery.hoverIntent.js?v=0.5"></script>
+<script type="text/javascript" src="https://www.swlcat.org/sites/all/modules/nice_menus/js/superfish.js?v=1.4.8"></script>
+<script type="text/javascript" src="https://www.swlcat.org/sites/all/modules/nice_menus/js/nice_menus.js?v=1.0"></script>
+<script type="text/javascript" src="https://www.swlcat.org/sites/all/modules/extlink/extlink.js?tc25i6"></script>
+<script type="text/javascript" src="https://www.swlcat.org/sites/all/modules/responsive_menus/styles/responsive_menus_simple/js/responsive_menus_simple.js?tc25i6"></script>
+<script type="text/javascript" src="https://www.swlcat.org/sites/all/themes/line/swlcat.js?tc25i6"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","setHasJsCookie":0,"ajaxPageState":{"theme":"line","theme_token":"j_8n9XI06U0eUIPGrCkjEotNis-xb7isanU_okB6YS4","js":{"misc\/jquery.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery-html-prefilter-3.5.0-backport.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"sites\/all\/modules\/nice_menus\/js\/jquery.bgiframe.js":1,"sites\/all\/modules\/nice_menus\/js\/jquery.hoverIntent.js":1,"sites\/all\/modules\/nice_menus\/js\/superfish.js":1,"sites\/all\/modules\/nice_menus\/js\/nice_menus.js":1,"sites\/all\/modules\/extlink\/extlink.js":1,"sites\/all\/modules\/responsive_menus\/styles\/responsive_menus_simple\/js\/responsive_menus_simple.js":1,"sites\/all\/themes\/line\/swlcat.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"modules\/field\/theme\/field.css":1,"modules\/node\/node.css":1,"modules\/user\/user.css":1,"sites\/all\/modules\/extlink\/extlink.css":1,"sites\/all\/modules\/views\/css\/views.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/nice_menus\/css\/nice_menus.css":1,"sites\/all\/modules\/nice_menus\/css\/nice_menus_default.css":1,"sites\/all\/modules\/responsive_menus\/styles\/responsive_menus_simple\/css\/responsive_menus_simple.css":1,"sites\/all\/themes\/line\/swlcat.css":1}},"nice_menus_options":{"delay":800,"speed":"slow"},"responsive_menus":[{"toggler_text":"\u2630 Menu","selectors":["#nice-menu-1"],"media_size":"980","media_unit":"px","absolute":"1","remove_attributes":"1","responsive_menus_style":"responsive_menus_simple"}],"extlink":{"extTarget":"_blank","extClass":0,"extLabel":"(link is external)","extImgClass":0,"extSubdomains":0,"extExclude":"","extInclude":"","extCssExclude":"","extCssExplicit":"","extAlert":0,"extAlertText":"This link will take you to an external web site.","mailtoClass":0,"mailtoLabel":"(link sends e-mail)"}});
+//--><!]]>
+</script>
+</head>
+<body class="html not-front not-logged-in no-sidebars page-files page-files-documents page-files-documents-cba-commercial-industrial-and-utilities-ibew-lu-220-583-602-681pdf" >
+  <div id="skip-link">
+    <a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+  </div>
+    <script src="https://use.typekit.net/dbp1ssm.js"></script>
+<script>try{Typekit.load({ async: true });}catch(e){}</script>
+<div id="header">
+
+<div id="nav-background"></div>
+<div id="header-content">
+
+
+<a href="/" id="logo">Southwestern Line Constructors</a>
+
+   <div class="region region-header">
+    <div id="block-nice-menus-1" class="block block-nice-menus">
+
+    
+  <div class="content">
+    <ul class="nice-menu nice-menu-down nice-menu-main-menu" id="nice-menu-1"><li class="menu-313 menu-path-node-2 first odd  menu-313"><a href="/about.html">About Us</a></li>
+<li class="menu-319 menuparent  menu-path-node-7  even  menu-319"><a href="/apprenticeship1.html">Apprenticeship</a><ul><li class="menu-323 menu-path-node-10 first odd  menu-323"><a href="/apprequest.html">Online OJT</a></li>
+<li class="menu-370 menu-path-ssecuretradeschoolinccom-v4-swlcat-org-login-indexphp  even  menu-370"><a href="https://secure.tradeschoolinc.com/v4/swlcat-org/login/index.php" title="">Web Services</a></li>
+<li class="menu-372 menu-path-node-13  odd  menu-372"><a href="/study-guides">Study Guides</a></li>
+<li class="menu-373 menu-path-node-14  even  menu-373"><a href="/jy-suspensions">JY Suspensions</a></li>
+<li class="menu-467 menu-path-node-21  odd  menu-467"><a href="/voluntary-testing-registration">Voluntary Testing Registration</a></li>
+<li class="menu-665 menu-path-node-28  even last menu-665"><a href="/office-hours-registration">Study Hall Registration</a></li>
+</ul></li>
+<li class="menu-315 menu-path-node-5  odd  menu-315"><a href="/events.html">Events</a></li>
+<li class="menu-369 menuparent  menu-path-node-11  even  menu-369"><a href="/contact.html" title="">Contact</a><ul><li class="menu-314 menu-path-node-3 first odd last menu-314"><a href="/contact2.html">Regional Contact Information</a></li>
+</ul></li>
+<li class="menu-316 menu-path-node-6  odd  menu-316"><a href="/faq.html">FAQs</a></li>
+<li class="menu-371 menu-path-node-12  even last menu-371"><a href="/forms">Documents</a></li>
+</ul>
+  </div>
+</div>
+  </div>
+<div class="buttons">
+<h2><a href="/lineman">Lineman</a></h2>
+<h2><a href="/traffic-signal">Traffic Signal</a></h2>
+<h2><a href="/substation-tech">Substation</a></h2>
+<h2 class="tighter"><a href="https://secure.tradeschoolinc.com/v4/swlcat-org/login/index.php">Apply Online</a></h2>
+</div>
+</div>
+</div>
+
+<div id="content-top"></div>
+<div id="content">
+<div id="content-body">
+<div class="body-content">
+			<h1>Page not found</h1>
+
+          <div class="tabs-secondary"></div>
+            
+              <div class="region region-content">
+    <div id="block-system-main" class="block block-system">
+
+    
+  <div class="content">
+    The requested page "/files/documents/CBA%20Commercial,%20Industrial%20and%20Utilities%20IBEW%20LU%20220,%20583,%20602,%20681.pdf" could not be found.  </div>
+</div>
+  </div>
+</div>
+<div id="leftside">
+  <div class="region region-sidebar">
+    <div id="block-block-1" class="block block-block">
+
+    
+  <div class="content">
+    <h3>Telephone</h3>
+<p>Phone: (505) 222-5070<br />
+Fax: (505)   222-5071</p>
+<h3>Street Address</h3>
+<p>Southwestern Line Constructors<br />
+				 915 Bosque Farms Blvd. <br />
+				  Bosque Farms, NM 87068<br />
+                  <a href="https://www.google.com/maps/place/915+Bosque+Farms+Blvd,+Bosque+Farms,+NM+87068" title="Google Maps" target="_new">View in Google Maps</a><br />
+<a href="/regional-contact-information">Regional Contact Information</a></p>
+<h3>Other Useful Links</h3>
+<p><a href="http://www.nebf.com/nebf/" target="_new">National Electrical Benefit Fund</a><br />
+                   <a href="http://www.nebf.com/neap/" target="_new">National Electrical Annuity Plan</a><br />
+                   <a href="http://www.lineco.org/" target="_new">LINECo:<br />Line Construction Benefit Plan</a>
+</p>
+  </div>
+</div>
+  </div>
+  
+<a href="https://www.facebook.com/Southwestern-Line-Constructors-1063833896993962/"><img src="/sites/all/themes/line/images/fb.png" /></a>
+</div>
+
+</div>
+</div>
+<div id="content-bottom"></div>
+
+<div id="footer">
+<div id="footer-content">
+
+<ul>
+	<li><a href="/">Home</a></li>
+	<li><a href="/about-us">About Us</a></li>
+	<li><a href="/job-description">Apprenticeship</a>
+	</li>
+	<li><a href="/events">Events</a></li>
+	<li><a href="/contact-us">Contact Us</a>
+</li>
+	<li><a href="/faqs">FAQs</a></li>
+</ul>
+
+<p>&copy;2024 Southwestern Line Constructors</p>
+
+</div>
+</div>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-73400686-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+  </body>
+</html>

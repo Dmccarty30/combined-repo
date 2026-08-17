@@ -1,0 +1,12 @@
+{
+  "localNumber": 70,
+  "fetch_url": "https://www.ibew70.us/index.cfm?zone=/unionactive/view_page.cfm&page=JOB20B2",
+  "fetched_at": "2026-07-22T13:32:33-04:00",
+  "ok": true,
+  "status": 200,
+  "bytes": 60526,
+  "ms": 981,
+  "sha256": "fe7c3039f0b7e61301849848a7a0e9f6c5f0fb5a167f0323a6b785f680782ab5",
+  "ssl_insecure": false,
+  "error": null
+}

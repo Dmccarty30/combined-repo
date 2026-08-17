@@ -1,0 +1,34 @@
+{
+  "task_id": "P2-H2-profiles-primary",
+  "type": "hybrid_build",
+  "priority": "P0",
+  "gate": "G_hybrid_built",
+  "depends_on": [
+    "P2-H0-hybrid-core-scaffold"
+  ],
+  "inputs": {
+    "profiles": [
+      "unionactive_table",
+      "workingsystems",
+      "wsijobref",
+      "generic",
+      "google_sheets"
+    ],
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5"
+  },
+  "outputs_expected": [
+    "scripts/hybrid/profiles/unionactive_table.json",
+    "scripts/hybrid/profiles/workingsystems.json",
+    "scripts/hybrid/profiles/wsijobref.json",
+    "scripts/hybrid/profiles/generic.json",
+    "scripts/hybrid/profiles/google_sheets.json"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Hybrid Builder",
+  "timebox_min": 180,
+  "parallelizable": true,
+  "objective": "Build primary CSS extraction profiles for gold platform families.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

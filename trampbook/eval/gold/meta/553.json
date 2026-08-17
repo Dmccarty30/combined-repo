@@ -1,0 +1,18 @@
+{
+  "localNumber": 553,
+  "source_url": "https://ibew553.unionworx.cloud/job-calls",
+  "fetch_url": "https://ibew553.unionworx.cloud/job-calls",
+  "fetched_at": "2026-07-22T12:50:56-04:00",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://ibew553.unionworx.cloud/job-calls",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 16129,
+  "sha256": "bc690c49843f0bd094e80ddcf13e2b968613f9f26dbb82e7b47326ceae17166e",
+  "error": null,
+  "elapsed_ms": 560,
+  "auth_signals": [
+    "login"
+  ],
+  "ua": "IBEWJobBoardBot/1.0 (+gold-freeze; research; contact: tramp-workbook)"
+}

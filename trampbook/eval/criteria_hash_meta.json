@@ -1,0 +1,29 @@
+{
+  "criteria_hash": "sha256:faf53d34975cfdbea732ab862e67359e8ad4f00d7344d0e3fca6a232123365f2",
+  "algorithm": "sha256",
+  "newline_normalization": "LF",
+  "computed_at": "2026-07-22T13:34:49-04:00",
+  "files": [
+    {
+      "path": "eval/rubric.md",
+      "bytes": 12529,
+      "sha256_alone": "89ef14a83b0f428f932fee7a15d6a8d8b685e97df066c1d8a60ac4a44dbd1539"
+    },
+    {
+      "path": "eval/gold/manifest.json",
+      "bytes": 14780,
+      "sha256_alone": "d123ddabfcee8d89ad5c07fc41edee1490b2e7f35bf1106f843fdb5b7de152de"
+    },
+    {
+      "path": "scripts/enrichment/EXTRACTION_SCHEMA.md",
+      "bytes": 3619,
+      "sha256_alone": "3c3bd557e484616303a131a50f98d36df107e8d5e41d46fca0163de718f35e77"
+    },
+    {
+      "path": "shared/jobListingSchema.ts",
+      "bytes": 13697,
+      "sha256_alone": "123fa132f3e6aeb6d6ddaae9f6a0f2b9687ba360c56707d3bcdb2ad3a0136db6"
+    }
+  ],
+  "repo_root": "D:\\ibew-tramp-workbook-pwa"
+}

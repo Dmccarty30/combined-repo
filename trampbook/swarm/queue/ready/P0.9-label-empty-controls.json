@@ -1,0 +1,32 @@
+{
+  "task_id": "P0.9-label-empty-controls",
+  "type": "gold_label",
+  "priority": "P0",
+  "gate": "G_gold_ready",
+  "depends_on": [
+    "P0.11"
+  ],
+  "inputs": {
+    "locals": [
+      13,
+      176
+    ],
+    "mode": "frozen_html",
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5",
+    "expect_empty": true
+  },
+  "outputs_expected": [
+    "eval/gold/labels/13.jsonl",
+    "eval/gold/labels/176.jsonl",
+    "eval/gold/meta/13.json",
+    "eval/gold/meta/176.json"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Gold Curator",
+  "timebox_min": 30,
+  "parallelizable": true,
+  "objective": "Confirm empty-control boards (referral-only): 0 listings, empty_board=true, no fabrications.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

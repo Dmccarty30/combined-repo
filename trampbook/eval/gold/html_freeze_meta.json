@@ -1,0 +1,601 @@
+{
+  "updated_at": "2026-07-22T13:34:34-04:00",
+  "boards": {
+    "3": {
+      "html_status": "frozen",
+      "html_sha256": "3546d6c6c741c8bb15cec178764520953d7c72e8542d8a17e837762d508068c5",
+      "html_bytes": 48762,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:45-04:00",
+      "fetch_url": "https://local3ibew.org/",
+      "source_url": "https://local3ibew.org/",
+      "ok": true
+    },
+    "5": {
+      "html_status": "frozen",
+      "html_sha256": "fba3c4f3facf1ba51fe4362c2d439a6b6c4d6d91d633dec61b770d16a11fb162",
+      "html_bytes": 35081,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "password"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:23-04:00",
+      "fetch_url": "https://members.ibew5.org/wsiscript/jobrefisapi.dll/",
+      "source_url": "https://members.ibew5.org/wsiscript/jobrefisapi.dll/",
+      "ok": true
+    },
+    "6": {
+      "html_status": "frozen",
+      "html_sha256": "beec91351fa99ae50661630f39f18c55072a8dfbd1969bb260d01ad76b745bd9",
+      "html_bytes": 54924,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "username"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:49:59-04:00",
+      "fetch_url": "http://www.ibew6.org/?zone=/unionactive/view_page.cfm&page=Dispatch20Procedures",
+      "source_url": "http://www.ibew6.org/?zone=/unionactive/view_page.cfm&page=Dispatch20Procedures",
+      "ok": true
+    },
+    "8": {
+      "html_status": "frozen",
+      "html_sha256": "f69df4ad9ff1eec3abf0245bbc1388042930d869b93b34faf0a644693a6a31d3",
+      "html_bytes": 76571,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:01-04:00",
+      "fetch_url": "http://www.ibew8.org/?zone=/unionactive/view_page.cfm&page=Referral",
+      "source_url": "http://www.ibew8.org/?zone=/unionactive/view_page.cfm&page=Referral",
+      "ok": true
+    },
+    "9": {
+      "html_status": "frozen",
+      "html_sha256": "555fb5205df14f026d16090d0facc1cff319c3843f754c6b9efbe8eb2af14491",
+      "html_bytes": 40260,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login",
+        "member login",
+        "password",
+        "please log in",
+        "username"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:47-04:00",
+      "fetch_url": "https://www.ibew9.org/",
+      "source_url": "https://www.ibew9.org/",
+      "ok": true
+    },
+    "13": {
+      "html_status": "frozen",
+      "html_sha256": "527d411111c36e151f7ece17f13a9216af8b502e23105729cfe91e969bb10a7b",
+      "html_bytes": 571540,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "password"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:51:00-04:00",
+      "fetch_url": "https://www.ibewlocal13.com/referral-policy",
+      "source_url": "https://www.ibewlocal13.com/referral-policy",
+      "ok": true
+    },
+    "14": {
+      "html_status": "frozen",
+      "html_sha256": "42114408710cc4fdf1728552ecdbef38cf7584322f0a7abf2e4cc4054c9f1c65",
+      "html_bytes": 65662,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login",
+        "password",
+        "username"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:09-04:00",
+      "fetch_url": "http://www.ibew14.net/?zone=/unionactive/private_view_page.cfm&page=Report20Non2DUnion20Worksites",
+      "source_url": "http://www.ibew14.net/?zone=/unionactive/private_view_page.cfm&page=Report20Non2DUnion20Worksites",
+      "ok": true
+    },
+    "20": {
+      "html_status": "frozen",
+      "html_sha256": "5e6316e254ae1691cd97f8cf08595e141bebf53dc31e79a71232d4216f247d9f",
+      "html_bytes": 126582,
+      "html_http_status": 200,
+      "auth_signals_observed": [],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:39-04:00",
+      "fetch_url": "http://www.ibew20.org/job-calls",
+      "source_url": "http://www.ibew20.org/job-calls",
+      "ok": true
+    },
+    "25": {
+      "html_status": "frozen",
+      "html_sha256": "c1a586e2fd540b994ab5e51612916855bf51df18b18782bb69db12a456a05bba",
+      "html_bytes": 30201,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "password"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:26-04:00",
+      "fetch_url": "https://jobref.ibew25.org/wsiscript/jobref.dll/",
+      "source_url": "https://jobref.ibew25.org/wsiscript/jobref.dll/",
+      "ok": true
+    },
+    "34": {
+      "html_status": "frozen",
+      "html_sha256": "ba6a49cbfd8ee3053f55027e93470561eac8b9ba9ea8b218efa0b6a9d9b4e023",
+      "html_bytes": 30745,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "password"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:30-04:00",
+      "fetch_url": "https://referral.ibew34.org/wsiscript/jobrefisapi.dll/",
+      "source_url": "https://referral.ibew34.org/wsiscript/jobrefisapi.dll/",
+      "ok": true
+    },
+    "44": {
+      "html_status": "frozen",
+      "html_sha256": "18bffc9d30e2f3f28e9c9223660958fd257fa81b27b1ea3663a0da33638fef6f",
+      "html_bytes": 79294,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "username"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:04-04:00",
+      "fetch_url": "http://www.ibew44.org/?zone=/unionactive/view_page.cfm&page=Employment20Opportunities",
+      "source_url": "http://www.ibew44.org/?zone=/unionactive/view_page.cfm&page=Employment20Opportunities",
+      "ok": true
+    },
+    "48": {
+      "html_status": "frozen_insecure",
+      "html_sha256": "daadc5564a2caa7dc94b566d88ddc54f359c476d7f793fab129aaea2dea5d42c",
+      "html_bytes": 195822,
+      "html_http_status": 200,
+      "auth_signals_observed": [],
+      "ssl_insecure": true,
+      "ssl_warning": "cert_expired_or_invalid_proceeded_with_warning",
+      "error": null,
+      "fetched_at": "2026-07-22T12:55:53-04:00",
+      "fetch_url": "https://www.ibew48.com/members/dispatchers-report/",
+      "source_url": "https://www.ibew48.com/members/dispatchers-report/",
+      "ok": true
+    },
+    "57": {
+      "html_status": "frozen",
+      "html_sha256": "a26be3f80388927738348cc3fabedae9f487bc0f9de621c39a7f0daca2fc5937",
+      "html_bytes": 37558,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:07-04:00",
+      "fetch_url": "https://www.ibew57.com/index.cfm?zone=/unionactive/jobcalls_view.cfm",
+      "source_url": "https://www.ibew57.com/index.cfm?zone=/unionactive/jobcalls_view.cfm",
+      "ok": true
+    },
+    "66": {
+      "html_status": "frozen_insecure",
+      "html_sha256": "c6fdf659238e78f783b91c305964c93d83a5823e801b0e21206e874a24f7793e",
+      "html_bytes": 45919,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login",
+        "member login",
+        "password",
+        "username"
+      ],
+      "ssl_insecure": true,
+      "ssl_warning": "cert_expired_or_invalid_proceeded_with_warning",
+      "error": null,
+      "fetched_at": "2026-07-22T12:55:56-04:00",
+      "fetch_url": "https://ibew66.com/jobcalls/",
+      "source_url": "https://ibew66.com/jobcalls/",
+      "ok": true
+    },
+    "73": {
+      "html_status": "frozen",
+      "html_sha256": "7e2c74fdca569bcfe396b53ad038be0ed7630f5849f5fae952c09d73e2bd2b8b",
+      "html_bytes": 74392,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login",
+        "password",
+        "username"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:11-04:00",
+      "fetch_url": "http://www.ibew73.org/?zone=/unionactive/private_view_page.cfm&page=Dispatch20and20Job20Opportunities20",
+      "source_url": "http://www.ibew73.org/?zone=/unionactive/private_view_page.cfm&page=Dispatch20and20Job20Opportunities20",
+      "ok": true
+    },
+    "77": {
+      "html_status": "frozen",
+      "html_sha256": "e64ce241d496fe057ff1f4806121d1dabc4787a4cf991e92a20fefff81475398",
+      "html_bytes": 72614,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "password"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:14-04:00",
+      "fetch_url": "https://ibew77.workingsystems.com/workeropenjobs?contentonly=T",
+      "source_url": "https://ibew77.workingsystems.com/workeropenjobs?contentonly=T",
+      "ok": true
+    },
+    "80": {
+      "html_status": "frozen",
+      "html_sha256": "7d8ac8c33ef8710dfaf852d487dbbb2a0acd5c704347584d8ace94945cb40399",
+      "html_bytes": 23741,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login",
+        "password",
+        "username"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:17-04:00",
+      "fetch_url": "https://ibew80.workingsystems.com/?requestedAction=workeropenjobs&contentonly=T",
+      "source_url": "https://ibew80.workingsystems.com/?requestedAction=workeropenjobs",
+      "ok": true
+    },
+    "84": {
+      "html_status": "frozen",
+      "html_sha256": "b8ac21a152c6a58ae3d3a2f5da0e8644be2716ec2407cf7366d49e669b2dd62c",
+      "html_bytes": 78547,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "password"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:19-04:00",
+      "fetch_url": "https://ibew84.workingsystems.com/workeropenjobs?contentonly=T",
+      "source_url": "https://ibew84.workingsystems.com/workeropenjobs",
+      "ok": true
+    },
+    "111": {
+      "html_status": "frozen",
+      "html_sha256": "e3ae0f0897acfa07c0e5b751d4cc2bab9b975520d3bbc8de3c331e1dd592041e",
+      "html_bytes": 174671,
+      "html_http_status": 200,
+      "auth_signals_observed": [],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:34-04:00",
+      "fetch_url": "https://www.ibew111.org/dispatch",
+      "source_url": "https://www.ibew111.org/dispatch",
+      "ok": true
+    },
+    "141": {
+      "html_status": "frozen",
+      "html_sha256": "e7382c7f15c56d54eb365bd9af9b4a1efb6f44d62866d7143d582c1762af51a9",
+      "html_bytes": 14692,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login",
+        "member login",
+        "password",
+        "username"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:52-04:00",
+      "fetch_url": "https://www.ibew141.org/opencallouts/",
+      "source_url": "https://www.ibew141.org/opencallouts/",
+      "ok": true
+    },
+    "146": {
+      "html_status": "frozen",
+      "html_sha256": "4f96dee4539efd7034181b294c4e063869e81ceb729c5ef7b53f5216167cfcb1",
+      "html_bytes": 66567,
+      "html_http_status": 200,
+      "auth_signals_observed": [],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:43-04:00",
+      "fetch_url": "https://ibew146.com/jobcalls/",
+      "source_url": "https://ibew146.com/jobcalls/",
+      "ok": true
+    },
+    "176": {
+      "html_status": "frozen",
+      "html_sha256": "e58eadf47cf0dda003ef0545c23924805a95e6472971e8feadc8d344cce56f08",
+      "html_bytes": 77254,
+      "html_http_status": 200,
+      "auth_signals_observed": [],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:51:02-04:00",
+      "fetch_url": "http://www.ibewlocal176.org/referral-system.html",
+      "source_url": "http://www.ibewlocal176.org/referral-system.html",
+      "ok": true
+    },
+    "226": {
+      "html_status": "frozen",
+      "html_sha256": "471bcd78a8f21f2f618750329483827a71f39557bbdf9a5d2a5ac0081dd0ab72",
+      "html_bytes": 35434,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login",
+        "member login",
+        "password",
+        "username"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:37-04:00",
+      "fetch_url": "http://www.ibew226.com/jobsandresigns/",
+      "source_url": "http://www.ibew226.com/jobsandresigns/",
+      "ok": true
+    },
+    "295": {
+      "html_status": "frozen",
+      "html_sha256": "92fb35ebbe68b4eefdfba90551a6eacc5ab9486928533fce7ec001eb9c14e66e",
+      "html_bytes": 15413,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:54-04:00",
+      "fetch_url": "https://ibew295.unionworx.cloud/job-calls",
+      "source_url": "https://ibew295.unionworx.cloud/job-calls",
+      "ok": true
+    },
+    "379": {
+      "html_status": "frozen",
+      "html_sha256": "934b4b873eebeecad6940b620504177ae03a66ec5e5188dd6975147d3c2d24e7",
+      "html_bytes": 44655,
+      "html_http_status": 200,
+      "auth_signals_observed": [],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:58-04:00",
+      "fetch_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRnEYhaycHiRPLVDj_o61bwLUp_BcdpXT0Z6A8lX78KUkZqyN6Y_GW3djUDUpZKYUjnXj5KNyUg43X8/pubhtml",
+      "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRnEYhaycHiRPLVDj_o61bwLUp_BcdpXT0Z6A8lX78KUkZqyN6Y_GW3djUDUpZKYUjnXj5KNyUg43X8/pubhtml",
+      "ok": true
+    },
+    "400": {
+      "html_status": "frozen",
+      "html_sha256": "c49aa30314c5e3f94e47064bb7da26a64945880998ecef32fe442ae49e44de0b",
+      "html_bytes": 27231,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "password"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:21-04:00",
+      "fetch_url": "https://ibew400.workingsystems.com/workeropenjobs?contentonly=T",
+      "source_url": "https://ibew400.workingsystems.com/workeropenjobs",
+      "ok": true
+    },
+    "429": {
+      "html_status": "frozen",
+      "html_sha256": "9ce1e332dbb7092bb41d6a232090fd267555f09d242d428b503fc125399e5f1c",
+      "html_bytes": 34108,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login",
+        "member login",
+        "password",
+        "username"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:50-04:00",
+      "fetch_url": "https://www.ibew429.org/viewJobs/",
+      "source_url": "https://www.ibew429.org/viewJobs/",
+      "ok": true
+    },
+    "553": {
+      "html_status": "frozen",
+      "html_sha256": "bc690c49843f0bd094e80ddcf13e2b968613f9f26dbb82e7b47326ceae17166e",
+      "html_bytes": 16129,
+      "html_http_status": 200,
+      "auth_signals_observed": [
+        "login"
+      ],
+      "ssl_insecure": false,
+      "ssl_warning": null,
+      "error": null,
+      "fetched_at": "2026-07-22T12:50:56-04:00",
+      "fetch_url": "https://ibew553.unionworx.cloud/job-calls",
+      "source_url": "https://ibew553.unionworx.cloud/job-calls",
+      "ok": true
+    },
+    "42": {
+      "html_status": "error",
+      "html_sha256": "",
+      "html_bytes": 0,
+      "html_http_status": 0,
+      "ssl_insecure": false,
+      "error": "HTTPError:HTTP Error 404: Not Found",
+      "fetched_at": "2026-07-22T13:32:31-04:00",
+      "fetch_url": "https://www.ibewlocal42.com/index.cfm?zone=/unionactive/view_page.cfm&page=Job20Calls",
+      "ok": false
+    },
+    "70": {
+      "html_status": "frozen",
+      "html_sha256": "fe7c3039f0b7e61301849848a7a0e9f6c5f0fb5a167f0323a6b785f680782ab5",
+      "html_bytes": 60526,
+      "html_http_status": 200,
+      "ssl_insecure": false,
+      "error": null,
+      "fetched_at": "2026-07-22T13:32:33-04:00",
+      "fetch_url": "https://www.ibew70.us/index.cfm?zone=/unionactive/view_page.cfm&page=JOB20B2",
+      "ok": true
+    },
+    "180": {
+      "html_status": "frozen",
+      "html_sha256": "0acdbfae108e26a847af0974db4f3af68c51f55b71b7dd6a212fe8cdd4de635a",
+      "html_bytes": 78644,
+      "html_http_status": 200,
+      "ssl_insecure": false,
+      "error": null,
+      "fetched_at": "2026-07-22T13:32:35-04:00",
+      "fetch_url": "http://www.ibewlu180.org/index.cfm?zone=/unionactive/jobcalls_view.cfm",
+      "ok": true
+    },
+    "388": {
+      "html_status": "frozen",
+      "html_sha256": "8bda54aaa4ca8c46cc83d1e51c3bb7ac756cea1523a56d40de814929b49cf0e0",
+      "html_bytes": 54801,
+      "html_http_status": 200,
+      "ssl_insecure": false,
+      "error": null,
+      "fetched_at": "2026-07-22T13:32:36-04:00",
+      "fetch_url": "http://www.ibewlocal388.org/index.cfm?zone=/unionactive/jobcalls_view.cfm",
+      "ok": true
+    },
+    "53": {
+      "html_status": "frozen",
+      "html_sha256": "29e60478ed042982f853484342cbc9b865c5910084866276bc8454ff77785a32",
+      "html_bytes": 76106,
+      "html_http_status": 200,
+      "ssl_insecure": false,
+      "error": null,
+      "fetched_at": "2026-07-22T13:32:38-04:00",
+      "fetch_url": "https://members.ibewlocal53.org/workeropenjobs?contentonly=T",
+      "ok": true
+    },
+    "1205": {
+      "html_status": "frozen",
+      "html_sha256": "afa332be3c1bbcdff2626447a155a950453aa6cc391ecbd79f8469a082ab57ba",
+      "html_bytes": 67564,
+      "html_http_status": 200,
+      "ssl_insecure": false,
+      "error": null,
+      "fetched_at": "2026-07-22T13:32:40-04:00",
+      "fetch_url": "https://ibew1205.workingsystems.com/workeropenjobs?contentonly=T",
+      "ok": true
+    },
+    "47": {
+      "html_status": "frozen_insecure",
+      "html_sha256": "94f54f0965847e9ecfaf8f8c86a87b1df9a83c3da91f4a45a9d621d70e3ad10d",
+      "html_bytes": 185115,
+      "html_http_status": 200,
+      "ssl_insecure": true,
+      "error": null,
+      "fetched_at": "2026-07-22T13:32:47-04:00",
+      "fetch_url": "https://ibew47.org/job-hotline",
+      "ok": true
+    },
+    "302": {
+      "html_status": "frozen",
+      "html_sha256": "5ff15fa3e9b801da892c732c5cb0a0b7b4bf7e08e65182e0dbba88b71e6f4ad2",
+      "html_bytes": 176509,
+      "html_http_status": 200,
+      "ssl_insecure": false,
+      "error": null,
+      "fetched_at": "2026-07-22T13:32:50-04:00",
+      "fetch_url": "https://www.ibewlu302.com/dispatch/",
+      "ok": true
+    },
+    "68": {
+      "html_status": "frozen",
+      "html_sha256": "eb250c5561ab324770c8d7850f87780442ddc4fad424f29887178a384bad9691",
+      "html_bytes": 90642,
+      "html_http_status": 200,
+      "ssl_insecure": false,
+      "error": null,
+      "fetched_at": "2026-07-22T13:32:52-04:00",
+      "fetch_url": "https://ibewlu68.com/job-board/",
+      "ok": true
+    },
+    "424": {
+      "html_status": "frozen",
+      "html_sha256": "7548a940ffabdcc72cf7b8b9973288231e3d3d3a666e983f3d1c0d2466459e92",
+      "html_bytes": 49290,
+      "html_http_status": 200,
+      "ssl_insecure": false,
+      "error": null,
+      "fetched_at": "2026-07-22T13:32:54-04:00",
+      "fetch_url": "https://www.ibew424.net/ibew/jobline/",
+      "ok": true
+    },
+    "100": {
+      "html_status": "frozen",
+      "html_sha256": "a9798d3e8b98e3e7f9fd0242e8c2df8168896477bbfb6c8d089ddbeacd4e2554",
+      "html_bytes": 53000,
+      "html_http_status": 200,
+      "ssl_insecure": false,
+      "error": null,
+      "fetched_at": "2026-07-22T13:34:03-04:00",
+      "fetch_url": "http://www.ibew100.org/?zone=/unionactive/view_page.cfm&page=Job20Calls202",
+      "ok": true
+    },
+    "11": {
+      "html_status": "frozen",
+      "html_sha256": "2d0995df27816d3637fe6974c49e425d71d6aad7d25b1d280b0fffa7010e6688",
+      "html_bytes": 67556,
+      "html_http_status": 200,
+      "ssl_insecure": false,
+      "error": null,
+      "fetched_at": "2026-07-22T13:34:34-04:00",
+      "fetch_url": "http://www.ibew11.org/contractors-network",
+      "ok": true
+    }
+  },
+  "summary": {
+    "total": 40,
+    "frozen": 39,
+    "frozen_insecure": 3,
+    "error": 1
+  }
+}

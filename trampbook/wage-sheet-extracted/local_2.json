@@ -1,0 +1,31 @@
+{
+  "localNumber": "2",
+  "city": "St Louis",
+  "state": "MO",
+  "rawText": "Journeyman Lineman or Cable Splicer,\nJourneyman Traffic Signal Technicians and $55.65 $57.88 $60.20\nSubstation Technician\nForeman’ a: 7 a ON [ee gecloame |e seca | APEC\nat i ei:\n| _astsixmonths —sSCSC*~*~‘dCCét $28.98 | $90.14\n[___Next12months ——SSSSC*d=CiS80.90 | $9244 | $93.43\nApprentice Lineman, Apprentice Traffic Signal\nTechnicians and Apprentice Substation",
+  "sourceUrl": "https://unionpayscales.com/wp-content/uploads/wpforms/58-2a724d2baa1a9153973482db5971d7ce/PXL_20240909_225244917-d693f3a0b8ebc487de3ba728fab07312.jpg",
+  "extractedAt": "2026-06-06T21:40:27.337Z",
+  "classifications": [
+    {
+      "classification": "Journeyman Lineman or Cable Splicer, Journeyman Traffic Signal Technicians and Substation Technician",
+      "hourlyRate": "$55.65 / $57.88 / $60.20"
+    },
+    {
+      "classification": "Foreman",
+      "hourlyRate": "unclear (OCR garbled)"
+    },
+    {
+      "classification": "Apprentice Lineman, Apprentice Traffic Signal Technicians and Apprentice Substation Technician - Last Six Months",
+      "hourlyRate": "$28.98 / $90.14"
+    },
+    {
+      "classification": "Apprentice Lineman, Apprentice Traffic Signal Technicians and Apprentice Substation Technician - Next Twelve Months",
+      "hourlyRate": "$80.90 / $92.44 / $93.43"
+    }
+  ],
+  "contractInfo": {
+    "agreementType": "CBA",
+    "local": "IBEW Local 2",
+    "location": "St. Louis, MO"
+  }
+}

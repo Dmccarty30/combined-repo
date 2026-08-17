@@ -1,0 +1,99 @@
+GLIDE APP - LOCAL #2 DETAIL VIEW FIELDS:
+
+1. STATE header (MISSOURI) - large text at top
+2. CITY subtitle (ST. LOUIS)
+3. Edit button
+4. IBEW 2 - title
+5. Local # - 2
+6. CITY - ST. LOUIS
+7. STATE - MISSOURI
+8. ADDRESS - 2131 59th Street St. Louis, MO 63110
+9. EMAIL - info@ibew2.org (clickable link)
+10. PHONE NUMBER - (314) 645-2236
+11. WEBSITE/URL - http://www.ibew2.org/ (clickable link)
+12. BOOK SIGN REQ. - IN PERSON
+13. SIGN BOOK - LOI, Dues Receipt, Physically sign out of work books at local 2 and complete a full registration card.
+14. SIGN/RESIGN INFO - http://www.ibew2.org/index.cfm?zone=/unionactive/form_page.cfm&formID=7108 (clickable link)
+15. RESIGN DATES - Every 30 Calendar Days
+16. JOB BOARD - Under the REGISTRATION TAB on website: https://members.ibew2.org/ (clickable link)
+17. Additional link: https://acrobat.adobe.com/id/urn:aaid:sc:VA6C2:273eeba8-22fc-4cd0-b5f3-fbc5b229a523
+18. Job link: https://members.ibew2.org/?requestedAction=workeropenjobs
+
+KEY FIELDS TO DISPLAY PER LOCAL:
+- Local #, City, State
+- Address
+- Email (clickable)
+- Phone Number (clickable)
+- Website/URL (clickable)
+- Book Sign Req.
+- Sign Book (detailed instructions)
+- Sign/Resign Info (link)
+- Resign Dates
+- Job Board info + links
+
+---
+ROAD MAP SCREEN:
+- Uses Mapbox satellite map view
+- Shows all local union halls as numbered pins on the map
+- Pins show the local number
+- Covers North America (US + Canada)
+- Has search bar and filter at top
+- Pins are clickable (role="button") - likely opens detail for that local
+- Data source: Copy of CSV 1.1 for UPDATE
+- Also has a "Custom" component section
+
+---
+MFJL PAY SCALES SCREEN:
+- Web Embed component
+- Embeds: https://unionpayscales.com/trades/ibew-linemen/
+- Shows "IBEW Linemen Pay Scale" from Union Pay Scales website
+- Union: International Brotherhood of Electrical Workers
+- Worker Classification: Journeymen Linemen
+- Has "Submit Wage Update" button
+- Table with sortable columns: Local Number, City, State, Yearly Salary Based On 40hr Weeks, Hourly Rate
+- This is a simple iframe/embed of the external site
+
+---
+WTF YOU AT? SCREEN:
+- Community chat/comments feature
+- Header text: "Help a Brother out and let a Motherfucker know where those BIG MONEY jobs are!! Talk Shit, Leave tips, and Get HardMoney rich by droppin job info for 'dem BIGGUNS Here!"
+- Comments component with user avatars, timestamps, and text input
+- Users can post messages with "Write something..." input
+- Shows comments from Jan 2025, Dec 2024 etc.
+- This is a social/community feature for sharing job tips
+
+---
+SUMMARY OF ALL GLIDE APP TABS:
+1. ToppHand TrampGuide - Main local union directory (card list with detail view)
+2. Road Map - Mapbox map with all local halls pinned by address
+3. MFJL Pay Scales - Embedded webpage from unionpayscales.com/trades/ibew-linemen/
+4. WTF You At? - Community chat/comments for sharing job tips
+5. Users - User profiles
+
+FEATURES TO ADD TO OUR WEB APP:
+1. MAP TAB - Google Maps with all local hall addresses as pins
+2. PAY SCALES TAB - Embed unionpayscales.com/trades/ibew-linemen/
+3. Improved detail view per local with ALL fields (address, email, phone, website, sign/resign info link, resign dates, job board links)
+4. Community chat could be a future feature (requires auth/backend)
+
+---
+COMPLETE DETAIL VIEW FIELD ORDER (Local #2 example):
+Header: STATE name (large), CITY name (subtitle), Edit button
+Title: IBEW [number]
+
+Fields in order:
+1. Local # → 2
+2. CITY → ST. LOUIS
+3. STATE → MISSOURI
+4. ADDRESS → 2131 59th Street St. Louis, MO 63110
+5. EMAIL → info@ibew2.org (clickable mailto link)
+6. PHONE NUMBER → (314) 645-2236
+7. WEBSITE/URL → http://www.ibew2.org/ (clickable link)
+8. BOOK SIGN REQ. → IN PERSON
+9. SIGN BOOK → LOI, Dues Receipt, Physically sign out of work books at local 2 and complete a full registration card.
+10. SIGN/RESIGN INFO → http://www.ibew2.org/index.cfm?zone=/unionactive/form_page.cfm&formID=7108 (clickable link)
+11. RESIGN DATES → Every 30 Calendar Days
+12. JOB BOARD → Under the REGISTRATION TAB on website: https://members.ibew2.org/ (clickable)
+13. Additional links visible below (acrobat link, members portal link for open jobs)
+
+Components used: Breadcrumbs, Title STATE, Fields

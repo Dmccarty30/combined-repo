@@ -1,0 +1,12 @@
+{
+  "localNumber": 424,
+  "fetch_url": "https://www.ibew424.net/ibew/jobline/",
+  "fetched_at": "2026-07-22T13:32:54-04:00",
+  "ok": true,
+  "status": 200,
+  "bytes": 49290,
+  "ms": 1492,
+  "sha256": "7548a940ffabdcc72cf7b8b9973288231e3d3d3a666e983f3d1c0d2466459e92",
+  "ssl_insecure": false,
+  "error": null
+}

@@ -1,0 +1,27 @@
+{
+  "task_id": "GK-G_criteria_frozen-review",
+  "type": "gate_review",
+  "priority": "P0",
+  "gate": "G_criteria_frozen",
+  "depends_on": [],
+  "inputs": {
+    "evidence": [
+      "eval/rubric.md",
+      "eval/criteria_hash.txt",
+      "eval/CRITERIA_SOURCES.md",
+      "eval/gold/manifest.json"
+    ],
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5"
+  },
+  "outputs_expected": [
+    "eval/reports/gate_report.json"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Gatekeeper",
+  "timebox_min": 20,
+  "parallelizable": false,
+  "objective": "Gatekeeper-only: confirm criteria_hash stable and lane conflict doc signed.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

@@ -1,0 +1,12 @@
+{
+  "localNumber": 180,
+  "fetch_url": "http://www.ibewlu180.org/index.cfm?zone=/unionactive/jobcalls_view.cfm",
+  "fetched_at": "2026-07-22T13:32:35-04:00",
+  "ok": true,
+  "status": 200,
+  "bytes": 78644,
+  "ms": 708,
+  "sha256": "0acdbfae108e26a847af0974db4f3af68c51f55b71b7dd6a212fe8cdd4de635a",
+  "ssl_insecure": false,
+  "error": null
+}

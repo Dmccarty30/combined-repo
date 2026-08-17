@@ -1,0 +1,143 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'core_providers.dart';
+
+// **************************************************************************
+// RiverpodGenerator
+// **************************************************************************
+
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint, type=warning
+
+@ProviderFor(connectivityService)
+final connectivityServiceProvider = ConnectivityServiceProvider._();
+
+final class ConnectivityServiceProvider extends $FunctionalProvider<
+    ConnectivityService,
+    ConnectivityService,
+    ConnectivityService> with $Provider<ConnectivityService> {
+  ConnectivityServiceProvider._()
+      : super(
+          from: null,
+          argument: null,
+          retry: null,
+          name: r'connectivityServiceProvider',
+          isAutoDispose: true,
+          dependencies: null,
+          $allTransitiveDependencies: null,
+        );
+
+  @override
+  String debugGetCreateSourceHash() => _$connectivityServiceHash();
+
+  @$internal
+  @override
+  $ProviderElement<ConnectivityService> $createElement(
+          $ProviderPointer pointer) =>
+      $ProviderElement(pointer);
+
+  @override
+  ConnectivityService create(Ref ref) {
+    return connectivityService(ref);
+  }
+
+  /// {@macro riverpod.override_with_value}
+  Override overrideWithValue(ConnectivityService value) {
+    return $ProviderOverride(
+      origin: this,
+      providerOverride: $SyncValueProvider<ConnectivityService>(value),
+    );
+  }
+}
+
+String _$connectivityServiceHash() =>
+    r'727a38c43053e3ab88d851490a50df4cabdeb29e';
+
+@ProviderFor(FeedPostsNotifier)
+final feedPostsProvider = FeedPostsNotifierFamily._();
+
+final class FeedPostsNotifierProvider
+    extends $AsyncNotifierProvider<FeedPostsNotifier, List<Post>> {
+  FeedPostsNotifierProvider._(
+      {required FeedPostsNotifierFamily super.from,
+      required String super.argument})
+      : super(
+          retry: null,
+          name: r'feedPostsProvider',
+          isAutoDispose: true,
+          dependencies: null,
+          $allTransitiveDependencies: null,
+        );
+
+  @override
+  String debugGetCreateSourceHash() => _$feedPostsNotifierHash();
+
+  @override
+  String toString() {
+    return r'feedPostsProvider'
+        ''
+        '($argument)';
+  }
+
+  @$internal
+  @override
+  FeedPostsNotifier create() => FeedPostsNotifier();
+
+  @override
+  bool operator ==(Object other) {
+    return other is FeedPostsNotifierProvider && other.argument == argument;
+  }
+
+  @override
+  int get hashCode {
+    return argument.hashCode;
+  }
+}
+
+String _$feedPostsNotifierHash() => r'b573787ecc42db1a865b5d676b04f5446178a1d7';
+
+final class FeedPostsNotifierFamily extends $Family
+    with
+        $ClassFamilyOverride<FeedPostsNotifier, AsyncValue<List<Post>>,
+            List<Post>, FutureOr<List<Post>>, String> {
+  FeedPostsNotifierFamily._()
+      : super(
+          retry: null,
+          name: r'feedPostsProvider',
+          dependencies: null,
+          $allTransitiveDependencies: null,
+          isAutoDispose: true,
+        );
+
+  FeedPostsNotifierProvider call(
+    String crewId,
+  ) =>
+      FeedPostsNotifierProvider._(argument: crewId, from: this);
+
+  @override
+  String toString() => r'feedPostsProvider';
+}
+
+abstract class _$FeedPostsNotifier extends $AsyncNotifier<List<Post>> {
+  late final _$args = ref.$arg as String;
+  String get crewId => _$args;
+
+  FutureOr<List<Post>> build(
+    String crewId,
+  );
+  @$mustCallSuper
+  @override
+  void runBuild() {
+    final ref = this.ref as $Ref<AsyncValue<List<Post>>, List<Post>>;
+    final element = ref.element as $ClassProviderElement<
+        AnyNotifier<AsyncValue<List<Post>>, List<Post>>,
+        AsyncValue<List<Post>>,
+        Object?,
+        Object?>;
+    element.handleCreate(
+        ref,
+        () => build(
+              _$args,
+            ));
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "task_id": "P2-H0-hybrid-core-scaffold",
+  "type": "hybrid_build",
+  "priority": "P0",
+  "gate": "G_hybrid_built",
+  "depends_on": [
+    "P0.11"
+  ],
+  "inputs": {
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5",
+    "python": "C:\\Users\\david\\.venv\\Scripts\\python.exe",
+    "ref": "C:\\Users\\david\\IBEW_Tramp_Guide\\scripts\\hybrid_pipeline.py"
+  },
+  "outputs_expected": [
+    "scripts/hybrid/core/config.py",
+    "scripts/hybrid/core/map.py",
+    "scripts/hybrid/core/identify.py",
+    "scripts/hybrid/core/extract.py",
+    "scripts/hybrid/core/normalize.py",
+    "scripts/hybrid/normalize/to_normalized_job_listing.py"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Hybrid Builder",
+  "timebox_min": 180,
+  "parallelizable": true,
+  "objective": "Scaffold hybrid core: Map\u2192Identify\u2192Extract; Lane A normalize (no Lane C N/A sentinels).",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

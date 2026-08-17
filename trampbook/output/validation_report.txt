@@ -1,0 +1,37 @@
+============================================================
+ENRICHMENT PIPELINE VALIDATION REPORT
+============================================================
+
+Locals enriched:       8
+Total fields extracted:50
+Completeness score:    100.0%
+
+Critical field coverage:
+  Phone:          8/8
+  Email:          6/8
+  Address:        6/8
+  Job Line:       8/8
+  Book Sign Req:  7/8
+  Resign Dates:   6/8
+
+Field coverage detail:
+  address                ███████░░░   6 ( 75.0%)
+  bookSignReq            ████████░░   7 ( 87.5%)
+  city                   ░░░░░░░░░░   0 (  0.0%)
+  classifications        ░░░░░░░░░░   0 (  0.0%)
+  dispatchInfo           ░░░░░░░░░░   0 (  0.0%)
+  email                  ███████░░░   6 ( 75.0%)
+  jobBoard               ░░░░░░░░░░   0 (  0.0%)
+  jobLine                ██████████   8 (100.0%)
+  outsideAgreements      ░░░░░░░░░░   0 (  0.0%)
+  phone                  ██████████   8 (100.0%)
+  referralPolicies       ██████░░░░   5 ( 62.5%)
+  resignDates            ███████░░░   6 ( 75.0%)
+  resignProcedure        █████░░░░░   4 ( 50.0%)
+  signBook2              ░░░░░░░░░░   0 (  0.0%)
+  signResignInfo         ░░░░░░░░░░   0 (  0.0%)
+  state                  ░░░░░░░░░░   0 (  0.0%)
+  unionHallName          ░░░░░░░░░░   0 (  0.0%)
+  website                ░░░░░░░░░░   0 (  0.0%)
+
+============================================================

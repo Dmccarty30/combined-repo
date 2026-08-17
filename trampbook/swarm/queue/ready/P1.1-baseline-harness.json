@@ -1,0 +1,30 @@
+{
+  "task_id": "P1.1-baseline-harness",
+  "type": "baseline_build",
+  "priority": "P0",
+  "gate": "G_baseline_harness",
+  "depends_on": [
+    "P0.11"
+  ],
+  "inputs": {
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5",
+    "entry": "eval/tools/run_baseline_adapters.ts",
+    "modes": [
+      "frozen_html",
+      "live"
+    ]
+  },
+  "outputs_expected": [
+    "eval/tools/run_baseline_adapters.ts",
+    "eval/runs/baseline/harness_smoke/listings.jsonl",
+    "eval/runs/baseline/harness_smoke/metrics.json"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Baseline Runner",
+  "timebox_min": 120,
+  "parallelizable": false,
+  "objective": "Implement run_baseline_adapters.ts CLI: load catalog, frozen HTML mode, unit adapters, validate JSONL.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

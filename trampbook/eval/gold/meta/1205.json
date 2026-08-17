@@ -1,0 +1,12 @@
+{
+  "localNumber": 1205,
+  "fetch_url": "https://ibew1205.workingsystems.com/workeropenjobs?contentonly=T",
+  "fetched_at": "2026-07-22T13:32:40-04:00",
+  "ok": true,
+  "status": 200,
+  "bytes": 67564,
+  "ms": 655,
+  "sha256": "afa332be3c1bbcdff2626447a155a950453aa6cc391ecbd79f8469a082ab57ba",
+  "ssl_insecure": false,
+  "error": null
+}

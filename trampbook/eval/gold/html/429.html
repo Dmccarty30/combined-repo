@@ -1,0 +1,794 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="X-UA-Compatible" content="IE=11" />
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta charset="utf-8">
+	<meta name="robots" content="noindex">
+<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css' />
+<script src='https://unpkg.com/wowjs@1.1.3/dist/wow.min.js'></script>
+<script src='https://code.jquery.com/jquery-3.6.0.min.js'></script>
+<script src='https://code.jquery.com/jquery-migrate-3.4.1.min.js'></script>
+<link rel='stylesheet' href='https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css'>
+<script src='https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js'></script>
+<link rel='stylesheet' href='/webconMCE/Admin/Editor/css/ibew429/style.css?v=1.2'>
+<link rel='stylesheet' type='text/css' href='//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css'/><link rel='stylesheet' type='text/css' href='https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css' /><script type='text/javascript' src='//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js'></script>	<title>Available Jobs</title>
+
+	<meta name="Description" content="IBEW 429">
+	<meta name="Keywords" content="Website, Union, IBEW, 429, IBEW 429, CMS, Content management system">
+	<meta name="Copyright" content="Copyright Web Connectivity 2026.  All rights reserved.">
+  <meta http-equiv="Expires" content="30" />
+	<link href="/webconMCE/bootstrap/css/bootstrap-paper.css" rel="stylesheet" />
+	<link href="/webconMCE/bootstrap/css/bootstrap-datetimepicker.min.css" rel="stylesheet" />
+	<link href="/webconMCE/bootstrap/css/bootstrap-modal.css" rel="stylesheet" />
+      <link href="/css/style.css?version=3.4" rel="stylesheet" />
+      <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.2/css/font-awesome.min.css?version=3.4" rel="stylesheet" />
+
+	<script src="/webconMCE/bootstrap/js/bootstrap.min.js"></script>
+	<script src="/webconMCE/bootstrap/js/bootstrap-modal.js"></script>
+	<script src="/webconMCE/bootstrap/js/bootstrap-modalmanager.js"></script>
+	<script src="/webconMCE/bootstrap/js/bootstrap-checkbox.min.js"></script>
+
+<link rel="icon" type="image/png" href="/images/favicon.ico"/><link rel='stylesheet' href='../webconMCE/Admin/css/styles.css' />
+			<meta property='og:image' content='/images/IBEW.png'/>
+			
+			<meta property='og:title' content='IBEW Local 429' />
+			<meta property='og:description' content='' /></head>
+<body>
+
+<div id="app">
+    <!-- IncludeAPI -->
+    <div class="top-bar-container">
+        <div class="contain">
+            <div class="contact-info-wrapper">
+                <div class="contact-info">
+                   <div class="social-icons">
+                       <a href='https://www.facebook.com/ibewlu429/' target='_blank'><img class='img img-responsive' src='/images/social/facebook.png'></a><a href='https://www.instagram.com/ibewlu429/' target='_blank'><img class='img img-responsive' src='/images/social/instagram.png'></a><a href='www.youtube.com/@IBEWLU429' target='_blank'><img class='img img-responsive' src='/images/social/youtube.png'></a><a href='https://www.linkedin.com/company/ibew/' target='_blank'><img class='img img-responsive' src='/images/social/linkedin.png'></a>
+                   </div>
+                   
+                   <div class="phone">
+                       <img src="/images/phone.png" alt="phone"/>
+                   
+                       <a href='tel:6158894429'>(615) 889-4429</a>
+                   </div>
+                   
+                   <div class="email">
+                       <img src="/images/email.png" alt="email"/>
+                   
+                       <a href='mailto:info@ibew429.org'>info@ibew429.org</a>
+                   </div>
+                </div>
+
+                <div class="member-login">
+                    
+        <div class="memberBarBlock" style="margin-right:8px;"><a class="appLink" target="_blank" href="https://ibew429.workingsystems.com/ChargeStatus"><span>PAY DUES</span></a></div>
+                    
+        <div class="memberBarBlock" onclick="performLogin(1)"><a class="appLink" href="#"><span>MEMBER LOGIN</span></a></div>
+        <div id="loginModal" class="modal fade">
+        <button type="button" class="dismissButton" data-dismiss="modal" >X</button>
+              <h3 class="loginHeader">Member Login</h3>
+                        <div class="loginAlertBox">
+                        <div class="loginIcon"><img src="/images/infoIconGray.svg" alt="Alert" /></div>
+                        <div id="Status" class="alertText"><span>If this is your first time logging in, your <i>USERNAME</i> is your <b>last name</b> and your <i>PASSWORD</i> is your <b>card number</b>.</span></div></div>
+                        <form method="POST" action="/members/login" id="LoginForm">
+                                    <input class="form-control" id="username" type="text" name="username" placeholder="Username" />
+                                <input class="form-control" type="password" name="password" placeholder="Password" />
+                                    <input type="submit" class="logButton" value="Login"/>
+                               
+                            <br>
+                                    <a href="/loginhelp" class="forgotPWLink">Forgot Password?</a>
+                                    </form>
+                    </div>
+               
+        <script>
+        
+        var destination = 0;
+        
+        function performLogin(destID) {
+         $("#loginModal").modal();
+         $("#username").focus();
+         
+         destination = destID;
+        }
+        
+        
+            $("#LoginForm").on("submit", function(e){
+                e.preventDefault();
+                $("#Status").removeClass("alert").removeClass("alert-success").removeClass("alert-danger");
+                $.ajax({
+                    url: $(this).attr("action"),
+                    type: "post",
+                    data: $(this).serialize(),
+                    success: function(response) {
+                        response = jQuery.parseJSON(response);
+                        
+                        if (response[0]) {
+                            $("#Status").addClass("alert alert-success").html("You are logged in!");
+                           
+                            
+                            switch(destination) {
+                              case 1:
+                                window.location.href = "/MemberInformation/";
+                                break;
+                              case 2:
+                              window.location.href = "/PayDues/";
+                              break;
+                              case 3:
+                                window.location.href = "/SecureDocs/";
+                                break;
+                              case 4:
+                              window.location.href = "/EventRegistration/";
+                              break;
+                             case 5:
+                             window.location.href = "/ContactInformation/";
+                             break;
+                              default:
+                                window.location.href = "/MemberInformation/";
+                            }
+                
+                        } else {
+                            $("#Status").addClass("alert alert-danger").html(response[1]);
+                        }
+                    }
+                });
+            })
+        </script>
+  
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="contain">
+            <div class="logo-wrapper">
+                <a class="logo" href="/">
+                    <img src="/images/logo.png" alt="IBEW 429"/>
+
+                    <h1 class="text-uppercase blue-text font-bolder">Ibew 429</h1>
+                </a>
+            </div>
+
+            
+<div class="mobile-menu">
+    <img class="mobile-menu-toggle"
+         src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'%3E%3Cline x1='3' y1='6' x2='21' y2='6'/%3E%3Cline x1='3' y1='12' x2='21' y2='12'/%3E%3Cline x1='3' y1='18' x2='21' y2='18'/%3E%3C/svg%3E"
+         alt="Menu"/>
+</div>
+
+<ul class="nav-menu">
+            
+        <li class="nav-item  has-dropdown">
+            <a class="nav-link has-dropdown-toggle"href="javascript:void(0)"
+               target="">
+                About Local 429            </a>
+
+                            <ul class="nav-dropdown">
+                    
+                    
+                        
+                        <li class="">
+                            <a href="/aboutus/" target="_self">
+                                About Us                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/contactus/" target="_self">
+                                Contact Us                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/staff/" target="_self">
+                                Staff                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/joinnow/" target="_self">
+                                How to Join                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/Resources/" target="_self">
+                                Resources                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/history/" target="_self">
+                                History                            </a>
+                        </li>
+                                    </ul>
+                    </li>
+            
+        <li class="nav-item  ">
+            <a href="/PhotoGallery/"
+               target="_self">
+                Photo Gallery            </a>
+
+                    </li>
+            
+        <li class="nav-item  has-dropdown">
+            <a class="nav-link has-dropdown-toggle"href="javascript:void(0)"
+               target="">
+                Job Board            </a>
+
+                            <ul class="nav-dropdown">
+                    
+                    
+                        
+                        <li class="">
+                            <a href="https://www.ibew429.org/viewjobs" target="_self">
+                                Available Jobs                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/dispatchinfo/" target="_self">
+                                Dispatch Information                            </a>
+                        </li>
+                                    </ul>
+                    </li>
+            
+        <li class="nav-item  has-dropdown">
+            <a class="nav-link has-dropdown-toggle"href="javascript:void(0)"
+               target="">
+                Member Info            </a>
+
+                            <ul class="nav-dropdown">
+                    
+                    
+                        
+                        <li class="">
+                            <a href="/organizing/" target="_self">
+                                Organizing                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/benefitsinfo/" target="_self">
+                                BENEFITS INFO                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/politicalaction/" target="_self">
+                                Political Action                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/committees/" target="_self">
+                                Committees                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="https://www.ibew429.org/InMemory" target="_self">
+                                Member Deaths                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/classesandtraining/" target="_self">
+                                Classes &amp; Training                            </a>
+                        </li>
+                                    </ul>
+                    </li>
+            
+        <li class="nav-item  ">
+            <a href="/429merchandise/"
+               target="_self">
+                429 Merchandise            </a>
+
+                    </li>
+            
+        <li class="nav-item  has-dropdown">
+            <a class="nav-link has-dropdown-toggle"href="javascript:void(0)"
+               target="">
+                429 News            </a>
+
+                            <ul class="nav-dropdown">
+                    
+                    
+                        
+                        <li class="">
+                            <a href="https://www.unionplus.org/plusmore?gad_source=1&gad_campaignid=21199273410&gbraid=0AAAAAD_stobBE2ytLFcskEJkmVMzM36lw&gclid=Cj0KCQjw3K7RBhDJARIsAKRtP5QtxYh-bTkVA1xE5ud3z-3pBU6gQr6suQBILmB9RsNKge7o1HRqrGYaAu_YEALw_wcB" target="_blank">
+                                Union Plus Programs                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="/links/" target="_self">
+                                Links                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="https://www.ibew429.org/viewCategory/?active=1&cat=0" target="_self">
+                                429 Member News                            </a>
+                        </li>
+                    
+                        
+                        <li class="">
+                            <a href="https://www.ibew429.org/viewCategory/?active=1&cat=1" target="_self">
+                                General Union News                            </a>
+                        </li>
+                                    </ul>
+                    </li>
+            
+        <li class="nav-item  ">
+            <a href="https://www.ibew429.org/blog"
+               target="_self">
+                The Miller            </a>
+
+                    </li>
+    </ul>
+
+<script>
+    $(document).ready(function () {
+        $('.mobile-menu-toggle').click(function () {
+            $(this).closest('header').find('.nav-menu').slideToggle();
+        });
+
+        $('.has-dropdown-toggle').click(function (e) {
+            if ($(window).width() <= 1250) {
+                e.preventDefault();
+
+                $(this)
+                    .closest('li')
+                    .children('ul')
+                    .slideToggle();
+            }
+        });
+    });
+</script>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-name-banner">
+            <div class="contain">
+                
+<h4 class="white-text uppercase">
+    Available Jobs</h4>
+            </div>
+        </section>
+
+        <section>
+            <div class="contain">
+                
+<div class="available-jobs-wrapper">
+    <div class="available-jobs">
+                                <div class="available-job">
+                <div class="left-container">
+                    <div class="title">
+                        <h6 class="uppercase font-bold">INDUSTRIAL FACILITIES SOLUTIONS</h6>
+                        <div>La Vergne</div>
+                    </div>
+
+                    <div class="dates">
+                        <div class="text-sm">Start Date: 07/22/2026</div>
+                        <div class="text-sm">Request Date: 07/21/2026</div>
+                    </div>
+                </div>
+
+                <div class="right-container">
+                    <div class="people-requested">
+                        <div>People Requested:</div>
+                        <div>1 JRN WIREMAN</div>
+                    </div>
+
+                    <div class="comments">
+                        <div class="font-bold">Comments</div>
+                        <div>IFS needs 1 JW for GF/ Superintendent position with 12 yrs experience in comercial, industrial, and automotive, some out of town travel, estimating exp. Interview.</div>
+                    </div>
+                </div>
+            </div>
+                                <div class="available-job">
+                <div class="left-container">
+                    <div class="title">
+                        <h6 class="uppercase font-bold">MILLER ELECTRIC (JACKSONVILLE F)</h6>
+                        <div>Shop</div>
+                    </div>
+
+                    <div class="dates">
+                        <div class="text-sm">Start Date: 07/22/2026</div>
+                        <div class="text-sm">Request Date: 07/21/2026</div>
+                    </div>
+                </div>
+
+                <div class="right-container">
+                    <div class="people-requested">
+                        <div>People Requested:</div>
+                        <div>1 JRN WIREMAN</div>
+                    </div>
+
+                    <div class="comments">
+                        <div class="font-bold">Comments</div>
+                        <div>Miller needs 2 JW's working 5-8s in Nashville Area. Drug test, OSHA 10, 6:30AM start. Long call.</div>
+                    </div>
+                </div>
+            </div>
+                                <div class="available-job">
+                <div class="left-container">
+                    <div class="title">
+                        <h6 class="uppercase font-bold">DELTA SERVICES LLC</h6>
+                        <div>429 jurisdiction</div>
+                    </div>
+
+                    <div class="dates">
+                        <div class="text-sm">Start Date: 07/22/2026</div>
+                        <div class="text-sm">Request Date: 07/21/2026</div>
+                    </div>
+                </div>
+
+                <div class="right-container">
+                    <div class="people-requested">
+                        <div>People Requested:</div>
+                        <div>3 JRN LINEMAN</div>
+                    </div>
+
+                    <div class="comments">
+                        <div class="font-bold">Comments</div>
+                        <div>Delta needs 3 JL in the 429 Jurisdiction, working 4-10's and $75 a day perdiem. Must have CDL, pass drug test, OSHA10. Long call.</div>
+                    </div>
+                </div>
+            </div>
+                                <div class="available-job">
+                <div class="left-container">
+                    <div class="title">
+                        <h6 class="uppercase font-bold">NEWTRON, LLC</h6>
+                        <div>Google Clarksville</div>
+                    </div>
+
+                    <div class="dates">
+                        <div class="text-sm">Start Date: 07/22/2026</div>
+                        <div class="text-sm">Request Date: 07/21/2026</div>
+                    </div>
+                </div>
+
+                <div class="right-container">
+                    <div class="people-requested">
+                        <div>People Requested:</div>
+                        <div>32 JRN WIREMAN</div>
+                    </div>
+
+                    <div class="comments">
+                        <div class="font-bold">Comments</div>
+                        <div>Newtron needs 40 JW's working 7-10's at Google, Clarksville. On boardin M-F 7am-12pm/1pm-3pm. Drug test, OSHA 10, background check. $120 a day if 50miles away. Long call</div>
+                    </div>
+                </div>
+            </div>
+                                <div class="available-job">
+                <div class="left-container">
+                    <div class="title">
+                        <h6 class="uppercase font-bold">NEWTRON, LLC</h6>
+                        <div>Google Clarksville</div>
+                    </div>
+
+                    <div class="dates">
+                        <div class="text-sm">Start Date: 07/22/2026</div>
+                        <div class="text-sm">Request Date: 07/21/2026</div>
+                    </div>
+                </div>
+
+                <div class="right-container">
+                    <div class="people-requested">
+                        <div>People Requested:</div>
+                        <div>14 JRN WIREMAN</div>
+                    </div>
+
+                    <div class="comments">
+                        <div class="font-bold">Comments</div>
+                        <div>Newtron needs 20 JW's working 7-10's  moving to 7-12's, for the secure building, at Google in Clarksville, on boarding M-F 7am-12pm/1pm-3pm. Drug test, OSHA 10, background check. $120 a day when 50, miles away. Long call</div>
+                    </div>
+                </div>
+            </div>
+                                <div class="available-job">
+                <div class="left-container">
+                    <div class="title">
+                        <h6 class="uppercase font-bold">DAY &amp; ZIMMERMANN</h6>
+                        <div>TVA Cumberland City</div>
+                    </div>
+
+                    <div class="dates">
+                        <div class="text-sm">Start Date: 07/22/2026</div>
+                        <div class="text-sm">Request Date: 07/21/2026</div>
+                    </div>
+                </div>
+
+                <div class="right-container">
+                    <div class="people-requested">
+                        <div>People Requested:</div>
+                        <div>3 JRN WIREMAN</div>
+                    </div>
+
+                    <div class="comments">
+                        <div class="font-bold">Comments</div>
+                        <div>D&amp;Z needs 6 JW's working 5-8s at TVA Cumberland City, TN. Drug test, OSHA 10, background check, 7-22 6:30AM start. Long call.</div>
+                    </div>
+                </div>
+            </div>
+                                <div class="available-job">
+                <div class="left-container">
+                    <div class="title">
+                        <h6 class="uppercase font-bold">ELECTRICAL CONTRACTING SERVICES</h6>
+                        <div>Hood Container</div>
+                    </div>
+
+                    <div class="dates">
+                        <div class="text-sm">Start Date: 07/22/2026</div>
+                        <div class="text-sm">Request Date: 07/21/2026</div>
+                    </div>
+                </div>
+
+                <div class="right-container">
+                    <div class="people-requested">
+                        <div>People Requested:</div>
+                        <div>2 JRN WIREMAN</div>
+                    </div>
+
+                    <div class="comments">
+                        <div class="font-bold">Comments</div>
+                        <div>ECS needs 4 JW's working 4-12s at Hood Container in New Johnsonville, TN. Drug test, OSHA 10, Steel toes 7-27 start. Short call.</div>
+                    </div>
+                </div>
+            </div>
+                                <div class="available-job">
+                <div class="left-container">
+                    <div class="title">
+                        <h6 class="uppercase font-bold">SERVICE ELECTRIC COMPANY</h6>
+                        <div>429 Jurisdiction</div>
+                    </div>
+
+                    <div class="dates">
+                        <div class="text-sm">Start Date: 07/22/2026</div>
+                        <div class="text-sm">Request Date: 07/21/2026</div>
+                    </div>
+                </div>
+
+                <div class="right-container">
+                    <div class="people-requested">
+                        <div>People Requested:</div>
+                        <div>1 JRN LINEMAN</div>
+                    </div>
+
+                    <div class="comments">
+                        <div class="font-bold">Comments</div>
+                        <div>Service needs 2 JL's working 40hrs in 429 jurisdiction. Drug test, OSHA 10, $75 a day per diem, CDL's. Long call.</div>
+                    </div>
+                </div>
+            </div>
+                                <div class="available-job">
+                <div class="left-container">
+                    <div class="title">
+                        <h6 class="uppercase font-bold">SUPERIOR ELECTRIC TENNESSEE VALLEY CO. LLC</h6>
+                        <div></div>
+                    </div>
+
+                    <div class="dates">
+                        <div class="text-sm">Start Date: 07/22/2026</div>
+                        <div class="text-sm">Request Date: 07/21/2026</div>
+                    </div>
+                </div>
+
+                <div class="right-container">
+                    <div class="people-requested">
+                        <div>People Requested:</div>
+                        <div>3 JRN WIREMAN</div>
+                    </div>
+
+                    <div class="comments">
+                        <div class="font-bold">Comments</div>
+                        <div>Superior needs 3 JW's working 5-8s at Bridgestone in Morrison, TN. Drug test, OSHA 10, 480v exp, steel toes, Tue &amp; Thur Orientation. Long call.</div>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+    <div class="available-jobs-sidebar">
+        <div class="available-jobs-sidebar-wrapper">
+            <div>
+                <a class="primary-button" href="https://ibew429.workingsystems.com/workeropenjobs" target="_blank">Bid On Jobs</a>
+            </div>
+
+            <div>
+                <a class="primary-button" href="/OpenResign">Monthly Resign</a>
+            </div>
+        </div>
+    </div>
+</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <section class="footer-top pb-4">
+            <div class="contain">
+                <div class="pb-4">
+                    <h5 class="white-text font-bolder uppercase">Ibew local 429 Nashville, Tennessee</h5>
+                </div>
+
+                <div class="footer-top-wrapper">
+                    <div>
+                        <div class="pb-4 white-text text-sm">
+                            <div>2001 Elm Hill Pike</div>
+                            <div>Nashville, TN 37210</div>
+                            <div><!-- CompanyAddress3 --></div>
+                        </div>
+                        
+                        <div class="pb-4 white-text text-sm">
+                            <div>Office Closed 11:30 - Noon</div>
+                        </div>
+
+                        <div class="pb-4 white-text text-sm">
+                            <div>Telephone: <a href='tel:6158894429'>(615) 889-4429</a></div>
+                            <div>Fax: <a href='tel:6158741253'>(615) 874-1253</a></div>
+                        </div>
+
+                        <div class="pb-4 white-text text-sm">
+                           <div>Jobline: (615)-883-6638</div>
+                           <div>Toll Free Jobline: (888)-414-0429</div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="logo-wrapper">
+                            <a class="logo" href="/">
+                                <img src="/images/logo.png" alt="St. Louis Electrical JATC"/>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <ul>
+                            <li>
+                                <a class="white-text uppercase font-bold text-sm" href="/">Home</a>
+                            </li>
+
+                            <li>
+                                <a class="white-text uppercase font-bold text-sm" href="/membershipApplication">How To Apply</a>
+                            </li>
+
+                            <li>
+                                <a class="white-text uppercase font-bold text-sm" href="/calendar">Calendar</a>
+                            </li>
+
+                            <li>
+                                <a class="white-text uppercase font-bold text-sm" href="/joinnow">Join Now</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="footer-bottom">
+            <div class="contain">
+                <p class="white-text text-uppercase text-sm text-center">Website Designed, Developed & Hosted by IBEW
+                    Members -
+                    <a class="white-text text-uppercase" href="https://www.webconnectivity.com" target="_blank">Web
+                        Connectivity</a>
+                </p>
+            </div>
+        </section>
+    </footer>
+
+    <!-- Auto Popup Modal -->
+    <div class="modal fade" id="autoPopupModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+         aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-center">News</h5>
+
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+
+                <div class="modal-body">
+                    <h3 class="pb-2">STEWARDS NEEDED! </h3>
+                    <h5 class="pb-3">Step up to help your brothers and sister!</h5>
+                    <a class="primary-button" href="/blog">Read All Announcements</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+$(document).ready(function () {
+    function setCookie(name, value, days) {
+        var expires = "";
+        if (days) {
+            var date = new Date();
+            date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+            expires = "; expires=" + date.toUTCString();
+        }
+        document.cookie = name + "=" + (value || "") + expires + "; path=/";
+    }
+
+    function eraseCookie(name) {
+        document.cookie = name + '=; Max-Age=-99999999; path=/';
+    }
+
+    // Show modal if popupSeen cookie not set
+    if (!document.cookie.split('; ').find(row => row.startsWith('popupSeen='))) {
+        setTimeout(function () {
+            $("#autoPopupModal").modal("show");
+        }, 5000);
+    }
+
+    // Set cookie when modal closes normally
+    $("#autoPopupModal").on("hidden.bs.modal", function () {
+        setCookie("popupSeen", "yes", 1);
+    });
+
+    // Bind click on gold-button after modal is shown
+    $("#autoPopupModal").on("shown.bs.modal", function () {
+        $("#autoPopupModal a.gold-button").off("click").on("click", function (e) {
+            e.preventDefault();                // Stop immediate navigation
+            eraseCookie("popupSeen");          // Remove cookie
+            var href = $(this).attr("href");   // Get link target
+
+            // Hide modal first, then navigate
+            $("#autoPopupModal").modal("hide");
+            setTimeout(function () {
+                window.location.href = href;
+            }, 200); // slight delay for modal animation
+        });
+    });
+
+});
+</script>
+</div>
+
+<script>
+    $(document).on('click', '.navbar-toggler', function (event) {
+        event.stopPropagation();  // Prevent bubbling that might re-trigger
+        event.preventDefault();   // Stop default Bootstrap handler if needed, but test this
+        console.log("menu");
+        var target = $(this).data('target');
+        $(target).collapse('toggle');  // Manually toggle
+    });
+
+    const iconDiv = document.getElementById("memberMenuIcon");
+    const menuDiv = document.getElementById("memberMenuArea");
+    const menuDiv2 = document.getElementById("memberMenuDisplay");
+
+    function toggleHiddenDiv() {
+        // Check if the screen width is less than or equal to 768 pixels (mobile view)
+        if (window.innerWidth <= 991) {
+            menuDiv.style.display = menuDiv.style.display === "none" ? "block" : "none";
+            menuDiv2.style.display = menuDiv2.style.display === "none" ? "block" : "none";
+        }
+    }
+
+    // Add event listener only for mobile view
+    iconDiv.addEventListener("click", toggleHiddenDiv);
+
+    // Optional: Update the display style if the screen is resized
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 991) {
+            menuDiv.style.display = "none";
+            menuDiv2.style.display = "none";
+        }
+    });
+</script>
+
+<script>
+    //init wow
+    new WOW().init();
+</script>
+
+	<script src="/js/main.js"></script>
+	<script src="/js/jquery.maskedinput.js"></script>
+	<script src="/js/jcarousellite_1.8.js"></script>
+
+</body>
+</html>

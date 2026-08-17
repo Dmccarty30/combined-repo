@@ -1,0 +1,19 @@
+{
+  "source_file": "local_369.jpg",
+  "local_number": 369,
+  "document_title": "IBEW Local 369 Wage Sheet",
+  "ocr_engine": "Tesseract",
+  "average_confidence": 94.0,
+  "total_blocks": 5,
+  "total_lines": 7,
+  "extracted_text": "FRINGE SUMMARY SHEET\nLOCAL UNION 369, IBEW\n\nAGREEMENT NO. 4-00-A\n\nUTILITY OUTSIDE POWER WORK AND\nHIGH TENSION PIPE TYPE CABLE WORK\n\nOUTSIDE POWER RATES\n\nKY",
+  "lines": [
+    "FRINGE SUMMARY SHEET",
+    "LOCAL UNION 369, IBEW",
+    "AGREEMENT NO. 4-00-A",
+    "UTILITY OUTSIDE POWER WORK AND",
+    "HIGH TENSION PIPE TYPE CABLE WORK",
+    "OUTSIDE POWER RATES",
+    "KY"
+  ]
+}

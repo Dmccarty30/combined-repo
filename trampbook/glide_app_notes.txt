@@ -1,0 +1,35 @@
+Glide App Analysis - ToppHand TrampGuide
+
+NAVIGATION TABS (bottom bar):
+1. ToppHand TrampGuide (main list - lightning bolt icon)
+2. Road Map (map icon)
+3. MFJL Pay Scales (money/scales icon)
+4. WTF You At? (person/location icon)
+
+MENU ITEMS (sidebar):
+- ToppHand TrampGuide
+- Users
+- Road Map
+- Pay Scales
+- WTF You At?
+- User Profile
+
+MAIN LIST VIEW:
+- Collection style: Card list
+- Each card shows: "IBEW" label, "LOCAL #", "CITY, STATE"
+- Search bar at top
+- Filter button with count
+- Cards are clickable to view details
+
+DATA SOURCE: CSV 1.1 for UPDATE
+Title format: LOCAL, Local #, CITY, STATE
+Has Meta field showing "IBEW"
+Has Image field (Enter URL)
+
+BOTTOM NAV ICONS:
+- Lightning bolt (ToppHand TrampGuide)
+- Map pin (Road Map)
+- Dollar sign (MFJL Pay Scales)  
+- Person (WTF You At?)
+
+Need to click into a local to see the detail view layout.

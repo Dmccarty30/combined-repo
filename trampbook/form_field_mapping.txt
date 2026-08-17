@@ -1,0 +1,38 @@
+Local #57 UnionActive Form Field Names
+=======================================
+Platform: UnionActive (ibew57.com)
+
+Field Name -> Profile Field Mapping:
+- "firstname" -> firstName
+- "lastname" -> lastName
+- "email" -> email
+- "Phone" -> phone
+- "SSN" -> (last 4 SSN - not stored)
+- "Local" -> homeLocal
+- "Card Number" -> cardNumber
+- "Classification" -> classification (select: Apprentice, Fabricator, Groundman, Journeyman Lineman, Line Inspector)
+- "CDL" -> checkbox, check if hasCDL
+- "OSHA 10" -> checkbox, check if hasOsha10
+- "Other" -> other certs text
+- "Misc" -> misc info
+
+APPROACH: Since these are external sites on different domains, we CANNOT inject JavaScript
+from our app. The best approaches are:
+
+1. **Bookmarklet approach**: Generate a JavaScript bookmarklet that the user drags to 
+   their browser toolbar. When clicked on any form page, it fetches their profile from 
+   our API and fills the form fields.
+
+2. **Browser extension approach**: More robust but requires installation.
+
+3. **Proxy/iframe approach**: Load the external form in an iframe on our domain - but 
+   most sites block iframe embedding with X-Frame-Options.
+
+4. **Server-side form submission**: Submit the form directly from our backend using 
+   the field names we discovered. This would bypass the UI entirely.
+
+BEST APPROACH for this use case: 
+- Build a BOOKMARKLET that the user installs once
+- When clicked on any union hall signing page, it calls our API to get profile data
+- Then fills all matching form fields automatically
+- Also build server-side form submission for UnionActive forms as a "one-click sign" feature

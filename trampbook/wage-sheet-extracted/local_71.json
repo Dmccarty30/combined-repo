@@ -1,0 +1,205 @@
+{
+  "localNumber": "71",
+  "city": "Columbus",
+  "state": "OH",
+  "rawText": "FRINGE SUMMARY SHEET\nLOCAL UNION 71 & 245, IBEW\nAGREEMENT NO. 4-71/245-A\nUTILITY OUTSIDE POWER WORK AND HIGH\nTENSION PIPE TYPE CABLE WORK\nOUTSIDE POWER RATES\nClassification 1/5/2026\nForeman (110%) 57.23\nSub-Foreman (105%) 54.63\nForeman, Hole Digger 52.03\nLineman, Journeyman 52.03\nSubstation Technician 52.03\nCable Splicer 54.50\nLineman & Substation Apprentices:\nApprenticeship wages shall be divided into seven (7) 1000\nhour periods:\n1° period (60% of J.L. Rate) 31.22\n2\"4 period (65% of J.L. Rate) 33.82\n3\" period (70% of J.L. Rate) 36.42\n4\" period (75% of J.L. Rate) 39.02\n5\" period (80% of J.L. Rate) 41.62\n6\" period (85% of J.L. Rate) 44,23\n7\" period (90% of J.L. Rate) 46.83\nEquipment Mechanic “C” 33.00\nEquipment Mechanic “B” 37.09\nEquipment Mechanic “A” 41.17\nOperators:\nNew Hires after 9/01/02\nOperator “C” 33.00\nOperator “B” 41.17\nOperator “A” 46.61\nLine Truck w/auger 36.40\n|\nGroundman/Truck Driver\nNew Hires after 9/01/02\n0 — 12 mos. exp.—s0% of JL 26.02\n0 — 12 mos. exp. w/CDL — 55% of JL 28.62\n1 year or over — 55% of JL 28.62\n1 year or over w/CDL — 65% of JL 33.82\nHIGH TENSION PIPE TYPE CABLE INSTALLATION RATES\nClassification 1/5/26\nForeman (110%) 60.43\nSub-Foreman (105%) 57.69\nJourneyman Lineman 54.94\nCert. Lineman Welder 54.94\nCert. Cable Splicer 54.94\nX-Ray Technician 54.94\nLineman & Substation Apprentices:\nApprenticeship wages shall be divided into seven (7) 1000 hour periods:\n1* period (60% of J.L. Rate) 32.96\n2™ period (65% of J.L. Rate) 35.71\n3\" period (70% of J.L. Rate) 38.46\n4\"\" period (75% of J.L. Rate) 41.21\n5\" period (80% of J.L. Rate) 43.95\n6\" period (85% of J.L. Rate) 46.70\n7\" period (90% of J.L. Rate) 49.45\nEquipment Mechanic “C” 34.92 .\nEquipment Mechanic “B” 39.22\nEquipment Mechanic “A” 43.52 AY\nOperators:\nNew Hires after 9/01/02\nOperator “C” 34.92\nOperator “B” 43.52\nOperator “A” 49,20\nGroundman/Truck Driver\nNew Hires after 9/01/02\n0 — 12 mos. exp.-- 50% of JL 27.47\n0 — 12 mos. exp. w/CDL — 55% of JL 30.22\nI year or over — 55% of JL 30.22 a\n1 year or over w/CDI. — 65% of JL 35.7]\n2",
+  "sourceUrl": "https://unionpayscales.com/wp-content/uploads/wpforms/58-2a724d2baa1a9153973482db5971d7ce/Rate-Sheet-2f96f21ca8b4cd4add0de87f608ecf50.pdf",
+  "extractedAt": "2026-06-06T21:47:29.249Z",
+  "classifications": [
+    {
+      "classification": "Foreman (110%) - Outside Power",
+      "hourlyRate": "$57.23"
+    },
+    {
+      "classification": "Sub-Foreman (105%) - Outside Power",
+      "hourlyRate": "$54.63"
+    },
+    {
+      "classification": "Foreman, Hole Digger - Outside Power",
+      "hourlyRate": "$52.03"
+    },
+    {
+      "classification": "Lineman, Journeyman - Outside Power",
+      "hourlyRate": "$52.03"
+    },
+    {
+      "classification": "Substation Technician - Outside Power",
+      "hourlyRate": "$52.03"
+    },
+    {
+      "classification": "Cable Splicer - Outside Power",
+      "hourlyRate": "$54.50"
+    },
+    {
+      "classification": "Apprentice 1st Period (60% of JL) - Outside Power",
+      "hourlyRate": "$31.22"
+    },
+    {
+      "classification": "Apprentice 2nd Period (65% of JL) - Outside Power",
+      "hourlyRate": "$33.82"
+    },
+    {
+      "classification": "Apprentice 3rd Period (70% of JL) - Outside Power",
+      "hourlyRate": "$36.42"
+    },
+    {
+      "classification": "Apprentice 4th Period (75% of JL) - Outside Power",
+      "hourlyRate": "$39.02"
+    },
+    {
+      "classification": "Apprentice 5th Period (80% of JL) - Outside Power",
+      "hourlyRate": "$41.62"
+    },
+    {
+      "classification": "Apprentice 6th Period (85% of JL) - Outside Power",
+      "hourlyRate": "$44.23"
+    },
+    {
+      "classification": "Apprentice 7th Period (90% of JL) - Outside Power",
+      "hourlyRate": "$46.83"
+    },
+    {
+      "classification": "Equipment Mechanic C - Outside Power",
+      "hourlyRate": "$33.00"
+    },
+    {
+      "classification": "Equipment Mechanic B - Outside Power",
+      "hourlyRate": "$37.09"
+    },
+    {
+      "classification": "Equipment Mechanic A - Outside Power",
+      "hourlyRate": "$41.17"
+    },
+    {
+      "classification": "Operator C - Outside Power",
+      "hourlyRate": "$33.00"
+    },
+    {
+      "classification": "Operator B - Outside Power",
+      "hourlyRate": "$41.17"
+    },
+    {
+      "classification": "Operator A - Outside Power",
+      "hourlyRate": "$46.61"
+    },
+    {
+      "classification": "Line Truck w/auger - Outside Power",
+      "hourlyRate": "$36.40"
+    },
+    {
+      "classification": "Groundman 0-12 mos. exp. (50% of JL) - Outside Power",
+      "hourlyRate": "$26.02"
+    },
+    {
+      "classification": "Groundman 0-12 mos. exp. w/CDL (55% of JL) - Outside Power",
+      "hourlyRate": "$28.62"
+    },
+    {
+      "classification": "Groundman 1 year or over (55% of JL) - Outside Power",
+      "hourlyRate": "$28.62"
+    },
+    {
+      "classification": "Groundman 1 year or over w/CDL (65% of JL) - Outside Power",
+      "hourlyRate": "$33.82"
+    },
+    {
+      "classification": "Foreman (110%) - High Tension Pipe Type Cable",
+      "hourlyRate": "$60.43"
+    },
+    {
+      "classification": "Sub-Foreman (105%) - High Tension Pipe Type Cable",
+      "hourlyRate": "$57.69"
+    },
+    {
+      "classification": "Journeyman Lineman - High Tension Pipe Type Cable",
+      "hourlyRate": "$54.94"
+    },
+    {
+      "classification": "Cert. Lineman Welder - High Tension Pipe Type Cable",
+      "hourlyRate": "$54.94"
+    },
+    {
+      "classification": "Cert. Cable Splicer - High Tension Pipe Type Cable",
+      "hourlyRate": "$54.94"
+    },
+    {
+      "classification": "X-Ray Technician - High Tension Pipe Type Cable",
+      "hourlyRate": "$54.94"
+    },
+    {
+      "classification": "Apprentice 1st Period (60% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$32.96"
+    },
+    {
+      "classification": "Apprentice 2nd Period (65% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$35.71"
+    },
+    {
+      "classification": "Apprentice 3rd Period (70% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$38.46"
+    },
+    {
+      "classification": "Apprentice 4th Period (75% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$41.21"
+    },
+    {
+      "classification": "Apprentice 5th Period (80% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$43.95"
+    },
+    {
+      "classification": "Apprentice 6th Period (85% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$46.70"
+    },
+    {
+      "classification": "Apprentice 7th Period (90% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$49.45"
+    },
+    {
+      "classification": "Equipment Mechanic C - High Tension Pipe Type Cable",
+      "hourlyRate": "$34.92"
+    },
+    {
+      "classification": "Equipment Mechanic B - High Tension Pipe Type Cable",
+      "hourlyRate": "$39.22"
+    },
+    {
+      "classification": "Equipment Mechanic A - High Tension Pipe Type Cable",
+      "hourlyRate": "$43.52"
+    },
+    {
+      "classification": "Operator C - High Tension Pipe Type Cable",
+      "hourlyRate": "$34.92"
+    },
+    {
+      "classification": "Operator B - High Tension Pipe Type Cable",
+      "hourlyRate": "$43.52"
+    },
+    {
+      "classification": "Operator A - High Tension Pipe Type Cable",
+      "hourlyRate": "$49.20"
+    },
+    {
+      "classification": "Groundman 0-12 mos. exp. (50% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$27.47"
+    },
+    {
+      "classification": "Groundman 0-12 mos. exp. w/CDL (55% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$30.22"
+    },
+    {
+      "classification": "Groundman 1 year or over (55% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$30.22"
+    },
+    {
+      "classification": "Groundman 1 year or over w/CDL (65% of JL) - High Tension Pipe Type Cable",
+      "hourlyRate": "$35.71"
+    }
+  ],
+  "contractInfo": {
+    "effectiveDate": "1/5/2026",
+    "agreementType": "CBA",
+    "agreementNumber": "4-71/245-A",
+    "parties": "Local Union 71 & 245, IBEW (Utility Outside Power Work and High Tension Pipe Type Cable Work)",
+    "scope": "Utility Outside Power Work and High Tension Pipe Type Cable Work"
+  }
+}

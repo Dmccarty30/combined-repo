@@ -1,0 +1,39 @@
+﻿Running install...
+Exit Code: 0
+Output:
+SUCCESS: The process with PID 13064 has been terminated.
+codebase-memory-mcp install 0.9.0
+
+Found 2 existing index(es). Keeping them. After install, re-index to pick up this version's improvements:
+  C:/Users/david/.cache/codebase-memory-mcp/D-ibew-tramp-workbook-pwa.db
+  C:/Users/david/.cache/codebase-memory-mcp/_config.db
+
+Installed binary -> C:/Users/david/.local/bin/codebase-memory-mcp.exe
+
+Detected agents: Claude-Code Gemini-CLI KiloCode VS-Code
+
+Claude Code:
+  skills: 1 installed
+  mcp: C:/Users/david/.claude/.mcp.json
+  mcp: C:/Users/david/.claude.json
+  hooks: PreToolUse (Grep/Glob search-graph augmenter, non-blocking)
+  hooks: SessionStart (MCP usage reminder on startup/resume/clear/compact)
+  hooks: SubagentStart (MCP usage reminder for subagents)
+Gemini CLI:
+  mcp: C:/Users/david/.gemini/settings.json
+  instructions: C:/Users/david/.gemini/GEMINI.md
+  hooks: BeforeTool + SessionStart (codebase-memory-mcp reminder)
+KiloCode:
+  mcp: C:/Users/david/AppData/Roaming/Code/User/globalStorage/kilocode.kilo-code/settings/mcp_settings.json
+  instructions: C:/Users/david/.kilocode/rules/codebase-memory-mcp.md
+VS Code:
+  mcp: C:/Users/david/AppData/Roaming/Code/User/mcp.json
+VS Code:
+  mcp: C:/Users/david/AppData/Roaming/Code/User/profiles/438d2a2f/mcp.json
+
+PATH already includes C:/Users/david/.local/bin
+
+Install complete. Restart your shell or run:
+  source C:/Users/david/.profile
+Checking if binary exists in C:\Users\david\test-cbm-install...
+Binary does NOT exist in C:\Users\david\test-cbm-install!

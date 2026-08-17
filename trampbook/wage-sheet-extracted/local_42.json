@@ -1,0 +1,67 @@
+{
+  "localNumber": "42",
+  "city": "East Windsor",
+  "state": "CT",
+  "rawText": "EEEEOEOEOEOE_eES=S—eoo\nj WAGE SUMMARY\nNORTHEASTERN LINE CONSTRUCTORS CHAPTER LOCAL UNION 42, IBEW\nBUSINESS MANAGER MR. MICHAEL TREADWELL TELEPHONE # (860) 646-7297\nANNIVERSARY SEPTEMBER 2, 2028 TYPE AGREEMENT UTILITY\ncr & W. MA\nunPECEIVE DATE\nBASE RATE\n.\nfexsurance ruND [| at. 75| a. 75| .25| 12.75)\na a a eT a\na a PT CT\nNEE 880.28] 029 0.30] 03\nes es eT\nNEMCC oof __o.oa| _0.0af 0.01]\nisorat | $51.08| $94.51] $98. 06| $101 -59]\n[i208 GRNERAL FOREMAN |\n\n63.01\nAPPRENTICES: | a\n\n“° 51.63] __53..56|\n45% FIRST YEAR GROUNDMAN\nADDITIONAL INFORMATION: .\nPension Contributions ~ See Agreement and/or Amendment\n\n158 . °\n\nDATE: August 6, 2024",
+  "sourceUrl": "https://unionpayscales.com/wp-content/uploads/wpforms/58-2a724d2baa1a9153973482db5971d7ce/IMG_9430-cbf6ee5a8d6160263222c372748efcd9.jpeg",
+  "extractedAt": "2026-06-06T21:42:37.360Z",
+  "classifications": [
+    {
+      "classification": "General Foreman",
+      "hourlyRate": "$63.01"
+    },
+    {
+      "classification": "Groundman",
+      "totalPackage": "$51.08",
+      "perDiem": "$0.00"
+    },
+    {
+      "classification": "Journeyman Lineman",
+      "totalPackage": "$94.51",
+      "insuranceFund": "$11.75",
+      "nemcc": "$0.04",
+      "nebf": "$3%"
+    },
+    {
+      "classification": "Journeyman Lineman/Splicer",
+      "totalPackage": "$98.06",
+      "insuranceFund": "$0.75",
+      "nemcc": "$0.04",
+      "nebf": "$3%"
+    },
+    {
+      "classification": "Foreman",
+      "totalPackage": "$101.59",
+      "insuranceFund": "$0.25",
+      "nemcc": "$0.01",
+      "nebf": "$3%"
+    },
+    {
+      "classification": "Apprentice Lineman",
+      "hourlyRate": "$51.63"
+    },
+    {
+      "classification": "Apprentice Lineman",
+      "hourlyRate": "$53.56"
+    },
+    {
+      "classification": "First Year Groundman (45%)",
+      "notes": "45% of journeyman rate"
+    }
+  ],
+  "contractInfo": {
+    "localUnion": "Local 42 - East Windsor, CT",
+    "chapter": "Northeastern Line Constructors Chapter",
+    "businessManager": "Michael Treadwell",
+    "telephone": "(860) 646-7297",
+    "agreementType": "Utility",
+    "effectiveDate": "August 6, 2024",
+    "expirationDate": "September 2, 2028",
+    "anniversaryDate": "September 2, 2028",
+    "pensionNotes": "See Agreement and/or Amendment",
+    "insuranceFundContribution": "$12.75 total (varies by classification)",
+    "nemccContribution": "$0.04 (varies by classification)",
+    "nebfContribution": "3%",
+    "dateIssued": "August 6, 2024"
+  }
+}

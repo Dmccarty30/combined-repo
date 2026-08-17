@@ -1,0 +1,2400 @@
+<!DOCTYPE html>
+<html>
+<head><script type="text/javascript" src="/cf_scripts/scripts/cfform.js"></script>
+<script type="text/javascript" src="/cf_scripts/scripts/masks.js"></script>
+
+
+<title>IBEW  Local 180</title>
+<meta name="keywords" content="">
+<meta name="description" content="">
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="stylesheet" type="text/css" href="https://ajax.googleapis.com/ajax/libs/dojo/1.7.1/dijit/themes/tundra/tundra.css">
+<link rel="stylesheet" title="site" type="text/css" href="site.css">
+<link rel="stylesheet" title="site" type="text/css" href="custom_site.css">
+<link rel="stylesheet" title="site" type="text/css" href="adminsite.css">
+<link rel="stylesheet" href="https://server7.unionactive.com/css/w3.css">
+<script src="//ajax.googleapis.com/ajax/libs/dojo/1.14.1/dojo/dojo.js" djConfig="parseOnLoad:true"></script>
+<script src="js/site.js" type="text/javascript"></script>
+
+<style type="text/css">
+body, html {
+	font-family: Verdana, Helvetica, sans-serif;
+	font-size: 12px;
+	margin: 0;
+	padding: 0;
+	color: #000000;
+	background-color: #333;
+    background-image:url(B_IBEWLU180.jpg);
+    background-attachment:fixed;
+    background-size:cover;
+
+}
+
+#rotateheadertextsize{
+		margin-top:15%
+	}
+
+
+.tableinner {
+	 position:relative;
+	background-clip:padding-box;
+	/*box-shadow: 0px 0px 0px 25px rgba(255,255,255,255);*/
+		border-top-right-radius:0px;
+	border-top-left-radius:0px;
+}
+
+@media only screen and (max-width: 730px){
+	.leftcolumn{ display:none}
+	.rightcolumn{ display:none}
+
+}
+
+
+@media only screen and (max-width: 730px){
+
+	
+#maintablenavlist{
+		padding-left:4px
+	}
+	#maintablenavlist{
+		padding-right:4px
+	}
+
+	
+	#rotateheadertextsize{
+		margin-top:2%;
+		margin-right:10px
+	}
+	
+}
+
+@media only screen and (min-width: 731px){
+
+	
+	#maintablenavlist{
+		padding-left:8px
+	}
+}
+
+.highlighthead {
+	font-size: 16px;
+	font-weight:bold;
+	font-family:Verdana, Geneva, sans-serif;
+}
+.menudivplace {
+	margin-top:0px
+}
+#fulldiv{
+		box-shadow: 0px 9px 65px #000;
+		background-clip:border-box; display:table;border-top-left-radius:15px; border-top-right-radius:15px;
+	}
+</style>
+
+<script>
+
+dojo.require("dojox.widget.Dialog");
+dojo.require("dijit.Dialog");
+function showlogin() {
+dijit.byId('loginbox').show();
+}
+
+
+</script>
+
+
+<script type="text/javascript">/* <![CDATA[ */
+	if (window.ColdFusion) ColdFusion.required['loginmodusername']=true;
+/* ]]> */</script>
+<script type="text/javascript">
+<!--
+    _CF_checkform2 = function(_CF_this)
+    {
+        //reset on submit
+        _CF_error_exists = false;
+        _CF_error_messages = new Array();
+        _CF_error_fields = new Object();
+        _CF_FirstErrorField = null;
+
+        //form element username required check
+        if( !_CF_hasValue(_CF_this['username'], "TEXT", false ) )
+        {
+            _CF_onError(_CF_this, "username", _CF_this['username'].value, "Error in username text.");
+            _CF_error_exists = true;
+        }
+
+
+        //display error messages and return success
+        if( _CF_error_exists )
+        {
+            if( _CF_error_messages.length > 0 )
+            {
+                // show alert() message
+                _CF_onErrorAlert(_CF_error_messages);
+                // set focus to first form error, if the field supports js focus().
+                if( _CF_this[_CF_FirstErrorField].type == "text" )
+                { _CF_this[_CF_FirstErrorField].focus(); }
+
+            }
+            return false;
+        }else {
+            return true;
+        }
+    }
+//-->
+</script>
+</head>
+
+<body id="body" class="tundra">
+<div style="width:100%; max-width:750px; height:100%; background:url(); background-repeat:no-repeat; overflow:hidden; background-position:0px 0px; background-size:contain; position:fixed; z-index:0;filter: alpha(opacity=20);
+    opacity:0.2;
+    -moz-opacity:0.2;">
+</div>
+
+<script type="text/javascript">
+
+		
+function wipeinwhatsnew() {
+	
+	if (document.getElementById("whatsnewspace").style.display == 'none') { 
+	
+	var wipeArgs = {
+                node: "whatsnewspace"
+            }
+            dojo.fx.wipeIn(wipeArgs).play();
+			document.getElementById("arrowspot").style.backgroundPosition = '0px 0px'
+			
+}else{
+	
+	var wipeArgs = {
+                node: "whatsnewspace"
+            }
+            dojo.fx.wipeOut(wipeArgs).play();
+			dojo.style("whatsnewspace", "height", "");
+            dojo.style("whatsnewspace", "display", "block");
+			document.getElementById("arrowspot").style.backgroundPosition = '0px -10px'
+			
+}
+            
+        }
+						 
+</script>
+<style type="text/css">
+<!--
+
+
+
+.searchbutton {
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	width: 100px;
+	height: 25px;
+	background-color: transparent;
+	 cursor:pointer;
+}
+.searchbox {
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	margin: 0px;
+	padding: 0px;
+	width: 100%;
+	outline:none;
+}
+.largeletter {
+	font-size: 85px;
+}
+-->
+</style>
+<a name="top"></a>
+
+<div align="center">
+<div class="tableback">
+
+
+
+
+
+
+<div class="mobilemenudivplace" style="cursor:pointer; padding:8px 8px 8px 29px; height:22px; border:solid 1px #CCCCCC; background-color:#ececec; font-weight:400;" align="right">
+<ul id="navlist" style="margin:0px; margin-right:11px; padding:0px; width:100%">
+<li style="padding-right:16px; width:5%">
+  <a href="/"><img src="/images/home.png" width="24" title="Home" border=0 /></a>
+  </li>
+<li onClick="wipeinwhatsnew()" style="width:85%; float:right">
+<ul id="navlist" style=" float:right"><li><div id="arrowspot" style="background-image:url(../images/down.png); background-position:0 -10px; background-repeat:no-repeat; width:14px; height:16px; padding-right:5px; margin-top:3px"></div></li><li><img src="/images/menu.png" width="24" title="Menu" style="margin-top:1px" /></li></ul>
+</li>
+</ul>
+</div>
+
+ <div id="whatsnewspace" style="width: 100%; overflow: auto; display:none; padding:15px">
+         	       <style type="text/css">
+ul.noindent {
+margin: 0px;
+padding: 0px;
+
+float:left
+}
+
+ul.noindent li {
+list-style-type:none;
+margin: 0px;
+padding: 5px 0px 5px 0px;
+}
+</style>
+
+<div style="background:rgba(255,255,255,0.6); width:100%;margin-left:-15px; margin-right:15px; margin-top:-15px">
+ <table cellspacing="6" width="100%">
+       <tr><td valign="top" width="50%">
+       
+   
+        <ul class="noindent">
+<li><a href="index.cfm">Home</a></li>
+
+	
+    <li><a href="?zone=/unionactive/view_page.cfm&page=About20Us">About Us</a>
+	</li>
+
+		
+    <li><a href="?zone=/unionactive/view_page.cfm&page=Join">Join</a>
+	</li>
+
+		
+    <li><a href="?zone=/unionactive/view_page.cfm&page=Become20a20Contractor">Become a Contractor</a>
+	</li>
+
+		
+    <li><a href="?zone=/unionactive/view_page.cfm&page=Links">Links</a>
+	</li>
+
+		
+    <li><a href="index.cfm?zone=/unionactive/gallery_view.cfm">Photo Gallery</a>
+	</li>
+
+		
+    <li><a href="index.cfm?zone=/unionactive/office_locations.cfm">Office Locations</a>
+	</li>
+
+		
+    <li><a href="http://www.jatclu180.org/">Apprentice JATC</a>
+	</li>
+
+		
+<li><a href="?zone=/unionactive/contact.cfm">Contact Us</a></li> 
+        
+    
+</ul>
+
+</td>
+<td valign="top" width="50%">
+
+
+<ul class="noindent">
+
+<li><strong>Member Resources</strong></li>
+  
+ 
+  
+  <li><a href="?zone=/unionactive/member_main.cfm">Member Home</a></li>
+  
+  
+ <li><a href="?zone=/unionactive/private_view_page.cfm&page=Newsletter">Newsletter</a></li>
+
+ <li><a href="?zone=/unionactive/private_view_page.cfm&page=Meetings">Meetings</a></li>
+
+ <li><a href="index.cfm?zone=/unionactive/form_page.cfm&formID=106018">ERTS</a></li>
+
+ <li><a href="?zone=/unionactive/private_view_page.cfm&page=Info2DForms2DWages">Info-Forms-Wages</a></li>
+
+ <li><a href="?zone=/unionactive/private_view_page.cfm&page=Benefits">Benefits</a></li>
+
+ <li><a href="?zone=/unionactive/view_page.cfm&page=Retirees">Retirees</a></li>
+
+ <li><a href="?zone=/unionactive/private_view_page.cfm&page=Local20Events">Local Events</a></li>
+
+ <li><a href="https://m.gotomyunion.com/">Members ISAWeb</a></li>
+
+ <li><a href="?zone=/unionactive/private_view_page.cfm&page=Old20Timers2720Night">Old Timers' Night</a></li>
+
+ <li><a href="?zone=/unionactive/private_view_page.cfm&page=Condolences">Condolences</a></li>
+
+ <li><a href="index.cfm?zone=/unionActive/minutes.cfm">Meeting Minutes</a></li>
+
+ <li><a href="index.cfm?zone=/unionactive/jobcalls_view.cfm">Job Calls</a></li>
+
+ <li><a href="index.cfm?zone=/unionactive/constitution.cfm">Constitution/Bylaws</a></li>
+
+ <li><a href="index.cfm?zone=/unionactive/Contract.cfm">Contracts</a></li>
+
+ <li><a href="index.cfm?zone=/unionactive/voting_form.cfm">Online Voting</a></li>
+ <li><a href="?zone=/unionactive/user_signup.cfm">Login</a></li>
+
+</ul>
+
+</td></tr></table>
+</div>
+
+</div>
+</div>
+</div>
+
+
+<div align="center">
+<div id="fulldiv" style="max-width:1100px;position:relative">
+
+
+ <div style="width:100%; padding:0px; margin:0px;" align="center" id="imagecontainterdiv">
+<div id="sliderdiv" align="center" style="max-width:1100px;">
+   
+
+<script type="text/javascript">
+
+  dojo.require("dojox.widget.Rotator");
+  dojo.require("dojox.widget.AutoRotator");
+  dojo.require("dojox.widget.rotator.Controller");
+  dojo.require("dojox.widget.rotator.Fade");
+
+	var totalimages = 0;
+	var newcount = 0;
+	var moveimage = 0;
+	var maxanim = 5;
+	var thisanim = 1;
+	
+function changeimage(){
+	
+	if (newcount < totalimages)
+	{
+	newcount = newcount + 1;
+	if (moveimage < totalimages)
+	{
+	moveimage = newcount+1;
+	}else{
+	moveimage = 1;
+	}
+	}else{
+	newcount = 1;
+	moveimage = 2;
+	}
+	
+	if (thisanim < maxanim)
+	{
+	thisanim = thisanim + 1;
+	}else{
+	thisanim = 1;
+	}
+	
+	
+	dojo.publish('imagerotatediv/rotator/control', ['go', newcount]);
+	
+	
+	
+	
+}
+
+function changeimageprev(){
+	
+	newcount = newcount-2
+	
+	if (newcount < 0)
+	{
+	newcount = newcount+totalimages
+	}
+	
+	if (newcount < totalimages)
+	{
+	newcount = newcount + 1;
+	if (moveimage > 1)
+	{
+	moveimage = moveimage-1;
+	}else{
+	moveimage = 1;
+	}
+	}else{
+	newcount = 1;
+	moveimage = 1;
+	}
+	
+	if (thisanim > 1)
+	{
+	thisanim = thisanim - 1;
+	}else{
+	thisanim = 1;
+	}
+	
+	
+	dojo.publish('imagerotatediv/rotator/control', ['go', newcount]);
+	
+	
+	
+	
+}
+
+function moveimage2(thisdiv){
+  
+  var divname = "rotateimage" + thisdiv
+    dojo.animateProperty({
+        node: divname,
+        properties: { 
+		width: {start: 100, end: 150, units:"%"},
+		marginLeft: {start: 0, end: -50, units:"%"},
+		marginTop: 0
+		 },
+		duration: 12000
+		
+    }).play();
+				}
+				
+				
+function moveimage4(thisdiv){
+  
+  var divname = "rotateimage" + thisdiv
+    dojo.animateProperty({
+        node: divname,
+        properties: {
+		marginLeft: {start: 0, end: 0, units:"%"},
+		width: {start: 100, end: 150, units:"%"},
+		marginTop: 0
+		 },
+		duration: 12000
+		
+    }).play();
+				}	
+				
+function moveimage1(thisdiv){
+  
+  var divname = "rotateimage" + thisdiv
+    dojo.animateProperty({
+        node: divname,
+        properties: {
+		marginLeft: {start: 0, end: -25, units:"%"},
+		width: {start: 120, end: 120, units:"%"},
+		marginTop: 0,
+		 },
+		duration: 12000
+		
+    }).play();
+				}
+				
+function moveimage3(thisdiv){
+  
+  var divname = "rotateimage" + thisdiv
+    dojo.animateProperty({
+        node: divname,
+        properties: {
+		marginTop: {start: 0, end: -10, units:"%"},
+		marginLeft: {start: 0, end: 0, units:"%"},
+		width: {start: 120, end: 120, units:"%"}
+		 },
+		duration: 12000
+		
+    }).play();
+				}						
+										
+function moveimage5(thisdiv){
+  
+  var divname = "rotateimage" + thisdiv
+    dojo.animateProperty({
+        node: divname,
+        properties: {
+		marginTop: {start: -10, end: 0, units:"%"},
+		marginLeft: {start: -5, end: -5, units:"%"},
+		width: {start: 115, end: 115, units:"%"},
+		 },
+		duration: 12000
+		
+    }).play();
+				}								
+				
+
+  
+</script>
+
+<style type="text/css">
+#imagerotatediv {
+	height:100%; zoom: 1;
+	width:100%; overflow:hidden; max-width:1100px; z-index:0; position:absolute; vertical-align:baseline; margin:0px; padding:0px; background-clip:border-box;
+border-top-left-radius:15px; border-top-right-radius:15px
+}
+
+#sliderdiv{
+	padding-bottom:26.5%;
+	max-width:1100px;
+	position:relative; 
+	}
+
+
+@media only screen and (max-width: 730px){
+	#imagerotatediv {border-top-left-radius:0px; border-top-right-radius:0px;
+	}
+	
+}
+
+
+</style>
+
+
+<div dojoType="dojox.widget.Rotator" suspendOnHover="true" transition="dojox.widget.rotator.crossFade" duration="6000" class="rotatorcontain" jsId="imagerotateInstance" id="imagerotatediv">
+
+	  
+	  
+	 
+
+
+</div>
+   
+   
+
+<div style="width:100%; max-width:1100px; max-height:290px; height:100%; background:url(WH_IBEWLU180.png); background-repeat:no-repeat; overflow:hidden; background-position:center; background-size:100%; position:absolute; z-index:0; font-weight:bold; color:#fff" align="right">
+    
+</div>
+
+<div style="width:100%; max-width:1000px; max-height:260px; height:100%; background-repeat:no-repeat; overflow:hidden; background-position:40px -2px; background-size:contain; position:absolute; z-index:0; font-weight:bold; color:#fff" align="right">
+<div style="text-shadow:0px 3px 9px #000; position:relative;font-family:YanoneKaffeesatzLight,Helvetica,Arial,sans-serif;" id="rotateheadertextsize">
+    <br>
+<div style="font-family:YanoneKaffeesatzLight,Helvetica,Arial,sans-serif; font-weight:normal" id="rotateheadersubtextsize"></div></div>
+</div>
+	
+</div>
+</div>
+<div class="menudivplace" align="center"><div class="menusize">
+<script type="text/javascript" src="/menu/nodefire_IE9.js"></script>
+
+
+	
+		<!--[if lte IE 6]><style type="text/css">.nfPure .nfItem{width:0px;}</style><![endif]-->
+		<!--[if lte IE 7]><style type="text/css">.nfMain,.nfMain .nfLink,.nfMain .nfSubS{zoom:1;}.nfPure .nfLink:hover{z-index:1101;}.nfPure .nfItem{display:inline !important;}</style><![endif]-->
+		<style type="text/css">.nfMain, .nfSubC, .nfSubS{list-style:none;margin:0px;padding:0px;}.nfMain{position:relative;z-index:500;}.nfMain .nfSubC{visibility:hidden;position:absolute;}.nfMain .nfItem, .nfMain .nfLink{list-style:none;position:relative;display:block;white-space:nowrap;margin:0px;}.nfMain:after{content: ".";display:block;height:0px;clear:both;overflow:hidden;}.nfPure .nfItem:hover, .nfPure .nfItem:hover>.nfSubC{z-index:1101;visibility:inherit;}.nfPure .nfLink:focus{z-index:1102;}.nfMain .nfJSActiveItem{z-index:1101;}.nfMain .nfJSShowSub{z-index:1101;visibility:inherit;}.nfMain .nfItem div.nfLink {cursor:default;}.nfMain .nfItem {float:left;}.nfMain .nfItem .nfItem {float:none;}.nfMain .nfItem .nfSubC {top:100%;left:0px;width:auto;}.nfMain .nfSubC .nfItem .nfSubC {top:0px;left:100%;width:auto;}</style>
+        
+    
+    
+		<link rel="stylesheet" href="menu/styles.css" type="text/css">
+
+        
+        <ul id="myMenu" class="nfMain nfPure">
+        
+<li class="nfItem"><a href="index.cfm" class="nfLink">Home</a></li>
+
+	
+    <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=About20Us" class="nfLink" >About Us</a>
+    
+		
+		<ul class="nfSubC nfSubS">
+             
+             <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=Background" class="nfLink" >Background</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=Officers" class="nfLink" >Officers</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=Committees" class="nfLink" >Committees</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=Trusts" class="nfLink" >Trusts</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=LMCC" class="nfLink" >LMCC</a>
+             
+              
+
+		</ul>
+        
+        
+	
+	</li>
+
+		
+    <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=Join" class="nfLink" >Join</a>
+    
+		
+	
+	</li>
+
+		
+    <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=Become20a20Contractor" class="nfLink" >Become a Contractor</a>
+    
+		
+		<ul class="nfSubC nfSubS">
+             
+             <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=847558&page=Become20a20Contractor" class="nfLink" >Classes</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=847559&page=Become20a20Contractor" class="nfLink" >Mentoring</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=847560&page=Become20a20Contractor" class="nfLink" >Financial</a>
+             
+              <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=847561&page=Become20a20Contractor" class="nfLink" >Marketing</a>
+             
+              
+
+		</ul>
+        
+        
+	
+	</li>
+
+		
+    <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=Links" class="nfLink" >Links</a>
+    
+		
+		<ul class="nfSubC nfSubS">
+             
+             <li class="nfItem"><a href="<!-- Plugin BEGIN --> <script language="javascript" src="https://www.congressweb.com/CongressWeb/js/jquery.congressweb.iframe.js"></script> <script language="javascript">$cweb(function(){ $cweb('#congressweb-websticker-1').congressweb({ url : 'https://www.congressweb.com/dontrush6-5/TakeAction/oneAction/lettergroupid/1', responsive	: true, isWebsticker : true }); });</script> <div id="congressweb-websticker-1" style="box-shadow: 0 0 2px 2px #ddd; max-width: 500px"></div> <!-- Plugin END -->" class="nfLink" >Help Support</a>
+             
+              
+
+		</ul>
+        
+        
+	
+	</li>
+
+		
+    <li class="nfItem"><a href="index.cfm?zone=/unionactive/gallery_view.cfm" class="nfLink" >Photo Gallery</a>
+    
+		
+	
+	</li>
+
+		
+    <li class="nfItem"><a href="index.cfm?zone=/unionactive/office_locations.cfm" class="nfLink" >Office Locations</a>
+    
+		
+	
+	</li>
+
+		
+    <li class="nfItem"><a href="http://www.jatclu180.org/" class="nfLink" target=_blank>Apprentice JATC</a>
+    
+		
+	
+	</li>
+
+		
+<li class="nfItem"><a href="?zone=/unionactive/contact.cfm" class="nfLink">Contact Us</a></li>
+
+    
+</ul>
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+
+		/* ~~~~~~~ Create a new menu widget object with the API. ~~~~~~~~~~~~~*/
+
+		//Menu configuration properties (hide and show timers in Milliseconds)
+		var config = {showTimerMS:250,hideTimerMS:250};
+
+		//Pass the menu object construcor an ID or object representing the root node of your structure
+		var myMenu = new NF.widget.menu("myMenu", config);
+	
+
+
+		/*~~~~~~~~ Sub Show Animation w/Replicator ~~~~~~~~~~~~~*/
+
+		//Create an animation clip for showing the menu.  Animate the CSS clip style from the center out.
+		var clip = new NF.anim.clip({clip:{start:{value:'50% 50% 50% 50%', refNode:"self"}, end:{value:'0% 100% 100% 0%', refNode:"self"}}}, {frames:6,reset:true,hook:"NFplayOnSubShow"});
+
+		//Create a new replicator where the master object is the clip. (Applies the clip effect to all sub menus)
+		var subAnim_Show_Replicator = new NF.replicator("transition", {master:clip,widgetClass:"nfSubC",widgetLevel:'level>=1'});
+		myMenu.addReplicator(subAnim_Show_Replicator);
+
+
+
+		/*~~~~~~~~ Sub Hide Animation w/Replicator ~~~~~~~~~~~~~*/
+
+		//Create an animation clip for hiding the menu.  Animate the CSS clip style from the edges to the center.
+		clip = new NF.anim.clip({clip:{start:{value:'0% 100% 100% 0%', refNode:"self"}, end:{value:'50% 50% 50% 50%', refNode:"self"}}}, {frames:6,reset:true,hook:"NFplayOnSubHide"});
+
+		//Create a new replicator where the master object is the clip. (Applies the clip effect to all sub menus)
+		var subAnim_Hide_Replicator = new NF.replicator("transition", {master:clip,widgetClass:"nfSubC",widgetLevel:'level>=1'});
+		myMenu.addReplicator(subAnim_Hide_Replicator);
+
+	
+
+
+		/* ~~~~~~~ Activate the menu object. (Converts the pure CSS menu to a script enhanced widget) ~~~~~~~~~~~~~*/
+
+		//Activate the menu
+		myMenu.activate();
+
+	
+	</script></div></div>
+
+<div align="center" style="width:100%">
+<div class="widecolview" align="center" style="width:100%; max-width:1100px;">
+
+<div align="left" class="tableinner" style="display:table; background-color:#FFF;background:rgba(255,255,255,0.95);">
+
+<ul id="maintablenavlist" style="z-index:5">
+
+
+ 	<li class="leftcolumn">
+		<div id="leftcolumnspot" dojotype="dijit.layout.ContentPane" style="overflow:visible;">
+		
+                      <table width="100%" border="0" cellpadding="0" cellspacing="0" class="lefttable">
+                      
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> <div align="center">
+<p><button class="w3-button w3-padding-36 w3-blue" onclick="location.href='/?zone=/unionactive/data_manager/form_page.cfm&usegroup=1311'" style="cursor:pointer;-moz-transition: all 500ms linear;
+  -webkit-transition: all 500ms linear;
+  -o-transition: all 500ms linear;
+  transition: all 500ms linear;" type="button"><span style="font-size:36px">Join Now</span></button></p>
+</div>
+
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> <style type="text/css">
+#navlistlogin li
+{
+display: inline;
+list-style: none;
+float:left;
+padding:3px
+}
+
+#loginspot{padding-top:8px;
+}
+
+
+#navlistlogin li:hover{
+	filter: alpha(opacity=40);
+    opacity:0.4;
+    -moz-opacity:0.4;
+	
+}
+
+#navlistlogin #searchiconspot:hover{
+	
+}
+
+@media only screen and (max-width: 730px){
+#navlistlogin #shareiconspot{
+	display:none
+}
+}
+
+</style>
+
+<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" class=welcomemodulecontainer style="margin-bottom:-12px">
+  <TR> 
+    <TD class=LTEdge2></td>
+    <TD class=whatsnewTopEdge></td>
+    <TD class=RTEdge2></td>
+  </TR>
+  <tr>
+            <td class="LeftEdge"><img src="images/spacer.png" class="modspacerimage" /></td>
+            <td>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+      <tr>
+        <td><table width="100%" border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td align="left" valign="middle" nowrap="nowrap">
+              <ul id="navlistlogin" style="margin-left:0px; margin-top:0px; padding:0px; width:100%; position:relative">
+
+<li onClick="wipeinlogin();return false;" style="cursor:pointer; margin-right:4px" id="loginiconspot">
+  <img src="../images/lock.png" height="35" title="Show/Hide Login" /> 
+  </li>
+  
+<li style="cursor:pointer; margin-left:0px" id="registericonspot">
+<a href='?zone=/unionactive/user_signup.cfm&showlogin=off'><img src="../images/user.png" border=0 height="35" title="Register an Account" /></a>
+</li>
+
+
+<li style="margin-left:8px; margin-top:0px" id="sitemapiconspot">
+<a href="" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/sitemap.cfm');return false;"><img src="../images/sitemap.png" border=0 height="35" title="Site Map" /></a>
+</li>
+
+<li style="margin-left:5px; margin-top:0px" id="rssiconspot">
+<a href="?zone=/unionactive/rss_feeds.cfm" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/rss_feeds.cfm');return false;"><img src="../images/rss2.png" border=0 height="36" title="RSS Feeds" /></a>
+</li>
+
+<li style="margin-left:0px; padding:0px" id="searchiconspot">
+<div id="searchspot" dojotype="dijit.layout.ContentPane" style="width:0%; overflow:hidden; border:solid 1px #cccccc; border-radius:6px; display:none; padding:4px;">
+<form action="index.cfm?zone=/unionactive/search_page.cfm" method="post" name="form1" id="form1" style="margin:0px; padding:0px;">
+<input type="text" name="keyterm" id="keyterm" maxlength="100" style="padding:4px; border:none; width:90px; margin:1px; outline:none" onBlur="wipeinsearch();return false;"  placeholder="Search..." />
+<input type="hidden" name="action" value="search" />
+</form>
+              </div>
+</li>
+<li onClick="wipeinsearch();return false;" style="cursor:pointer; margin-left:2px;" id="searchiconli"> 
+<img src="../images/Search.png" height="35" title="Search" />
+</li>
+
+
+
+<li style="margin-left:0px; margin-top:0px" id="shareiconspot">
+<div class="addthis_toolbox addthis_default_style">
+<a class="addthis_button" style="cursor:pointer" onhover="false"><img src="../images/share2.png" border=0 height="36" title="Share" /></a></div>
+<script type="text/javascript" src="https://s7.addthis.com/js/250/addthis_widget.js##username=xa-4cdb90377b31f759"></script>
+</li>
+
+
+</ul>
+              
+              <div id="loginspot" dojotype="dijit.layout.ContentPane" style="overflow:visible; width:100%; display:none">
+              <table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+            <td> 
+                  
+            <table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr> 
+                  
+                  <td nowrap="nowrap"><div style="padding-bottom:8px; padding-top:8px; font-weight:bold; font-size:18px; font-family:'Gill Sans MT', Arial, sans-serif; color:#333">Member Login</div>
+ <form name="form2" id="form2" action="index.cfm" method="post" onsubmit="return _CF_checkform2(this)">
+                    <table width="100%" border="0" cellspacing="0" cellpadding="0">
+                <tr>
+                        <td>Username: <br />
+                    <input name="username" type="text" id="loginmodusername"  class="loginfield"  size="12"  />
+                    <br />
+                          <div style="margin-top:8px">Password:</div>
+
+                          
+                          <input name="password" id="password"  type="password" size="12"  class="loginfield"  />
+                 
+                    <input type="submit" name="Submit2" value="Login" class="buttoncolor" />
+                    <input type="hidden" name="action" value="login" />
+ 
+  <input type="hidden" name="zone" value="/unionactive/member_main.cfm" />
+
+                     <br>
+  
+                         <a href="?zone=/unionactive/lost_login.cfm" class="loginmodulecontent" onclick="updatemain2column('index_blank.cfm?zone=/unionactive/lost_login.cfm');return false;">Forgot Your 
+                          Login?</a></td>
+                </tr>
+              </table>  </form>
+           </td>
+         
+                    </tr>
+                  </table>                </td>
+              </tr>
+            </table>
+              </div>
+              
+              
+              </td>
+             
+            </tr>
+        </table></td>
+      </tr>
+    </table> </td>
+   <td class="RightEdge"><img src="images/spacer.png" class="modspacerimage" /></td>
+          </tr>
+          <tr>
+            <td class="BLEdge"></td>
+            <td class="BottomEdge"></td>
+            <td class="BREdge"></td>
+          </tr>
+</TABLE>
+
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> <script language="javascript">
+function MM_openBrWindow(theURL,winName,features) { //v2.0
+  window.open(theURL,winName,features);
+}
+</script>
+
+<table width="100%" border="0" cellspacing="2" cellpadding="2">
+  <tr> 
+                <td align="center"> 
+                  <input type="submit" name="Submit" value="ONLINE STORE" class=buttoncolor onClick="MM_openBrWindow('https://m.gotomyunion.com/?customerkey=8','','toolbar=yes,location=yes,status=yes,menubar=yes,scrollbars=yes,resizable=yes')" style="width:90%; font-size:18px;background: border-radius:6px">
+                </td>
+              </tr>
+           
+			  </TABLE>
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> <script type="text/javascript" src="fullsidemenu/nodefire.js"></script>
+
+<link rel="stylesheet" href="sidemenu/styles.css" type="text/css"> 
+
+	<!--Menu Widget Core CSS [Do not modify!]-->
+
+		<!--[if lte IE 6]><style type="text/css">.nfPure .nfItem{width:0px;}</style><![endif]-->
+		<!--[if lte IE 7]><style type="text/css">.nfMain,.nfMain .nfLink,.nfMain .nfSubS{zoom:1;}.nfPure .nfLink:hover{z-index:1101;}.nfPure .nfItem{display:inline !important;}</style><![endif]-->
+		<style type="text/css">
+#sidemenu.nfMain, #sidemenu.nfSubC, #sidemenu.nfSubS {
+	list-style:none;
+	margin:0px;
+	padding:0px;
+}
+#sidemenu.nfMain {
+	position:relative;
+	z-index:100;
+}
+#sidemenu.nfMain .nfSubC {
+	visibility:hidden;
+	position:absolute;
+}
+#sidemenu.nfMain .nfItem, #sidemenu.nfMain .nfLink {
+	list-style:none;
+	position:relative;
+	display:block;
+	white-space:normal;
+	margin:0px;
+}
+#sidemenu.nfMain:after {
+	content: ".";
+	display:block;
+	height:0px;
+	clear:both;
+	overflow:hidden;
+}
+#sidemenu.nfPure .nfItem:hover, #sidemenu.nfPure .nfItem:hover>.nfSubC {
+	z-index:1101;
+	visibility:inherit;
+}
+#sidemenu.nfPure .nfLink:focus {
+	z-index:1102;
+}
+.nfMain .nfJSActiveItem {
+	z-index:1101;
+}
+#sidemenu.nfMain .nfJSShowSub {
+	z-index:1101;
+	visibility:inherit;
+}
+#sidemenu.nfMain .nfItem div.nfLink {
+	cursor:default;
+}
+#sidemenu.nfMain .nfItem {
+	float:left;
+}
+#sidemenu.nfMain .nfItem .nfItem {
+	float:none;
+}
+#sidemenu.nfMain .nfItem .nfSubC {
+	top:100%;
+	left:0px;
+	width:auto;
+}
+#sidemenu.nfMain .nfSubC .nfItem .nfSubC {
+	top:0px;
+	left:100%;
+	width:auto;
+}
+
+#sidemenu.nfMain .nfItem .nfSubC {top:0px;left:100%;width:200px;}
+
+
+	#sidemenu {border:solid 1px #999; border-width:0px 0px 0px 0px; background-image:none; margin-left:0px}
+		
+
+#sidemenu.nfMain .nfItem {width: 100%;}
+
+</style>
+        
+  
+
+        
+	<!--Menu Widget CSS Styles [edit styles.css to change the look of the menu]-->
+	
+		     
+        
+        <ul id="sidemenu" class="nfMain nfPure">
+        
+
+  <li class="nfItem"><div tabindex=0 class="nfLink" style="border-top:none; background-color:#666; 
+  
+color:#FFF; background-clip:border-box; border-top-left-radius:8px; border-top-right-radius:8px; background-clip:padding-box; font-family: 'Gill Sans MT', Arial, Helvetica, sans-serif; font-size:18px; text-transform:none; padding-top:10px; padding-bottom:10px">Member Resources</div></li>
+  
+  
+  <li class="nfItem"><a href="?zone=/unionactive/member_main.cfm" class="nfLink">Member Home</a></li>
+  
+  
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Newsletter" class="nfLink" >Newsletter</a>
+ 
+ 	
+ <ul class="nfSubC nfSubS">
+<li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=847641&page=Newsletter" class="nfLink">Archives</a>
+
+
+
+</li>
+
+
+    
+     </ul>
+    
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Meetings" class="nfLink" >Meetings</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/form_page.cfm&formID=106018" class="nfLink" >ERTS</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Info2DForms2DWages" class="nfLink" >Info-Forms-Wages</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Benefits" class="nfLink" >Benefits</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/view_page.cfm&page=Retirees" class="nfLink" >Retirees</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Local20Events" class="nfLink" >Local Events</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="https://m.gotomyunion.com/" class="nfLink" target=_blank>Members ISAWeb</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Old20Timers2720Night" class="nfLink" >Old Timers' Night</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="?zone=/unionactive/private_view_page.cfm&page=Condolences" class="nfLink" >Condolences</a>
+ 
+ 	
+ <ul class="nfSubC nfSubS">
+<li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=934345&page=Condolences" class="nfLink">Ken Folsom</a>
+
+
+
+</li>
+
+
+    <li class="nfItem"><a href="?zone=/unionactive/view_article.cfm&HomeID=855397&page=Condolences" class="nfLink">Mike Jerde</a>
+
+
+
+</li>
+
+
+    
+     </ul>
+    
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionActive/minutes.cfm" class="nfLink" >Meeting Minutes</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/jobcalls_view.cfm" class="nfLink" >Job Calls</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/constitution.cfm" class="nfLink" >Constitution/Bylaws</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/Contract.cfm" class="nfLink" >Contracts</a>
+ 
+ 
+</li>
+
+ <li class="nfItem"><a href="index.cfm?zone=/unionactive/voting_form.cfm" class="nfLink" >Online Voting</a>
+ 
+ 
+</li>
+ <li class="nfItem"><a href="?zone=/unionactive/user_signup.cfm" class="nfLink" style="border-bottom:none">Login</a></li>
+    
+</ul>
+
+
+
+
+
+
+<script type="text/javascript">
+
+
+
+		/* ~~~~~~~ Create a new menu widget object with the API. ~~~~~~~~~~~~~*/
+
+		//Menu configuration properties (hide and show timers in Milliseconds)
+		var config = {showTimerMS:250,hideTimerMS:250};
+
+		//Pass the menu object construcor an ID or object representing the root node of your structure
+		var sidemenu = new NF.widget.menu("sidemenu", config);
+	
+
+
+		/* ~~~~~~~ Show Sub Animation Effect ~~~~~~~~~~~~~*/
+
+		//Create a show sub animation clip (Use the CSS clip style to reveal the sub)
+		var showClip = new NF.anim.clip({height:{start:'0px', end:{value:"100%",refNode:"self"}}}, {frames:10, reset:true, hook:'NFplayOnSubShow',  startStyles:{overflow:'hidden'}, endStyles:{overflow:'visible'}});	
+	
+		//Create a hide sub animation clip
+		var hideClip = new NF.anim.clip({height:{start:{value:"100%",refNode:"self"}, end:'0px'}}, {frames:10, reset:true, hook:'NFplayOnSubHide', startStyles:{overflow:'hidden'}});	
+		
+		//Get all sub menu containers
+		var subs = NF.widget.hierStructure.getSubsByLevel($("sidemenu"), "level==0");
+	
+		//Apply the hide and show clips to the menu subs as transitions
+		NF.anim.transition.applyTimeline(subs, showClip);
+		NF.anim.transition.applyTimeline(subs, hideClip);
+
+
+
+		
+		/* ~~~~~~~ Activate the menu object. (Converts the pure CSS menu to a script enhanced widget) ~~~~~~~~~~~~~*/
+
+		//Activate the menu
+		sidemenu.activate();
+
+
+	
+	</script>
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> <DIV id="smallcalendarspot" style="height:194px; padding-bottom:5px; overflow:visible">
+
+  
+
+<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" class="calendarmodulebigcontainer">
+  <TR> 
+    <TD class=LTEdge> </td>
+    <TD class=TopEdge style="background-color:transparent;box-shadow:none">
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" class=topedge>
+      <tr>
+        <td width="2%" nowrap="nowrap">
+          <strong><a href="?zone=/unionactive/calendar.cfm&amp;thisdate={ts '2026-06-01 00:00:00'}" class="calendarmoduletitle" onclick="flipcalendar('index_blank.cfm?zone=Modules/calendar_small_mod.cfm&thisdate229=06/01/2026');return false;">&lt;&lt;</a>
+          </strong></td>
+        <td width="96%" align="center" nowrap="nowrap">
+          <strong>
+          
+            <a href="?zone=/unionactive/calendar.cfm&thisdate=07/01/2026" class="calendarmoduletitle">July 2026</a>
+          
+          </strong></td>
+        <td width="2%" align="right" nowrap="nowrap"><strong><a href="?zone=/unionactive/calendar.cfm&amp;thisdate={ts '2026-08-01 00:00:00'}" class="calendarmoduletitle" onclick="flipcalendar('index_blank.cfm?zone=Modules/calendar_small_mod.cfm&thisdate229=08/01/2026');return false;">&gt;&gt;</a></strong></td>
+      </tr>
+    </table></td>
+    <TD class=RTEdge></td>
+  </TR>
+  <TR> 
+    <TD class=LeftEdge><img src="images/spacer.png" class="modspacerimage" /></td>
+  <TD>                      
+            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="2" class=calendarmodulebox>
+              <TR> 
+                <TD> 
+                  <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" class=calendarmodulecontent>
+                    <TR> 
+                      <TD><table border="0" cellspacing="0" cellpadding="0" align="center" width="100%">
+          <tr> 
+            <td> 
+              <table border="0" cellspacing="1" cellpadding="2" align="center" width="100%" class=calendarmodulecontainer>
+                <tr align="center"> 
+                  <td ><span>S</span></td>
+                  <td ><span>M</span></td>
+                  <td ><span>T</span></td>
+                  <td ><span>W</span></td>
+                  <td ><span>T</span></td>
+                  <td ><span>F</span></td>
+                  <td ><span>S</span></td>
+                </tr>
+                
+                <tr align="center" valign="top"> 
+                  
+                  <td bgcolor="#ececec"> 
+                    <span > 
+                    
+                    </span> </td>
+                  
+                  <td style="border: solid 1px #ececec"> 
+                    <span > 
+                    
+                    </span></td>
+                  
+                  <td style="border: solid 1px #ececec"> 
+                    <span > 
+                    
+                    </span></td>
+                  
+                  <td style="border: solid 1px #ececec"> 
+                    <span > 
+                    1 
+                    </span></td>
+                  
+                  <td style="border: solid 1px #ececec"> 
+                    <span > 
+                    2 
+                    </span></td>
+                  
+                  <td  style="border: solid 1px #ececec"> 
+                    <span > 
+                    3 
+                    </span></td>
+                  
+                  <td bgcolor="#ececec"> 
+                    <span > 
+                    4 
+                    </span></td>
+                </tr>
+                
+                  <tr align="center" valign="top"> 
+                    
+                    <td bgcolor="#ececec"> 
+                      <span > 
+                      5 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      6 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      7 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      8 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <a href="?zone=/unionactive/view_calendar.cfm&calendarID=11688724&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span > 
+                      9 
+                      </span></a></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <a href="?zone=/unionactive/view_calendar.cfm&calendarID=11732399&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span > 
+                      10 
+                      </span></a></td>
+                    
+                    <td bgcolor="#ececec"> 
+                      <span > 
+                      11 
+                      </span></td>
+                  </tr>
+                
+                  <tr align="center" valign="top"> 
+                    
+                    <td bgcolor="#ececec"> 
+                      <span > 
+                      12 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      13 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      14 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      15 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <a href="?zone=/unionactive/view_calendar.cfm&calendarID=11732599&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span > 
+                      16 
+                      </span></a></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      17 
+                      </span></td>
+                    
+                    <td bgcolor="#ececec"> 
+                      <span > 
+                      18 
+                      </span></td>
+                  </tr>
+                
+                  <tr align="center" valign="top"> 
+                    
+                    <td bgcolor="#ececec"> 
+                      <span > 
+                      19 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      20 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      21 
+                      </span></td>
+                    
+                    <td bgcolor="#ffffcc"> 
+                      <a href="?zone=/unionactive/view_calendar.cfm&calendarID=11724300&thisdate={ts '2026-07-01 00:00:00'}&useCalSection=main"><span style="font-size:12px;"> 
+                      22 
+                      </span></a></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      23 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      24 
+                      </span></td>
+                    
+                    <td bgcolor="#ececec"> 
+                      <span > 
+                      25 
+                      </span></td>
+                  </tr>
+                
+                  <tr align="center" valign="top"> 
+                    
+                    <td bgcolor="#ececec"> 
+                      <span > 
+                      26 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      27 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      28 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      29 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      30 
+                      </span></td>
+                    
+                    <td style="border: solid 1px #ececec"> 
+                      <span > 
+                      31 
+                      </span></td>
+                    
+                    <td bgcolor="#ececec"> 
+                      <span > 
+                      
+                      </span></td>
+                  </tr>
+                
+              </table>            </td>
+          </tr>
+        </table></TD>
+                    </TR>
+                  </TABLE>                </TD>
+              </TR>
+            </TABLE>
+      </TD>
+             <TD class=RightEdge><img src="images/spacer.png" class="modspacerimage" /></td>
+  </TR>
+  <TR> 
+    <TD class=BLEdge></td>
+    <TD class=BottomEdge></td>
+    <TD class=BREdge></td>
+  </TR>
+</TABLE>
+
+
+</DIV>
+
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> 
+
+<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" id="organizemodulecontainer" class=organizemodulecontainer>
+  <TR> 
+    <TD class=LTEdge> </td>
+    <td class="TopEdge"><span class="organizemoduletitle">Follow Us!</span></td>
+    <TD class=RTEdge></td>
+  </TR>
+  <TR> 
+    <TD class=LeftEdge><img src="images/spacer.png" class="modspacerimage" /></td>
+                <TD>                      
+            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="2" class=organizemodulebox>
+              <TR> 
+                <TD> 
+                  <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" class=organizemodulecontent>
+                    <TR> 
+                      
+                <TD><table width="100%" border="0" cellspacing="2" cellpadding="1">
+                  <tr>
+                    
+                      <td align="center"><a href="https://www.facebook.com/IBEW180" target="_blank"><img src="/images/facebook_page_icon.png" alt="Facebook icon" title="Visit our Facebook page" width="65" border="0" style="margin-right:-5px" /></a></td>
+                    
+                      <td align="center"><a href="https://twitter.com/IBEWLU180" target="_blank"><img src="/images/twitter_page_icon.png" title="Visit our Twitter page" alt="Twitter icon" width="62" border="0" /></a></td>
+                    
+                  </tr>
+                </table></TD>
+                    </TR>
+                  </TABLE>                </TD>
+              </TR>
+            </TABLE>                </TD>
+             <TD class=RightEdge><img src="images/spacer.png" class="modspacerimage" /></td>
+  </TR>
+  <TR> 
+    <TD class=BLEdge></td>
+    <TD class=BottomEdge></td>
+    <TD class=BREdge></td>
+  </TR>
+</TABLE>
+
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td>  <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" id="newslettermodulecontainer" class=newslettermodulecontainer>
+  <TR> 
+    <TD class=LTEdge> </td>
+    <td class="TopEdge"><span class="newslettermoduletitle">Newsletter Sign-up</span></td>
+    <TD class=RTEdge></td>
+  </TR>
+  <TR> 
+    <TD class=LeftEdge><img src="images/spacer.png" class="modspacerimage" /></td>
+                <TD>                      <form name="form3" method="post" action="index.cfm?zone=/unionactive/newsletter_signup.cfm">
+            <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="2" class=newslettermodulebox>
+              <TR> 
+                <TD> 
+                  <TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" class=newslettermodulecontent>
+                    <TR> 
+                      
+                
+            <td>
+              <table width="100%" border="0" cellspacing="0" cellpadding="3">
+                <tr>
+    <td><span style="text-indent:0">Sign-up 
+              for newsletter &amp; email updates<br>
+             </span> 
+              <table width="128" border="0" cellspacing="0" cellpadding="2">
+                <tr valign="middle"> 
+                  <td width="74"> 
+                          <input type="text" name="email" size="10" maxlength="150" placeholder="Your Email">                  </td>
+                  <td width="49"> 
+                    <input type="submit" name="Submit2" value="GO!" class=buttoncolor>                  </td>
+                </tr>
+              </table>
+              <input type="hidden" name="action" value="addemail"></td>
+  </tr>
+</table>            </td>
+         
+                    </TR>
+                  </TABLE>                </TD>
+              </TR>
+            </TABLE>           </form>      </TD>
+              <TD class=RightEdge><img src="images/spacer.png"  class="modspacerimage" /></td>
+  </TR>
+  <TR> 
+    <TD class=BLEdge></td>
+    <TD class=BottomEdge></td>
+    <TD class=BREdge></td>
+  </TR>
+</TABLE>
+
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                         <tr>
+                          <td class="modulebottomspace">
+                          
+                          <table width="100%" cellpadding="0" cellspacing="0"  border="0" >
+                          <tr>
+                                <td> 
+
+
+
+<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="0" id="linksmodulecontainer" class=googlemodulecontainer>
+  <TR> 
+    <TD class=LTEdge></td>
+    <TD class=TopEdge><span class="linksmoduletitle">Download Our App!</span></td>
+    <TD class=RTEdge></td>
+  </TR>
+  <TR> 
+    <TD class=LeftEdge><img src="images/spacer.png" class="modspacerimage" /></td>
+                <TD align="center" valign="top" class="linksmodulebox">
+                
+                  <p><a href="http://apps.unionactive.com/install_iphone.php?siteid=ibewlu180" target="_blank">
+                 
+                 
+                 <img src="https://server6.unionactive.com:8484/icons/apple_app_storeUA.png" style="width:100%; max-width:249px" title="Download App for Apple Devices" alt=""/>
+                 
+                 
+                 </a></p>  <p><a href="http://apps.unionactive.com/install_android.php?siteid=ibewlu180" target="_blank">
+               
+               
+               <img src="https://server6.unionactive.com:8484/icons/google_app_storeUA.png" style="width:100%; max-width:250px" title="Download App for Android Devices" alt=""/>
+               
+               
+              </a></p>
+               
+                
+                </TD>
+              <TD class=RightEdge><img src="images/spacer.png" class="modspacerimage" /></td>
+  </TR>
+  <TR> 
+    <TD class=BLEdge></td>
+    <TD class=BottomEdge></td>
+    <TD class=BREdge></td>
+  </TR>
+</TABLE>
+                                </td>
+                              </tr>
+                            </table>
+                            
+                            
+                          </td>
+                        </tr>
+                        
+                        
+                    </table>
+                    
+        
+ 		</div>
+	</li>
+
+
+	<li class="maincolumn">
+	
+                         
+					  <div id="maincolumnspot" style="z-index:1; overflow:visible; position:relative" dojotype="dijit.layout.ContentPane">
+					  
+
+  <link rel="stylesheet" href="https://unionactive569.unionactive.com/js/dojox/widget/Dialog/Dialog.css" />
+      
+<style>
+.mobileshow{display:none !important}
+/*#mesagetable tr:nth-child(even) {background-color: #f2f2f2;}*/
+@media only screen and (max-width: 787px){
+	.mobilehide{display:none !important}
+	.mobileshow{display:inline !important}
+}
+
+@media only screen and (max-width: 414px){
+	#flexdiv{max-width:390px;width:auto; position:relative}
+}
+
+@media only screen and (max-width: 375px){
+	#flexdiv{max-width:349px;width:auto; position:relative}
+}
+#leftcolumnspot .nfMain {
+    z-index: 0 !important;
+}
+</style>
+
+
+
+<script type="text/javascript">
+
+function openpositionedit() {
+	
+
+document.getElementById("replywindow").style.display = 'block';
+
+	dojo.place("<div id=loadingdiver class=loadingdiver>LOADING...</div>", "replywindowdata", "first");
+	
+		var xhrArgs = {
+			    url: "index_blank.cfm?zone=/unionactive/edit_skill_list.cfm",
+				handleAs: "text",
+                load: function(data) {
+				dijit.byId("replywindowdata").attr('content', data);
+				dojo.destroy("loadingdiver");
+				}
+            };
+            var deferred = dojo.xhrPost(xhrArgs);
+				
+		}
+
+
+
+dojo.require("dojox.widget.Dialog");
+
+function openbidform(jobcallID) {
+	
+dijit.byId('newjobwindow').show();
+	dojo.place("<div id=loadingdiver class=loadingdiver>LOADING...</div>", "newjobwindow", "first");
+	
+		var xhrArgs = {
+			    url: "index_blank.cfm?zone=/unionactive/jobcall_bid_form.cfm&jobID=" + jobcallID,
+				handleAs: "text",
+                load: function(data) {
+				dijit.byId("newjobwindow").attr('content', data);
+				dojo.destroy("loadingdiver");
+				}
+            };
+            var deferred = dojo.xhrPost(xhrArgs);
+				
+		}
+		
+function myclosetransp() {
+	
+document.getElementById("replywindow").style.display = 'none';
+dijit.byId("replywindowdata").attr('content', '');
+}
+
+
+
+
+
+</script>
+
+
+
+
+<table width="100%" border="0" cellspacing="0" cellpadding="3" class="resptable">
+  <tbody>
+    <tr class="resprow">
+      <td class="respcell"><div class="pageheader">Job Calls 07/22/2026</div></td>
+     
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
+<table width="100%" border="0" cellpadding="3" cellspacing="0" class="resptable">
+  <tbody>
+    <tr class="resprow">
+      <td class="respcell"><form name="filterresults" id="filterresults" method="post" action="index.cfm">
+      
+      
+        <select name="showlastrange" id="showlastrange">
+        <option value="" selected>All Status</option>
+          <option value="1" >Filled</option>
+          <option value="0" >Open</option>
+        
+      </select>
+         <input name="zone" type="hidden" id="zone" value="/unionactive/jobcalls_view.cfm">
+         <select name="showbusiness" id="showbusiness" style="width:100%; max-width:350px">
+          <option value="" selected>-All Contractor-</option>  
+        <option value="1605" >A-Team Construction</option>
+		 
+        <option value="2323" >Advance Communication & Consulting, Inc.</option>
+		 
+        <option value="1405" >Alden Electrical Co.</option>
+		 
+        <option value="1750" >All Systems Global</option>
+		 
+        <option value="1406" >Alpine Electric</option>
+		 
+        <option value="1747" >Ample Electric</option>
+		 
+        <option value="1407" >Arktos Incorporated</option>
+		 
+        <option value="1408" >Artistic Lighting</option>
+		 
+        <option value="1658" >Baker Electric Inc.</option>
+		 
+        <option value="1409" >Banister Electrical Inc.</option>
+		 
+        <option value="1410" >Bay Area Systems & Solutions</option>
+		 
+        <option value="1411" >BECI Electric</option>
+		 
+        <option value="1412" >Becker Electric</option>
+		 
+        <option value="1413" >BEI Construction</option>
+		 
+        <option value="1414" >Big Valley Electric</option>
+		 
+        <option value="1415" >Blocka Construction Inc.</option>
+		 
+        <option value="1416" >Bockmon & Woody Electric</option>
+		 
+        <option value="1417" >Bowers Electric</option>
+		 
+        <option value="2291" >Building Electronic Controls</option>
+		 
+        <option value="2218" >Bullert Industrial Electric, Inc.</option>
+		 
+        <option value="1418" >Buzz Electric</option>
+		 
+        <option value="1559" >Cal Coast Telecom</option>
+		 
+        <option value="1419" >Cal Tec Electrical Systems</option>
+		 
+        <option value="1420" >California Maritime Academy</option>
+		 
+        <option value="1647" >California State Dept. of Corrections & Rehab</option>
+		 
+        <option value="1421" >Case Electric</option>
+		 
+        <option value="1422" >CBF Electric</option>
+		 
+        <option value="1423" >Central Valley Electric</option>
+		 
+        <option value="1425" >Century Electric Construction Company</option>
+		 
+        <option value="1426" >Christenson Electric Inc.</option>
+		 
+        <option value="1424" >Chula Vista Electric</option>
+		 
+        <option value="1427" >Cochran Inc.</option>
+		 
+        <option value="1428" >Collins Electric Company</option>
+		 
+        <option value="1429" >Columbia Electric Inc.</option>
+		 
+        <option value="2310" >Communication Service Company</option>
+		 
+        <option value="1430" >Comtel Systems Technology</option>
+		 
+        <option value="1431" >Con J Franke</option>
+		 
+        <option value="1660" >Conti</option>
+		 
+        <option value="1630" >Conti</option>
+		 
+        <option value="1432" >Continental Electric</option>
+		 
+        <option value="1433" >Contra Costa Electric</option>
+		 
+        <option value="1434" >Control Solutions Inc.</option>
+		 
+        <option value="1435" >Copello Electric</option>
+		 
+        <option value="1436" >Crokett Electric</option>
+		 
+        <option value="1437" >Cupertino Electric Inc.</option>
+		 
+        <option value="1439" >D C Electric Group</option>
+		 
+        <option value="1445" >D W Nicholson Corp.</option>
+		 
+        <option value="1438" >Dawson Electric</option>
+		 
+        <option value="1440" >Decker Electric</option>
+		 
+        <option value="1441" >Del Monte Electric</option>
+		 
+        <option value="1442" >Delgado Electric</option>
+		 
+        <option value="1443" >Design Electric</option>
+		 
+        <option value="1444" >Direct Digital Controls</option>
+		 
+        <option value="1446" >Eagle Electric</option>
+		 
+        <option value="1749" >EdScott Electric</option>
+		 
+        <option value="2586" >EJ Weber Electric</option>
+		 
+        <option value="1753" >EKC Enterprises</option>
+		 
+        <option value="1448" >Elcor Electric</option>
+		 
+        <option value="1449" >Electric Motor Shop</option>
+		 
+        <option value="1447" >Elite Power</option>
+		 
+        <option value="1450" >Emcor Service</option>
+		 
+        <option value="1451" >Energy Conservation Potions</option>
+		 
+        <option value="1452" >Fisk Electric</option>
+		 
+        <option value="2223" >Fusion Electric Inc.</option>
+		 
+        <option value="1492" >Garcia Electric</option>
+		 
+        <option value="1493" >Giacalone Electric</option>
+		 
+        <option value="1495" >Gill's Electric</option>
+		 
+        <option value="1494" >Golden State Electrical Innovations</option>
+		 
+        <option value="1496" >Grafton Electric</option>
+		 
+        <option value="1497" >Gregersen Electric</option>
+		 
+        <option value="1498" >Guarantee Electrical Contracting LLC</option>
+		 
+        <option value="1499" >H.A. Bowen Electric</option>
+		 
+        <option value="1500" >H5 Electric</option>
+		 
+        <option value="1641" >Haines Electric Inc.</option>
+		 
+        <option value="1501" >Hangtown Electric</option>
+		 
+        <option value="1502" >Hankins Group</option>
+		 
+        <option value="1503" >Holder Electric Company</option>
+		 
+        <option value="1504" >Hot Line Construction</option>
+		 
+        <option value="1505" >HVAC Controls Corp</option>
+		 
+        <option value="1506" >IDEX Global Services</option>
+		 
+        <option value="1507" >Industrial Electronic Systems</option>
+		 
+        <option value="1508" >InfraSource Underground Construction</option>
+		 
+        <option value="1509" >Integrated Security Controls</option>
+		 
+        <option value="1510" >International Line Builders</option>
+		 
+        <option value="1511" >Intrepid Electronic Systems</option>
+		 
+        <option value="1512" >ISetta Data&Comm</option>
+		 
+        <option value="1513" >J&A Electric</option>
+		 
+        <option value="1515" >JB Electric and Constuction</option>
+		 
+        <option value="1514" >JJ Electric</option>
+		 
+        <option value="1516" >Johnson-Peltier Electric</option>
+		 
+        <option value="1517" >K&B Electric</option>
+		 
+        <option value="1518" >Kaiser Construction Services</option>
+		 
+        <option value="2285" >Kenix Electrical </option>
+		 
+        <option value="1519" >Kissco Control Systems</option>
+		 
+        <option value="1520" >L&H Airco</option>
+		 
+        <option value="1521" >Lecair Electric</option>
+		 
+        <option value="1522" >Ledbetter Electric</option>
+		 
+        <option value="1523" >Long Electric</option>
+		 
+        <option value="1524" >Lunardi Electric</option>
+		 
+        <option value="2556" >Lutris Electrical</option>
+		 
+        <option value="1525" >M&M Electric</option>
+		 
+        <option value="1526" >Mark Olson Electric</option>
+		 
+        <option value="2543" >Mass Electrical Construction Co.</option>
+		 
+        <option value="1812" >Maximum Electric</option>
+		 
+        <option value="1748" >MB Herzog Electric Inc.</option>
+		 
+        <option value="1487" >McClure Construction & Electric</option>
+		 
+        <option value="1486" >McGrath Electric</option>
+		 
+        <option value="1657" >McKee & Company Electric</option>
+		 
+        <option value="2053" >McMillan Data Comm</option>
+		 
+        <option value="1490" >McMillan Security Systems</option>
+		 
+        <option value="1489" >McMillian Electric Co. </option>
+		 
+        <option value="1491" >McPeak</option>
+		 
+        <option value="1527" >MEL Electric</option>
+		 
+        <option value="1528" >Mesa Energy Systems</option>
+		 
+        <option value="1529" >Metropolitan Electric</option>
+		 
+        <option value="1530" >Mike Brown Electric</option>
+		 
+        <option value="1531" >Morrow-Meadows</option>
+		 
+        <option value="1532" >Morse Electric</option>
+		 
+        <option value="1533" >Morton Smith Electric</option>
+		 
+        <option value="1534" >Napa Electric</option>
+		 
+        <option value="1535" >Napa State Hospital</option>
+		 
+        <option value="2065" >Net Electric</option>
+		 
+        <option value="1536" >Netronix Integration</option>
+		 
+        <option value="1537" >Newtron</option>
+		 
+        <option value="1538" >Nordby Electric</option>
+		 
+        <option value="2639" >North Coast Electrical Services</option>
+		 
+        <option value="1539" >Northern Electric</option>
+		 
+        <option value="1540" >O'Rourke Electric</option>
+		 
+        <option value="1541" >Oak Knoll Electric</option>
+		 
+        <option value="1542" >Olson Electric</option>
+		 
+        <option value="1543" >Outerbridge Electrical Contractors</option>
+		 
+        <option value="1545" >Pacific Electrical Contractors</option>
+		 
+        <option value="1546" >Pacific Excavation</option>
+		 
+        <option value="1547" >Pacific Industrial Electric</option>
+		 
+        <option value="1548" >Pacific Metro Electric</option>
+		 
+        <option value="2336" >Pacific Power & Systems</option>
+		 
+        <option value="1544" >PB Electric</option>
+		 
+        <option value="1752" >Placer Electric</option>
+		 
+        <option value="1549" >Point 1 Electrical Systems</option>
+		 
+        <option value="1550" >Power Telecomm & Security</option>
+		 
+        <option value="1551" >Precision Fiber Optics</option>
+		 
+        <option value="1552" >Preferred Power Solutions</option>
+		 
+        <option value="1553" >Preston Electric</option>
+		 
+        <option value="1765" >Prime Electric / AMS</option>
+		 
+        <option value="1554" >Pro Media Ultrasound</option>
+		 
+        <option value="1555" >Professional Telecommunications Services</option>
+		 
+        <option value="1558" >R R Construction</option>
+		 
+        <option value="1556" >R&D Electric</option>
+		 
+        <option value="1557" >R. McClure Electric Inc.</option>
+		 
+        <option value="1488" >R. McClure Electric Inc.</option>
+		 
+        <option value="1560" >RC Electric</option>
+		 
+        <option value="1561" >Red Top Electric</option>
+		 
+        <option value="1562" >Redwood Electric Group</option>
+		 
+        <option value="1563" >Rosendin Electric</option>
+		 
+        <option value="1727" >Rossi & Carr Electrical Inc.</option>
+		 
+        <option value="1564" >Sac Valley Electric</option>
+		 
+        <option value="1565" >San Joaquin Electric</option>
+		 
+        <option value="1568" >SASCO</option>
+		 
+        <option value="1566" >Schetter Electric</option>
+		 
+        <option value="1567" >Schultz Industrial Services</option>
+		 
+        <option value="2303" >Scott Controls</option>
+		 
+        <option value="1569" >Shane Brown Electric</option>
+		 
+        <option value="1570" >Shawn Miller Electric</option>
+		 
+        <option value="1571" >Sierra Electric</option>
+		 
+        <option value="1572" >Sigal Utility Services</option>
+		 
+        <option value="1573" >SilMan Construction</option>
+		 
+        <option value="1574" >Solano Communications</option>
+		 
+        <option value="1575" >Spartan Electric</option>
+		 
+        <option value="1576" >Sprig Electric</option>
+		 
+        <option value="1577" >St. Francis Electric</option>
+		 
+        <option value="1580" >Starlite Electric</option>
+		 
+        <option value="1578" >Status Automation</option>
+		 
+        <option value="1579" >Stream Line</option>
+		 
+        <option value="1619" >Structure Net Inc.</option>
+		 
+        <option value="2630" >Studebaker Electric</option>
+		 
+        <option value="1581" >Superior Electric</option>
+		 
+        <option value="1582" >Synergy Electric</option>
+		 
+        <option value="1583" >Syserco</option>
+		 
+        <option value="1584" >Systems Mechanical</option>
+		 
+        <option value="1585" >T & D Communications</option>
+		 
+        <option value="1586" >T&R Communications</option>
+		 
+        <option value="1587" >Thompson And Hodge Electric</option>
+		 
+        <option value="1588" >Tri-Nova Inc.</option>
+		 
+        <option value="1589" >Tryco Electric</option>
+		 
+        <option value="1592" >V-Max Electric</option>
+		 
+        <option value="1590" >Valley Pacific Electric</option>
+		 
+        <option value="1591" >Villa Electric</option>
+		 
+        <option value="1593" >W. Bradley Electric</option>
+		 
+        <option value="1594" >Walker Telecomm</option>
+		 
+        <option value="1595" >Watson Electric</option>
+		 
+        <option value="1596" >Weaver Electric</option>
+		 
+        <option value="1598" >West Coast Datacom</option>
+		 
+        <option value="1599" >West Coast Electrical Services</option>
+		 
+        <option value="1597" >West-Com & TV Inc.</option>
+		 
+        <option value="2019" >WestCal Design & Build</option>
+		 
+        <option value="1600" >Whittington Electric</option>
+		 
+        <option value="1601" >Wiggins Electric</option>
+		 
+        <option value="1602" >Wilkinson Electric</option>
+		 
+        <option value="1603" >Wilson Construction</option>
+		 
+        <option value="1604" >Woltz Electric</option>
+		 
+        <option value="1606" >WPCS International</option>
+		 
+        <option value="1607" >Yotta Electrical Systems</option>
+		 
+        <option value="1608" >Young Electric</option>
+		
+         </select>
+        
+        <input type="submit" name="Submit3" value="Filter">
+      </form></td>
+      <td class="respcell">
+      
+       <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tbody>
+          <tr>
+            
+            <td class="respcell"><form name="refresh" id="refresh" method="post" action="index.cfm">
+              <input type="submit" name="Submit3" value="Refresh">
+              <input name="zone" type="hidden" id="zone" value="/unionactive/jobcalls_view.cfm">
+            </form></td>
+            
+          <td class="respcell"> 
+            </td>
+            
+          </tr>
+        </tbody>
+      </table>
+      
+      
+      </td>
+    </tr>
+    <tr class="resprow">
+      <td colspan="2" class="respcell"><span style="font-weight:bold">1 Results</span></td>
+    </tr>
+  </tbody>
+</table>
+<br>
+
+<div style="overflow-x:auto !important;" id="flexdiv">
+<table width="100%" border="0" cellspacing="1" cellpadding="5" id="mesagetable" class="resptable">
+  <tbody>
+    <tr class="resprow">
+      <td class="respcell mobilehide">&nbsp;</td>
+      <td class="respcell mobilehide"><strong><a href="?zone=/unionactive/jobcalls_view.cfm&sortfield=location&showbusiness=&showtype=All&showlastrange=&searchtext=">Status</a></strong></td>
+       <td class="respcell mobilehide"><strong><a href="?zone=/unionactive/jobcalls_view.cfm&sortfield=bookname&showbusiness=&showtype=All&showlastrange=&searchtext=">
+      
+      
+        Book
+        
+      
+    </a></strong></td>
+      <td class="respcell mobilehide"><strong><a href="?zone=/unionactive/jobcalls_view.cfm&sortfield=businessID&showbusiness=&showtype=All&showlastrange=&searchtext=">Contractor</a></strong></td>
+      
+      <td class="respcell mobilehide"><strong><a href="?zone=/unionactive/jobcalls_view.cfm&sortfield=startdate&showbusiness=&showtype=All&showlastrange=&searchtext=">Start Date/Time</a></strong></td>
+       
+      <td nowrap="nowrap" class="respcell mobilehide"><strong><a href="?zone=/unionactive/jobcalls_view.cfm&sortfield=numpositions&showbusiness=&showtype=All&showlastrange=&searchtext="># Positions</a></strong></td>
+      <td class="respcell mobilehide"><strong><a href="?zone=/unionactive/jobcalls_view.cfm&sortfield=location&showbusiness=&showtype=All&showlastrange=&searchtext=">Location</a></strong></td>
+      <td class="respcell mobilehide"><strong><a href="?zone=/unionactive/jobcalls_view.cfm&sortfield=duration&showbusiness=&showtype=All&showlastrange=&searchtext=">Duration</a></strong></td>
+      </tr>
+     
+   
+  
+   
+    <tr class="resprow">
+      <td align="left" valign="top" bgcolor="#ececec" class="respcell mobilehide">1.</td>
+      <td valign="top" bgcolor="#ececec" class="respcell">
+     
+	<span class="mobileshow"> 1. </span>
+        <span style="color:blue"> Open</span>
+      </td>
+       <td valign="top" bgcolor="#ececec" class="respcell">
+        <span class="mobileshow"> <strong>
+          
+          
+            Book
+            :
+          
+        </strong></span>
+        
+        
+       
+        </td>
+        <td valign="top" bgcolor="#ececec" class="respcell"> 
+          <span class="mobileshow"><strong> Contractor: </strong></span> Ample Electric </td>
+        
+      <td valign="top" bgcolor="#ececec" class="respcell">
+        <span class="mobileshow"><strong>Start Date/Time:</strong></span>  07/22/2026 
+      </td>
+     
+      <td valign="top" bgcolor="#ececec" class="respcell">
+        
+        <span class="mobileshow"><strong>  # Positions: </strong></span>    1
+      </td>
+      
+      <td valign="top" bgcolor="#ececec" class="respcell">
+        
+      <span class="mobileshow"><strong>  Location: </strong></span>   3600 Oxford St. Napa, CA 94558
+        
+      </td>
+      <td valign="top" bgcolor="#ececec" class="respcell">
+      
+     <span class="mobileshow"><strong>  Duration: </strong></span>  Long Call</td>
+      </tr>
+    <tr class="resprow">
+      <td align="left" valign="top" class="respcell mobilehide">&nbsp;</td>
+      <td valign="top" class="respcell">
+      
+     
+      <form name="viewjob" id="viewjob" method="post" action="index.cfm" onSubmit="openbidform('35757');return false;">
+        <input name="jobID" type="hidden" id="jobID" value="35757">
+        
+        
+        <input type="submit" name="Submit3" value="Apply Now" >
+        
+        
+      </form>
+      
+      
+      
+      </td>
+      <td colspan="7" valign="top" class="respcell"><strong>Redwood Middle School</strong> - 3600 Oxford St. Napa, CA 94558
+        
+        
+        
+      </td>
+      </tr>
+     <tr class="resprow">
+      <td colspan="2" align="left" valign="top" class="respcell mobilehide">&nbsp;</td>
+      <td colspan="7" valign="top" class="respcell">
+        <strong>Hours Per Week:</strong> 40 </td>
+      </tr>
+    <tr class="resprow">
+      <td colspan="2" align="left" valign="top" class="respcell mobilehide">&nbsp;</td>
+      <td colspan="7" valign="top" class="respcell"><strong>Comments:</strong> State Certification, Current CPR Training Card and Drug Screening are Required. Skilled and Trained Language applies.</td>
+      </tr>  
+    
+    <tr class="resprow mobileshow">
+      <td colspan="9" align="left" valign="top" class="respcell">&nbsp;</td>
+      </tr>
+
+  </tbody>
+</table>
+</div>
+
+<br>
+
+
+
+
+
+
+<div id="newjobwindow" dojoType="dojox.widget.Dialog" style="top:5px; padding:15px; display:none;" dimensions="[700, 500]" sizeToViewport="false" title="Alert Settings" executeScripts="true"></div>
+
+
+
+<div id="replywindow" style="width:100%; height:100%; background-color:rgba(95,95,95,0.46); position:fixed; top:0; left:0; display:none; z-index:9000; padding-top:12%" align="center">
+
+  <div style="padding:8px;  
+    max-width:600px; background-color:#fff; border:solid 1px rgba(103,103,103,1.00); z-index:99100; max-height:500px !important; overflow-y:auto; margin:10px; height:100%" align="left" id="replywindowdata" dojotype="dojox.layout.ContentPane" executeScripts="true">
+            
+         
+            
+ 
+  
+  </div></div>
+
+                       
+                     
+                        </div>
+	</li>
+
+
+
+</ul>
+</div>
+
+ 
+
+ <div align="center" class="bottomtable" style="position:relative; padding:0px; background-color:#000; display:table; width:100%; height:100%; padding-bottom:90px">
+ <div align="center">
+<div style="max-width:1000px" align="left">
+
+
+<ul id="bottomtablenavlist" style="margin:0px; padding:5px; float:left; display:inline; width:100%;">
+<li style="padding:20px"><b>International Brotherhood of Electrical Workers</b><br><br>
+Copyright &copy; 2026.<br>
+                    All Rights Reserved.<br>
+                    <br>
+                    Powered By <b><A href="http://www.unionactive.com" target="_blank" class="bottomtablelink">UnionActive</A></b>
+					
+			<br><br>
+
+
+
+
+<TABLE cellspacing="0" cellpadding="1" style="border-color:#666666; border:1px; border-style:solid">
+  <TR> 
+    <TD> 
+      <TABLE width="100%" border="0" cellspacing="0" cellpadding="3">
+        <TR> 
+          <TD> 
+            <DIV align="center"> 426688 hits since Feb 11, 2021 </DIV>
+          </TD>
+        </TR>
+      </TABLE>
+    </TD>
+  </TR>
+</TABLE>
+
+</li>
+<li style="padding:20px; margin-right:40px;" id="rightli"><a href="http://www.unions-america.com" target="_blank"><img src="/images/UALOGO.jpg" border=0 title="Visit Unions-America.com"></a><br>
+<br>
+<a href="#top"><img src="../images/footer_anchor.png" onClick="topofpage();return false" alt="Top of Page image" border="0" title="Top of Page" width="25" height="15"></a></li>
+</ul>
+
+</div></div>
+
+</div>
+</div>
+</div>
+ 
+ 
+
+ </div>
+ </div>
+
+
+
+
+</body>
+</html>
+
+

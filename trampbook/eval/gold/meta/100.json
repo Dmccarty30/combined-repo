@@ -1,0 +1,12 @@
+{
+  "localNumber": 100,
+  "fetch_url": "http://www.ibew100.org/?zone=/unionactive/view_page.cfm&page=Job20Calls202",
+  "fetched_at": "2026-07-22T13:34:03-04:00",
+  "ok": true,
+  "status": 200,
+  "bytes": 53000,
+  "ms": 672,
+  "sha256": "a9798d3e8b98e3e7f9fd0242e8c2df8168896477bbfb6c8d089ddbeacd4e2554",
+  "ssl_insecure": false,
+  "error": null
+}

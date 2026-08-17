@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "description": "Crawl4AI extraction configuration for missing IBEW locals data. Consumed by t_dec7aaf8 (Crawl4AI extraction script).",
+  "crawler_config": {
+    "browser_config": {
+      "headless": true,
+      "text_mode": true,
+      "user_agent": "IBEWJobBoardBot/1.0 (research agent for IBEW tramp workbook; contact: project admin)"
+    },
+    "run_config": {
+      "cache_mode": "BYPASS",
+      "page_timeout": 45000,
+      "word_count_threshold": 10,
+      "wait_for": "",
+      "delay_before_return_html": 1000
+    }
+  },
+  "extraction_strategies": {
+    "union_hall_page": {
+      "description": "Extract from official IBEW local hall websites",
+      "url_patterns": [
+        "ibew*.org",
+        "ibewlocal*.org",
+        "local*ibew*",
+        "unionactive.com/*ibew*"
+      ],
+      "target_sections": [
+        {
+          "section_name": "contact",
+          "indicators": ["contact", "contact us", "reach us", "location", "address", "phone", "email"],
+          "target_fields": ["phone", "email", "address", "unionHallName"]
+        },
+        {
+          "section_name": "referral",
+          "indicators": ["referral", "dispatch", "out of work", "book sign", "sign the book", "traveler", "journeyman referral"],
+          "target_fields": ["bookSignReq", "signBook2", "referralPolicies", "dispatchInfo"]
+        },
+        {
+          "section_name": "resignation",
+          "indicators": ["resign", "withdrawal", "withdraw", "book resign", "sign out", "leave books"],
+          "target_fields": ["resignDates", "resignProcedure", "signResignInfo"]
+        },
+        {
+          "section_name": "jobs",
+          "indicators": ["job board", "job calls", "open positions", "employment", "work calls", "job listings", "outside work"],
+          "target_fields": ["jobBoard", "jobLine", "outsideAgreements"]
+        },
+        {
+          "section_name": "about",
+          "indicators": ["about us", "about the local", "our local", "local union", "who we are", "trades"],
+          "target_fields": ["classifications", "unionHallName"]
+        }
+      ]
+    },
+    "ibew_org_chapter_page": {
+      "description": "Extract from ibew.org chapter/union directory pages",
+      "url_patterns": [
+        "ibew.org/union*",
+        "ibew.org/local*",
+        "new.ibew.org/*local*"
+      ],
+      "target_fields": ["phone", "email", "address", "city", "state", "website", "unionHallName"]
+    },
+    "jatc_page": {
+      "description": "Extract from JATC training center pages (only if no official hall site)",
+      "url_patterns": [
+        "*jatc*",
+        "*jatc.org*",
+        "*training*ibew*"
+      ],
+      "target_fields": ["phone", "email", "address", "classifications"],
+      "confidence_ceiling": "medium"
+    }
+  },
+  "field_extraction_patterns": {
+    "phone": {
+      "regex": "\\(?\\d{3}\\)?[-.\\s]?\\d{3}[-.\\s]?\\d{4}",
+      "context_keywords": ["phone", "tel", "call", "office"],
+      "max_per_page": 3
+    },
+    "email": {
+      "regex": "[a-zA-Z0-9._%+\\-]+@[a-zA-Z0-9.\\-]+\\.[a-zA-Z]{2,}",
+      "context_keywords": ["email", "e-mail", "contact"],
+      "exclude_patterns": ["example.com", "domain.com", "yourdomain", "noreply@"],
+      "max_per_page": 3
+    },
+    "address": {
+      "regex": "\\d{1,5}\\s[\\w\\s.]+(?:St|Street|Ave|Avenue|Rd|Road|Blvd|Boulevard|Dr|Drive|Ln|Lane|Way|Ct|Court|Cir|Circle|Pkwy|Parkway|Hwy|Highway)[\\w\\s,]*(?:\\w{2}),?\\s*\\d{5}(?:-\\d{4})?",
+      "context_keywords": ["address", "location", "located at", "visit us"],
+      "max_per_page": 2
+    },
+    "jobBoard": {
+      "link_follow_strategy": "discover_jobs_subpage",
+      "indicators": ["job board", "job calls", "open positions", "employment", "work calls"],
+      "url_patterns_to_follow": ["jobs", "employment", "work", "careers", "calls", "positions"],
+      "max_per_page": 1
+    },
+    "website": {
+      "link_follow_strategy": "detect_homepage",
+      "indicators": ["home", "official site", "main site"],
+      "max_per_page": 1
+    },
+    "bookSignReq": {
+      "extraction_method": "semantic",
+      "indicators": ["book sign", "sign the book", "get on books", "traveler", "out of work list", "referral hall", "in person", "letter of introduction", "LOI", "online"],
+      "max_excerpt_chars": 500
+    },
+    "resignDates": {
+      "extraction_method": "semantic",
+      "indicators": ["resign", "sign out", "withdrawal", "1st", "2nd", "10th", "15th", "16th", "monthly", "quarterly"],
+      "date_patterns": ["\\d{1,2}(?:st|nd|rd|th)\\s*-\\s*\\d{1,2}(?:st|nd|rd|th)", "between\\s+\\d", "\\d{1,2}/\\d{1,2}"],
+      "max_excerpt_chars": 300
+    },
+    "resignProcedure": {
+      "extraction_method": "semantic",
+      "indicators": ["how to resign", "withdraw", "sign out", "procedure", "must come in person", "written notice"],
+      "max_excerpt_chars": 500
+    },
+    "referralPolicies": {
+      "extraction_method": "semantic",
+      "indicators": ["referral policy", "dispatch policy", "referral rules", "priority", "first come", "seniority", "experience"],
+      "max_excerpt_chars": 500
+    },
+    "jobLine": {
+      "extraction_method": "phone_with_context",
+      "indicators": ["job line", "job recording", "job phone", "24 hour", "recorded"],
+      "regex": "\\(?\\d{3}\\)?[-.\\s]?\\d{3}[-.\\s]?\\d{4}"
+    }
+  },
+  "output_format": {
+    "file_extension": ".json",
+    "encoding": "utf-8",
+    "include_raw_markdown": true,
+    "truncate_raw_markdown_at": 15000,
+    "include_links": true,
+    "include_meta_tags": true
+  },
+  "quality_gates": {
+    "min_word_count": 10,
+    "require_content_after_js": true,
+    "max_page_age_hours": 720,
+    "flag_if_redirect_to_login": true,
+    "flag_if_403_or_blocked": true,
+    "flag_if_empty_board": true
+  }
+}

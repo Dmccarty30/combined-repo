@@ -1,0 +1,4 @@
+enum MemberRole {
+  member,
+  foreman,
+}

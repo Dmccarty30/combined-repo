@@ -1,0 +1,113 @@
+{
+  "updated_at": "2026-07-22T13:03:04-04:00",
+  "phase": "P0",
+  "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5",
+  "workspace": "D:\\ibew-tramp-workbook-pwa",
+  "gates": {
+    "G_env": {
+      "status": "IN_PROGRESS",
+      "evidence": [
+        "eval/reports/env_check.json"
+      ],
+      "blockers": [
+        "pnpm broken (use npm/npx)",
+        "pnpm run check/test not verified this session",
+        "crawl4ai lives in .venv not hermes-agent venv"
+      ]
+    },
+    "G_criteria_frozen": {
+      "status": "IN_PROGRESS",
+      "evidence": [
+        "eval/rubric.md",
+        "eval/criteria_hash.txt",
+        "eval/CRITERIA_SOURCES.md",
+        "eval/gold/manifest.json"
+      ],
+      "note": "artifacts ready; Gatekeeper must flip PASS"
+    },
+    "G_gold_ready": {
+      "status": "IN_PROGRESS",
+      "evidence": [
+        "eval/gold/manifest.json",
+        "eval/gold/html/",
+        "eval/gold/html_freeze_meta.json"
+      ],
+      "blockers": [
+        "labels pending for most boards",
+        "second-pass review not done"
+      ]
+    },
+    "G_baseline_harness": {
+      "status": "PENDING"
+    },
+    "G_baseline_complete": {
+      "status": "PENDING"
+    },
+    "G_hybrid_built": {
+      "status": "PENDING"
+    },
+    "G_hybrid_eval_complete": {
+      "status": "PENDING"
+    },
+    "G_compare_complete": {
+      "status": "PENDING"
+    },
+    "G_winners_verified": {
+      "status": "PENDING"
+    },
+    "G_docs_updated": {
+      "status": "PENDING"
+    },
+    "G_release_ready": {
+      "status": "PENDING"
+    }
+  },
+  "completed_tasks": [
+    {
+      "task_id": "P0.1",
+      "objective": "Scaffold eval/swarm/scripts/hybrid/output trees",
+      "at": "2026-07-22T13:03:04-04:00"
+    },
+    {
+      "task_id": "P0.2",
+      "objective": "Write eval/rubric.md from \u00a73",
+      "at": "2026-07-22T13:03:04-04:00"
+    },
+    {
+      "task_id": "P0.3",
+      "objective": "CRITERIA_SOURCES.md",
+      "at": "2026-07-22T13:03:04-04:00"
+    },
+    {
+      "task_id": "P0.4",
+      "objective": "compute_criteria_hash.py + freeze token",
+      "at": "2026-07-22T13:03:04-04:00"
+    },
+    {
+      "task_id": "P0.5",
+      "objective": "env_check.json (partial)",
+      "at": "2026-07-22T13:03:04-04:00"
+    },
+    {
+      "task_id": "P0.7",
+      "objective": "Select 28 gold boards",
+      "at": "2026-07-22T13:03:04-04:00"
+    },
+    {
+      "task_id": "P0.8",
+      "objective": "Freeze 28/28 gold HTML snapshots",
+      "at": "2026-07-22T13:03:04-04:00"
+    },
+    {
+      "task_id": "P0.11-partial",
+      "objective": "Selection freeze + criteria_hash (labels still open)",
+      "at": "2026-07-22T13:03:04-04:00"
+    }
+  ],
+  "ready_queue_count": 16,
+  "notes": [
+    "Builders \u2260 Graders \u2260 Gatekeeper",
+    "Lane A empty-string sentinels; wage NOT in dedup key",
+    "Hybrid method mandatory for replacements"
+  ]
+}

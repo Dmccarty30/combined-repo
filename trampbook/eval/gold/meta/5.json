@@ -1,0 +1,18 @@
+{
+  "localNumber": 5,
+  "source_url": "https://members.ibew5.org/wsiscript/jobrefisapi.dll/",
+  "fetch_url": "https://members.ibew5.org/wsiscript/jobrefisapi.dll/",
+  "fetched_at": "2026-07-22T12:50:23-04:00",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://members.ibew5.org/wsiscript/jobrefisapi.dll/",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 35081,
+  "sha256": "fba3c4f3facf1ba51fe4362c2d439a6b6c4d6d91d633dec61b770d16a11fb162",
+  "error": null,
+  "elapsed_ms": 834,
+  "auth_signals": [
+    "password"
+  ],
+  "ua": "IBEWJobBoardBot/1.0 (+gold-freeze; research; contact: tramp-workbook)"
+}

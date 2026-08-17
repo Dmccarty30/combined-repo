@@ -1,0 +1,31 @@
+{
+  "task_id": "P1.4-baseline-frozen-generic-static-wp",
+  "type": "baseline_run",
+  "priority": "P0",
+  "gate": "G_baseline_complete",
+  "depends_on": [
+    "P1.1-baseline-harness"
+  ],
+  "inputs": {
+    "unit": "generic",
+    "mode": "frozen_html",
+    "buckets": [
+      "Custom_Static",
+      "Custom_WordPress",
+      "Unknown_Custom",
+      "Empty_control"
+    ],
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5"
+  },
+  "outputs_expected": [
+    "eval/runs/baseline/generic/<run_id>/listings.jsonl"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Baseline Runner",
+  "timebox_min": 90,
+  "parallelizable": true,
+  "objective": "Frozen-html baseline generic/static/wordpress/unknown + empty controls.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

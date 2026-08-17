@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IBEW Job Board Pipeline</title>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+<style>
+  :root {
+    --bg: #0f0f12;
+    --surface: #17171c;
+    --surface-2: #1e1e26;
+    --border: #2a2a36;
+    --border-light: #3a3a4a;
+    --text: #e8e8ed;
+    --text-dim: #8888a0;
+    --accent: #f59e0b;
+    --accent-dim: #b45309;
+    --green: #22c55e;
+    --red: #ef4444;
+    --blue: #3b82f6;
+    --purple: #8b5cf6;
+    --cyan: #06b6d4;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+
+  /* Header */
+  header {
+    border-bottom: 3px solid var(--accent);
+    padding-bottom: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+  h1 span { color: var(--accent); }
+  .subtitle {
+    color: var(--text-dim);
+    font-size: 1.05rem;
+    margin-top: 0.5rem;
+  }
+
+  /* Section headers */
+  h2 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  h2 .icon { font-size: 1.3rem; }
+  h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--accent);
+  }
+
+  section { margin-bottom: 2.5rem; }
+
+  /* Cards */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.25rem;
+    margin-bottom: 1rem;
+  }
+  .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.75rem;
+  }
+  .card-title {
+    font-weight: 600;
+    font-size: 1.05rem;
+  }
+  .badge {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  .badge-green { background: var(--green); color: #000; }
+  .badge-blue { background: var(--blue); color: #fff; }
+  .badge-purple { background: var(--purple); color: #fff; }
+  .badge-cyan { background: var(--cyan); color: #000; }
+  .badge-accent { background: var(--accent); color: #000; }
+  .badge-red { background: var(--red); color: #fff; }
+
+  .card-body { font-size: 0.92rem; }
+  .card-body p { margin-bottom: 0.5rem; }
+  .card-body p:last-child { margin-bottom: 0; }
+
+  /* Grid */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+  }
+
+  @media (max-width: 800px) {
+    .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  }
+
+  /* Parser table */
+  .parser-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .parser-table th {
+    background: var(--surface-2);
+    text-align: left;
+    padding: 0.6rem 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    letter-spacing: 0.04em;
+    color: var(--text-dim);
+    border-bottom: 1px solid var(--border);
+  }
+  .parser-table td {
+    padding: 0.5rem 0.8rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .parser-table tr:last-child td { border-bottom: none; }
+  .parser-table tr:hover td { background: var(--surface-2); }
+  .parser-table .loc-list { font-size: 0.78rem; color: var(--text-dim); }
+
+  /* Code / file refs */
+  code {
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    background: var(--surface-2);
+    padding: 0.1rem 0.35rem;
+    border-radius: 3px;
+    font-size: 0.82rem;
+    color: var(--cyan);
+  }
+
+  /* tRPC table */
+  .rpc-table td:first-child { font-family: 'JetBrains Mono', monospace; font-size: 0.8rem; color: var(--accent); }
+  .rpc-table td:nth-child(2) { font-weight: 600; }
+
+  /* Mermaid diagram container */
+  .diagram {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.5rem;
+    overflow-x: auto;
+    margin-bottom: 1.5rem;
+  }
+  .diagram svg { max-width: 100%; height: auto; }
+
+  /* Stats row */
+  .stats {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+  }
+  .stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem 1.5rem;
+    flex: 1;
+    min-width: 140px;
+    text-align: center;
+  }
+  .stat-value {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--accent);
+    line-height: 1.2;
+  }
+  .stat-label {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-dim);
+  }
+
+  .flow-list {
+    list-style: none;
+    counter-reset: step;
+  }
+  .flow-list li {
+    counter-increment: step;
+    padding: 0.6rem 0 0.6rem 2.2rem;
+    position: relative;
+    border-left: 2px solid var(--border);
+    margin-left: 0.8rem;
+  }
+  .flow-list li::before {
+    content: counter(step);
+    position: absolute;
+    left: -0.8rem;
+    top: 0.55rem;
+    width: 1.6rem;
+    height: 1.6rem;
+    background: var(--accent);
+    color: #000;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 800;
+  }
+  .flow-list li:last-child { border-left-color: transparent; }
+  .flow-list li strong { color: var(--accent); }
+  .flow-list li code { font-size: 0.8rem; }
+
+  .tag {
+    display: inline-block;
+    padding: 0.15rem 0.4rem;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+  .tag-file { background: var(--surface-2); color: var(--cyan); }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<header>
+  <h1>⛮ <span>IBEW</span> Job Board Pipeline</h1>
+  <div class="subtitle">
+    End-to-end architecture: scraping → storage → API → notifications → display
+  </div>
+</header>
+
+<!-- Stats -->
+<div class="stats">
+  <div class="stat">
+    <div class="stat-value">17</div>
+    <div class="stat-label">Site Type Parsers</div>
+  </div>
+  <div class="stat">
+    <div class="stat-value">~80+</div>
+    <div class="stat-label">Locals Scraped</div>
+  </div>
+  <div class="stat">
+    <div class="stat-value">2×/day</div>
+    <div class="stat-label">Scrape Frequency</div>
+  </div>
+  <div class="stat">
+    <div class="stat-value">4</div>
+    <div class="stat-label">Notification Channels</div>
+  </div>
+</div>
+
+<!-- Mermaid Diagram -->
+<div class="diagram">
+<pre class="mermaid" style="background:transparent;">
+flowchart TB
+    subgraph CATALOG["📋 Catalog"]
+        DB[(locals DB<br/>jobBoardUrl)] --> FETCH_LIST[getLocalsWithJobBoards]
+    end
+
+    subgraph TRIGGER["⏱️ Trigger"]
+        SCHED[JobCallsScheduler<br/>5 AM & 5 PM EST] --> RUNDAILY[runDailyScrape]
+        MANUAL[Admin Click<br/>Frontend Button] --> SCRAPEALL[scrapeAll tRPC]
+    end
+
+    subgraph SCRAPE["🕷️ Scraper Engine"]
+        RUNDAILY --> BATCH
+        SCRAPEALL --> BATCH[batchScrapeAllJobCalls]
+        BATCH -->|2s delay per local| SCRAPE_LOCAL[scrapeLocalJobCalls<br/><b>199 lines · complexity 29</b>]
+        SCRAPE_LOCAL --> FETCH_PAGE[fetchPage<br/>20s timeout · Chrome UA]
+        FETCH_PAGE --> DETECT[detectSiteType<br/>URL + DOM classification]
+        DETECT --> PARSERS{17 Site-Type Parsers}
+        PARSERS -->|workingsystems| WS[parseWorkingSystems]
+        PARSERS -->|unionactive_table| UA[parseUnionActiveTable]
+        PARSERS -->|structured_text| ST[parseStructuredText]
+        PARSERS -->|openjobs| OJ[parseOpenJobs]
+        PARSERS -->|webflow_cards| WC[parseWebflowCards]
+        PARSERS -->|contractor_sections| CS[parseContractorSections]
+        PARSERS -->|blog_posts| BP[parseBlogPosts]
+        PARSERS -->|custom_table| CT[parseCustomTable]
+        PARSERS -->|google_sheets| GS[parseGoogleSheets]
+        PARSERS -->|bold_calls| BC[parseBoldCalls]
+        PARSERS -->|webflow_dispatch| WD[parseWebflowDispatch]
+        PARSERS -->|custom_wordpress| CW[parseCustomWordpress]
+        PARSERS -->|unionworx| UW[scrapers/adapters/unionworx]
+        PARSERS -->|generic| GF[parseGeneric fallback]
+    end
+
+    subgraph STORAGE["💾 Storage"]
+        SCRAPE_LOCAL --> STORE_REC[storeScrapeRecord<br/><code>scrape_results</code> table]
+        SCRAPE_LOCAL --> EXTRACT[extract fields<br/>contractor·classification<br/>wage·duration·numCalls·location]
+        EXTRACT --> STORE_CALLS[storeJobCalls<br/><code>job_postings</code> table<br/>Deactivate old → Insert new]
+    end
+
+    subgraph API["📡 API Layer (tRPC)"]
+        STORE_CALLS --> R_LIST[jobCalls.list<br/>Public]
+        STORE_REC --> R_STATUS[jobCalls.scrapeStatus<br/>Public]
+        STORE_REC --> R_SUM[jobCalls.summary<br/>Public]
+        STORE_REC --> R_LAST[jobCalls.lastRun<br/>Public]
+    end
+
+    subgraph NOTIF["🔔 Notifications"]
+        RUNDAILY --> NOTIFY[notifyNewJobCalls]
+        NOTIFY --> EMAIL[📧 Email]
+        NOTIFY --> SMS[📱 SMS · Twilio]
+        NOTIFY --> PUSH[🔔 Web Push]
+        NOTIFY --> IN_APP[💬 In-App Notification]
+    end
+
+    subgraph AUTO["🤖 Auto-Apply"]
+        RUNDAILY --> PROC[processNewJobCalls]
+        PROC --> SCORE[scoreJobCall<br/>match preferences]
+        PROC --> QUEUE["queue / auto-apply"]
+        PROC --> APPLY[applyToCall<br/>form submission]
+    end
+
+    subgraph FRONTEND["🖥️ Frontend Display"]
+        R_LIST -->|useQuery| JOBS[JobsAvailable.tsx<br/>Search · Filter · Sort · Cards]
+        R_STATUS -->|useQuery| STATUS[ScraperStatus.tsx<br/>Health Dashboard]
+        R_SUM --> DASH[Dashboard.tsx<br/>WatchedLocalsFeed]
+        NOTIFY --> IN_APP_UI[NotificationBell<br/>Dropdown]
+    end
+
+    style CATALOG fill:#1e1e26,stroke:#3a3a4a,color:#e8e8ed
+    style TRIGGER fill:#1e1e26,stroke:#3a3a4a,color:#e8e8ed
+    style SCRAPE fill:#1e1e26,stroke:#3a3a4a,color:#e8e8ed
+    style STORAGE fill:#1e1e26,stroke:#3a3a4a,color:#e8e8ed
+    style API fill:#1e1e26,stroke:#3a3a4a,color:#e8e8ed
+    style NOTIF fill:#1e1e26,stroke:#3a3a4a,color:#e8e8ed
+    style AUTO fill:#1e1e26,stroke:#3a3a4a,color:#e8e8ed
+    style FRONTEND fill:#1e1e26,stroke:#3a3a4a,color:#e8e8ed
+</pre>
+</div>
+
+<!-- 1. Scraping Pipeline -->
+<section>
+<h2><span class="icon">🕷️</span> 1. Scraping Pipeline</h2>
+
+<h3>Monolith Scraper — <code>server/jobCallsScraper.ts</code> <span class="badge badge-accent">2,574 LOC</span></h3>
+<p style="color:var(--text-dim);margin-bottom:1rem;">The primary production scraper. Called manually from the frontend or automatically by the scheduler.</p>
+
+<div class="card">
+  <div class="card-header">
+    <span class="card-title">Entry: <code>batchScrapeAllJobCalls(locals, delayMs)</code></span>
+    <span class="badge badge-green">exported</span>
+  </div>
+  <div class="card-body">
+    <p>Fetches all locals with job board URLs via <code>getLocalsWithJobBoards()</code>, then iterates through each with a configurable delay (default 2s). Each call goes to <code>scrapeLocalJobCalls(localNumber, url)</code>.</p>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <span class="card-title">Per-Local Scrape: <code>scrapeLocalJobCalls(localNumber, url)</code></span>
+    <span class="badge badge-blue">199 lines · complexity 29</span>
+  </div>
+  <div class="card-body">
+    <ol class="flow-list">
+      <li><strong>Fetch</strong> — <code>fetchPage(url)</code> with 20s timeout, Chrome UA, follows redirects. Returns HTML + status + final URL.</li>
+      <li><strong>Clean</strong> — Normalize whitespace via <code>clean()</code>.</li>
+      <li><strong>Classify</strong> — <code>detectSiteType(url, localNumber, $)</code> checks explicit overrides map <code>LOCAL_SITE_OVERRIDES</code> for ~40+ locals, then falls back to URL pattern matching (<code>workingsystems.com</code>, <code>unionactive</code>, <code>docs.google.com/spreadsheets</code>, etc.) and DOM inspection.</li>
+      <li><strong>Parse</strong> — Dispatch to one of 17 site-type parsers.</li>
+      <li><strong>Extract</strong> — Each parser extracts structured fields: <code>contractor</code>, <code>classification</code>, <code>numCalls</code>, <code>wage</code>, <code>duration</code>, <code>location</code>, <code>sourceUrl</code>.</li>
+      <li><strong>Deduplicate</strong> — <code>deduplicateJobCalls()</code> removes near-duplicate entries.</li>
+    </ol>
+  </div>
+</div>
+
+<h3>Site Type Parsers</h3>
+<table class="parser-table">
+  <thead>
+    <tr>
+      <th>Site Type</th>
+      <th>Parser</th>
+      <th>Locals</th>
+      <th>Strategy</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>workingsystems</code></td>
+      <td><code>parseWorkingSystems</code></td>
+      <td class="loc-list">#42, #77, #84, #400, #429, #443, #702, #876, #995</td>
+      <td>HTML tables with bold-label detail panels</td>
+    </tr>
+    <tr>
+      <td><code>unionactive_table</code></td>
+      <td><code>parseUnionActiveTable</code></td>
+      <td class="loc-list">#17, #44, #53, #245, #342, #449, #532, #768, #1250, #1426</td>
+      <td>UnionActive CMS table + bold labels</td>
+    </tr>
+    <tr>
+      <td><code>structured_text</code></td>
+      <td><code>parseStructuredText</code></td>
+      <td class="loc-list">#104, #307, #369, #558, #601, #611, #676, #714, #1316, #1579, #1701</td>
+      <td>Labeled blocks: "Location:", "Hours:", "Pay:"</td>
+    </tr>
+    <tr>
+      <td><code>openjobs</code></td>
+      <td><code>parseOpenJobs</code></td>
+      <td class="loc-list">#71, #141, #193, #769, #776, #917</td>
+      <td>Open Jobs/Calls CMS with bold labels</td>
+    </tr>
+    <tr>
+      <td><code>contractor_sections</code></td>
+      <td><code>parseContractorSections</code></td>
+      <td class="loc-list">#66</td>
+      <td>h3 headings per contractor + text blocks</td>
+    </tr>
+    <tr>
+      <td><code>webflow_cards</code></td>
+      <td><code>parseWebflowCards</code></td>
+      <td class="loc-list">#1249</td>
+      <td><code>div.job-collection-item</code> field grids</td>
+    </tr>
+    <tr>
+      <td><code>webflow_dispatch</code></td>
+      <td><code>parseWebflowDispatch</code></td>
+      <td class="loc-list">#42</td>
+      <td>Webflow CMS dispatch items</td>
+    </tr>
+    <tr>
+      <td><code>custom_table</code></td>
+      <td><code>parseCustomTable</code></td>
+      <td class="loc-list">#113, #424</td>
+      <td>HTML tables with Contractor/Call/Qty columns</td>
+    </tr>
+    <tr>
+      <td><code>blog_posts</code></td>
+      <td><code>parseBlogPosts</code></td>
+      <td class="loc-list">#760</td>
+      <td>WordPress blog, h2 date headings + articles</td>
+    </tr>
+    <tr>
+      <td><code>custom_wordpress</code></td>
+      <td><code>parseCustomWordpress</code></td>
+      <td class="loc-list">#586</td>
+      <td>Ottawa-style structured job listings</td>
+    </tr>
+    <tr>
+      <td><code>google_sheets</code></td>
+      <td><code>parseGoogleSheets</code></td>
+      <td class="loc-list">#379</td>
+      <td>Published Google Sheets HTML</td>
+    </tr>
+    <tr>
+      <td><code>bold_calls</code></td>
+      <td><code>parseBoldCalls</code></td>
+      <td class="loc-list">#12, #146, #474</td>
+      <td>Bold-labeled call listings</td>
+    </tr>
+    <tr>
+      <td><code>unionactive_html_table</code></td>
+      <td><code>parseUnionActiveHtmlTable</code></td>
+      <td class="loc-list">#70</td>
+      <td>UnionActive raw HTML table</td>
+    </tr>
+    <tr>
+      <td><code>ibew111_webflow_cms</code></td>
+      <td><code>parseIbew111WebflowCms</code></td>
+      <td class="loc-list">#111</td>
+      <td>Webflow CMS item cards</td>
+    </tr>
+    <tr>
+      <td><code>ibew222_html_table</code></td>
+      <td><code>parseIbew222HtmlTable</code></td>
+      <td class="loc-list">#222</td>
+      <td>Custom HTML table</td>
+    </tr>
+    <tr>
+      <td><code>unionactive_structured</code></td>
+      <td><code>parseUnionActiveStructured</code></td>
+      <td class="loc-list">#17</td>
+      <td>UnionActive structured text</td>
+    </tr>
+    <tr>
+      <td><code>generic</code> <span class="badge badge-red">fallback</span></td>
+      <td><code>parseGeneric</code></td>
+      <td class="loc-list">Any unclassified</td>
+      <td>Regex-based text extraction</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 style="margin-top:1.5rem;">Modular Adapters <span class="badge badge-purple">New Architecture</span></h3>
+<p style="color:var(--text-dim);margin-bottom:0.75rem;">Being built alongside the monolith as part of the scrape-eval-replace pipeline.</p>
+<div class="grid-2">
+  <div class="card">
+    <div class="card-body">
+      <div><code>scrapers/adapters/base.ts</code> <span class="tag tag-file">interface</span></div>
+      <div style="color:var(--text-dim);font-size:0.85rem;margin-top:0.25rem;">Defines <code>ScrapeResult</code> interface</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div><code>scrapers/adapters/generic.ts</code> <span class="tag tag-file">483 LOC</span></div>
+      <div style="color:var(--text-dim);font-size:0.85rem;margin-top:0.25rem;">Generic HTML parser</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div><code>scrapers/adapters/unionactive.ts</code> <span class="tag tag-file">501 LOC</span></div>
+      <div style="color:var(--text-dim);font-size:0.85rem;margin-top:0.25rem;">UnionActive CMS adapter</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div><code>scrapers/adapters/unionworx.ts</code> <span class="tag tag-file">87 LOC</span></div>
+      <div style="color:var(--text-dim);font-size:0.85rem;margin-top:0.25rem;">UnionWorx cloud adapter</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div><code>scrapers/adapters/workingsystems.ts</code></div>
+      <div style="color:var(--text-dim);font-size:0.85rem;margin-top:0.25rem;">WorkingSystems.com adapter</div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <div><code>scrapers/adapters/wsijobref.ts</code> <span class="tag tag-file">297 LOC</span></div>
+      <div style="color:var(--text-dim);font-size:0.85rem;margin-top:0.25rem;">WSI Job Ref adapter</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- 2. Scheduler & Storage -->
+<section>
+<h2><span class="icon">⏱️</span> 2. Scheduler &amp; Storage</h2>
+
+<div class="grid-2">
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title"><code>jobCallsScheduler.ts</code></span>
+      <span class="badge badge-cyan">210 lines</span>
+    </div>
+    <div class="card-body">
+      <p><strong>Schedule:</strong> 5:00 AM &amp; 5:00 PM EST (twice daily)</p>
+      <p><strong>Entry:</strong> <code>startDailyScheduler()</code> called at server startup</p>
+      <p><strong>Engine:</strong> <code>scheduleNextScrape()</code> → recursive <code>setTimeout</code></p>
+      <p style="margin-top:0.5rem;padding-top:0.5rem;border-top:1px solid var(--border);">On each tick:</p>
+      <ol style="padding-left:1.2rem;font-size:0.88rem;">
+        <li><code>getLocalsWithJobBoards()</code></li>
+        <li><code>batchScrapeAllJobCalls()</code></li>
+        <li><code>storeScrapeRecord()</code> + <code>storeJobCalls()</code></li>
+        <li><code>notifyNewJobCalls()</code> → in-app, email, SMS, push</li>
+        <li><code>processNewJobCalls()</code> → auto-apply</li>
+        <li><code>uploadPayScalesToRAG()</code></li>
+        <li><code>sendResignReminders()</code></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Database Schema</span>
+      <span class="badge badge-blue">Drizzle ORM · TiDB</span>
+    </div>
+    <div class="card-body">
+      <p><strong><code>scrape_results</code> table:</strong></p>
+      <ul style="padding-left:1.2rem;font-size:0.85rem;margin-bottom:0.5rem;">
+        <li><code>localNumber</code>, <code>scrapeType</code>, <code>status</code></li>
+        <li><code>url</code>, <code>parsedData</code> (JSON: siteType, jobCallsCount)</li>
+        <li><code>errorMessage</code>, <code>scrapedAt</code></li>
+      </ul>
+      <p><strong><code>job_postings</code> table:</strong></p>
+      <ul style="padding-left:1.2rem;font-size:0.85rem;">
+        <li><code>localNumber</code>, <code>title</code>, <code>description</code></li>
+        <li><code>classification</code>, <code>contractor</code>, <code>numCalls</code></li>
+        <li><code>wage</code>, <code>duration</code>, <code>location</code>, <code>sourceUrl</code></li>
+        <li><code>isActive</code>, <code>scrapedAt</code></li>
+      </ul>
+      <p style="margin-top:0.5rem;padding-top:0.5rem;border-top:1px solid var(--border);">
+        <strong>Key query:</strong> <code>getActiveJobCalls()</code> — <code>WHERE isActive = true</code>
+      </p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- 3. API Layer -->
+<section>
+<h2><span class="icon">📡</span> 3. tRPC API Layer</h2>
+<p style="color:var(--text-dim);margin-bottom:0.75rem;">All exposed from <code>server/routers.ts</code> under the <code>jobCalls</code> router.</p>
+
+<table class="parser-table rpc-table">
+  <thead>
+    <tr>
+      <th>Procedure</th>
+      <th>Type</th>
+      <th>Auth</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>jobCalls.list</td>
+      <td>query</td>
+      <td><span class="badge badge-green">Public</span></td>
+      <td>All active postings with enriched city/state</td>
+    </tr>
+    <tr>
+      <td>jobCalls.summary</td>
+      <td>query</td>
+      <td><span class="badge badge-green">Public</span></td>
+      <td>Count of active postings per local + city/state</td>
+    </tr>
+    <tr>
+      <td>jobCalls.lastRun</td>
+      <td>query</td>
+      <td><span class="badge badge-green">Public</span></td>
+      <td>Last scrape metadata (run time, counts)</td>
+    </tr>
+    <tr>
+      <td>jobCalls.scrapeStatus</td>
+      <td>query</td>
+      <td><span class="badge badge-green">Public</span></td>
+      <td>Per-local scrape health (status, siteType, count)</td>
+    </tr>
+    <tr>
+      <td>jobCalls.scrapeableLocals</td>
+      <td>query</td>
+      <td><span class="badge badge-green">Public</span></td>
+      <td>Locals with scrapeable job board URLs</td>
+    </tr>
+    <tr>
+      <td>jobCalls.scrapeOne</td>
+      <td>mutation</td>
+      <td><span class="badge badge-accent">Protected</span></td>
+      <td>Scrape a single local's job board</td>
+    </tr>
+    <tr>
+      <td>jobCalls.scrapeAll</td>
+      <td>mutation</td>
+      <td><span class="badge badge-accent">Protected</span></td>
+      <td>Trigger full batch scrape + notifications + auto-apply</td>
+    </tr>
+  </tbody>
+</table>
+</section>
+
+<!-- 4. Frontend Display -->
+<section>
+<h2><span class="icon">🖥️</span> 4. Frontend Display</h2>
+
+<div class="grid-3">
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Jobs Available</span>
+      <span class="badge badge-cyan">544 LOC</span>
+    </div>
+    <div class="card-body">
+      <p><code>JobsAvailable.tsx</code></p>
+      <ul style="padding-left:1.2rem;font-size:0.85rem;">
+        <li>Search across title, description, local#, city</li>
+        <li>Filter by state / local / classification</li>
+        <li>Sortable table (local, date, title, state)</li>
+        <li>"Scrape All" trigger button</li>
+        <li>Per-local Watch toggle</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Scraper Status</span>
+      <span class="badge badge-cyan">575 LOC</span>
+    </div>
+    <div class="card-body">
+      <p><code>ScraperStatus.tsx</code></p>
+      <ul style="padding-left:1.2rem;font-size:0.85rem;">
+        <li>Per-local health dashboard</li>
+        <li>Status: ✅ success / ❌ error / ⏸ never</li>
+        <li>Site type, job count, timestamp per local</li>
+        <li>Filter by state / status</li>
+        <li>Manual rescrape per local + bulk</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Dashboard</span>
+      <span class="badge badge-cyan">1,349 LOC</span>
+    </div>
+    <div class="card-body">
+      <p><code>Dashboard.tsx</code> + <code>WatchedLocalsFeed</code></p>
+      <ul style="padding-left:1.2rem;font-size:0.85rem;">
+        <li>Profile management</li>
+        <li>Credential uploads</li>
+        <li>Book signing tracker</li>
+        <li>Watched locals feed (job calls)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- 5. Notifications -->
+<section>
+<h2><span class="icon">🔔</span> 5. Notification Channels</h2>
+<div class="grid-2">
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">In-App</span>
+      <span class="badge badge-blue">Unread badge on bell</span>
+    </div>
+    <div class="card-body">
+      <code>server/jobCallsNotifier.ts</code> → <code>createInAppNotification()</code>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Email</span>
+      <span class="badge badge-blue">SMTP</span>
+    </div>
+    <div class="card-body">
+      <code>sendJobCallEmailToUser()</code> via <code>emailService.ts</code>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">SMS</span>
+      <span class="badge badge-blue">Twilio</span>
+    </div>
+    <div class="card-body">
+      <code>sendJobCallsSms()</code> via <code>twilioSms.ts</code>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Web Push</span>
+      <span class="badge badge-blue">Service Worker</span>
+    </div>
+    <div class="card-body">
+      <code>sendPushNotification()</code> via <code>webPush.ts</code>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- 6. Auto-Apply -->
+<section>
+<h2><span class="icon">🤖</span> 6. Auto-Apply Engine</h2>
+<div class="card">
+  <div class="card-header">
+    <span class="card-title"><code>jobCallAutomation.ts</code></span>
+    <span class="badge badge-purple">Automation</span>
+  </div>
+  <div class="card-body">
+    <p>After each scheduled scrape, the automation pipeline runs:</p>
+    <ol style="padding-left:1.2rem;">
+      <li><strong><code>processNewJobCalls()</code></strong> — Iterates new job calls, matches against user preferences (classification, wage, location)</li>
+      <li><strong><code>scoreJobCall()</code></strong> — Scores each call against user's saved criteria</li>
+      <li><strong><code>shouldAutoApply()</code></strong> — Checks if the match score exceeds the user's auto-apply threshold</li>
+      <li><strong><code>applyToCall()</code></strong> — Automatically submits the application form via <code>formSubmitter.ts</code></li>
+      <li><strong><code>processApprovedApplications()</code></strong> — Processes pending approved applications</li>
+    </ol>
+  </div>
+</div>
+</section>
+
+<footer>
+  IBEW Tramp Guide · Job Board Pipeline Architecture · Generated from codebase-memory-mcp graph
+</footer>
+
+</div>
+
+<script>
+  mermaid.initialize({
+    theme: 'dark',
+    themeVariables: {
+      background: '#17171c',
+      primaryColor: '#f59e0b',
+      primaryTextColor: '#000',
+      primaryBorderColor: '#b45309',
+      lineColor: '#3a3a4a',
+      secondaryColor: '#1e1e26',
+      tertiaryColor: '#2a2a36',
+      fontFamily: 'Inter, system-ui, sans-serif',
+    },
+    flowchart: {
+      useMaxWidth: true,
+      htmlLabels: true,
+      curve: 'basis',
+      nodeSpacing: 30,
+      rankSpacing: 60,
+    },
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+{
+  "localNumber": "193",
+  "city": "Springfield",
+  "state": "IL",
+  "rawText": "10:40 5G Ei\n. atl\nid v\n-\nOutside Power Rates 4-... Done\nImEW 193\n\n[David wetls TT Agrcement No 619A)\n[Business Manager tility & Commercial Outside Power Work\ni a a a |\neS SS SS\nSS A OS A SN OO\nee OL Sc\n[ease 28 Worked] mptoyee [ase 0% tetas |\nSS CO | eS eS\n[General Line Foreman aoe esi [sof tonz7 oor aos oar ora ronaz |\n[Line Crew Foreman Tose to Tar aso [seme Toor os oss [070 Toss |\n[Journeyman Lineman assy ir eae aso tas oor aos oss oes nas |\n[Substation Technician ess eso sas oor eos oss Tone as |\nes eS SS SS SS Ss Ss Ss Ss Ss Ses\n[Aagrentices\n[ist 1000 brs-60% of KL Rate 3934 fis fone [750 [sro [oor 003020 | 039 ssa |\n[2nd 1000 bin-6S%% of JL Rate anes ae oes [sof eas [oor os oar oases\n[3rd 1000 firs 70% of FL Rate asso ae nas so es Toor fos 02s ons Teas |\n[eth 1000 te. 75%6 of JL ase apis as 30 soos Toor fos 02s ong a3\n[Sth 1000 hre-8O%G of SL Rate sae sie aso aes oor aos 026 osa sas]\n[oth 1000 ar-AS% of JL Rane ssa Yer 93 so [ras oor feos ozs ose fer)\n[7th 1000 trs-9O%% of FL Rate sor rr as [aso sos oor os 030 ose |\nes SS SS SS SS SS A SS SN SS\n[Groundman-Equip. Oper Clase} sor ras 33090 oor os eae oss]\nCL a SS SS SS SN\n[D-4.15 tom crane orlagger)\neS SS SS SS\n[Groundman-Truck Drives aor eso fetes oon Tos 022 fons as |\nfori wow may opernedigeses TT\nLe\nfond smaller bakchoc 34 yardand under.mbber fd\nSS SS ES\n\nSS NS SS SS SE NS |\nee en ns EE\n\nSS RS SS ES SS SS OS ES |\n[Groundman. Cisse Asoo 30 i000 aso seri oor aos 020 oxo T5935]\neS SS SS SS SS |\nes es eS Se eS Ss Ss Sn Ss Sn Sn |\nUnion Dues Deduction: 3.5%\n1st & 2nd year apprentices 2.5%\n\nCO e f ) ©\nLE D",
+  "sourceUrl": "https://unionpayscales.com/wp-content/uploads/wpforms/58-2a724d2baa1a9153973482db5971d7ce/IMG_4038-391e8ebb58a991cbe1db04f73b666375.png",
+  "extractedAt": "2026-06-06T21:53:21.584Z",
+  "classifications": [
+    {
+      "classification": "General Line Foreman",
+      "hourlyRate": "$57.27",
+      "pension": "$5.50",
+      "annuity": "$7.30",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "vacationPay": "$2.50",
+      "totalPackage": "$84.32"
+    },
+    {
+      "classification": "Line Crew Foreman",
+      "hourlyRate": "$54.27",
+      "pension": "$5.50",
+      "annuity": "$7.30",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "vacationPay": "$2.50",
+      "totalPackage": "$81.32"
+    },
+    {
+      "classification": "Journeyman Lineman",
+      "hourlyRate": "$49.55",
+      "pension": "$5.50",
+      "annuity": "$7.30",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "vacationPay": "$2.50",
+      "totalPackage": "$76.60"
+    },
+    {
+      "classification": "Substation Technician",
+      "hourlyRate": "$49.55",
+      "pension": "$5.50",
+      "annuity": "$7.30",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "vacationPay": "$2.50",
+      "totalPackage": "$76.60"
+    },
+    {
+      "classification": "Apprentice Lineman - 1st Period (1000 hrs, 60% of JL)",
+      "hourlyRate": "$29.73",
+      "pension": "$1.50",
+      "annuity": "$2.50",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$45.48"
+    },
+    {
+      "classification": "Apprentice Lineman - 2nd Period (1000 hrs, 65% of JL)",
+      "hourlyRate": "$32.21",
+      "pension": "$1.75",
+      "annuity": "$2.85",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$48.56"
+    },
+    {
+      "classification": "Apprentice Lineman - 3rd Period (1000 hrs, 70% of JL)",
+      "hourlyRate": "$34.69",
+      "pension": "$2.00",
+      "annuity": "$3.20",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$51.64"
+    },
+    {
+      "classification": "Apprentice Lineman - 4th Period (1000 hrs, 75% of JL)",
+      "hourlyRate": "$37.16",
+      "pension": "$2.25",
+      "annuity": "$3.55",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$54.71"
+    },
+    {
+      "classification": "Apprentice Lineman - 5th Period (1000 hrs, 80% of JL)",
+      "hourlyRate": "$39.64",
+      "pension": "$2.50",
+      "annuity": "$3.90",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$57.79"
+    },
+    {
+      "classification": "Apprentice Lineman - 6th Period (1000 hrs, 85% of JL)",
+      "hourlyRate": "$42.12",
+      "pension": "$2.75",
+      "annuity": "$4.25",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$60.87"
+    },
+    {
+      "classification": "Apprentice Lineman - 7th Period (1000 hrs, 90% of JL)",
+      "hourlyRate": "$44.60",
+      "pension": "$3.00",
+      "annuity": "$4.60",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$63.95"
+    },
+    {
+      "classification": "Groundman - Equipment Operator Class 1",
+      "hourlyRate": "$39.30",
+      "pension": "$2.50",
+      "annuity": "$3.00",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$56.55"
+    },
+    {
+      "classification": "Groundman - Equipment Operator (D-4.15 ton crane or larger)",
+      "hourlyRate": "$38.50",
+      "pension": "$2.50",
+      "annuity": "$3.00",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$55.75"
+    },
+    {
+      "classification": "Groundman - Truck Driver",
+      "hourlyRate": "$36.00",
+      "pension": "$2.25",
+      "annuity": "$2.75",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$52.75"
+    },
+    {
+      "classification": "Groundman - Class A",
+      "hourlyRate": "$35.30",
+      "pension": "$2.20",
+      "annuity": "$2.65",
+      "nebf": "3%",
+      "healthWelfare": "$11.75",
+      "totalPackage": "$51.90"
+    }
+  ],
+  "contractInfo": {
+    "effectiveDate": "4/1/2019",
+    "expirationDate": "5/31/2022",
+    "agreementType": "CBA",
+    "parties": "IBEW Local 193 & Utility/Commercial Outside Power Contractors",
+    "unionDuesDeduction": "3.5% (1st & 2nd year apprentices: 2.5%)",
+    "agreementNumber": "619A",
+    "businessManager": "David Wells",
+    "workType": "Utility & Commercial Outside Power Work"
+  }
+}

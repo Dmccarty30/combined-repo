@@ -1,0 +1,27 @@
+{
+  "task_id": "P0.10-second-pass-review",
+  "type": "gold_label",
+  "priority": "P0",
+  "gate": "G_gold_ready",
+  "depends_on": [
+    "P0.9-label-unionactive-easy",
+    "P0.9-label-workingsystems",
+    "P0.9-label-empty-controls"
+  ],
+  "inputs": {
+    "sample_pct": 20,
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5"
+  },
+  "outputs_expected": [
+    "eval/gold/review_checklist.md",
+    "eval/gold/manifest_runtime.json"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Referee",
+  "timebox_min": 120,
+  "parallelizable": false,
+  "objective": "Second-pass CRITICAL field review + holdout integrity check before G_gold_ready.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

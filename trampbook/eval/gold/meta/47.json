@@ -1,0 +1,12 @@
+{
+  "localNumber": 47,
+  "fetch_url": "https://ibew47.org/job-hotline",
+  "fetched_at": "2026-07-22T13:32:47-04:00",
+  "ok": true,
+  "status": 200,
+  "bytes": 185115,
+  "ms": 5953,
+  "sha256": "94f54f0965847e9ecfaf8f8c86a87b1df9a83c3da91f4a45a9d621d70e3ad10d",
+  "ssl_insecure": true,
+  "error": null
+}

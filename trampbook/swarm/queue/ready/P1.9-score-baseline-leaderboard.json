@@ -1,0 +1,29 @@
+{
+  "task_id": "P1.9-score-baseline-leaderboard",
+  "type": "grade",
+  "priority": "P0",
+  "gate": "G_baseline_complete",
+  "depends_on": [
+    "P1.4-baseline-frozen-unionactive",
+    "P1.4-baseline-frozen-workingsystems",
+    "P1.4-baseline-frozen-wsijobref",
+    "P1.4-baseline-frozen-generic-static-wp"
+  ],
+  "inputs": {
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5",
+    "scorer": "eval/tools/score_rubric.py"
+  },
+  "outputs_expected": [
+    "eval/reports/leaderboard_baseline.json",
+    "eval/tools/score_rubric.py",
+    "eval/tools/validate_jsonl.py"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Grader",
+  "timebox_min": 90,
+  "parallelizable": false,
+  "objective": "Implement scorers and produce baseline leaderboard under frozen criteria_hash.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

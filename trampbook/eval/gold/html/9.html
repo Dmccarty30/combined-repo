@@ -1,0 +1,601 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="X-UA-Compatible" content="IE=11" />
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta charset="utf-8">
+	<title>IBEW 9</title>
+
+	<meta name="Description" content="IBEW 9">
+	<meta name="Keywords" content="Website, Union, IBEW, 9, IBEW 9">
+	<meta name="Copyright" content="Copyright Web Connectivity 2026.  All rights reserved.">
+  <meta http-equiv="Expires" content="30" />
+	<script src="/webconMCE/bootstrap/js/jquery-1.12.0.min.js"></script>
+
+	<link href="/webconMCE/bootstrap/css/bootstrap-paper.css" rel="stylesheet" \>
+	<link href="/webconMCE/bootstrap/css/bootstrap-datetimepicker.min.css" rel="stylesheet" \>
+	<link href="/webconMCE/bootstrap/css/bootstrap-modal.css" rel="stylesheet" \>
+      <link href="/css/style.css" rel="stylesheet" \>
+      <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.2/css/font-awesome.min.css" rel="stylesheet" \>
+
+	<script src="/webconMCE/bootstrap/js/bootstrap.js"></script>
+	<script src="/webconMCE/bootstrap/js/bootstrap-modal.js"></script>
+	<script src="/webconMCE/bootstrap/js/bootstrap-modalmanager.js"></script>
+	<script src="/webconMCE/bootstrap/js/bootstrap-checkbox.min.js"></script>
+
+</head>
+<body>
+
+<div class="backgroundBox">
+    <div class="row">
+        <div class="banner">
+            <div class="bannerItems">
+                <div class="logo">
+                    <span><img src='/images/ibew9logo.png' /></span>
+                </div>
+                <div class="bannerText" style="color: #ffffff;">
+                    <div class="bannerTextMain">
+                        <p>
+                            IBEW LOCAL 9
+                        </p>
+                        <p>
+                            Tinley Park, IL
+                        </p>
+                    </div>
+                    <div class="bannerTextSub">
+                        <p>
+                            Business Manager
+                        </p>
+                        <p>
+                            William W. Niesman
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="localContact serif">
+                <div class="contacts">
+                    <span><img src='/images/email.png' /></span>
+                    <a href='mailto:mail@ibew9.org'>mail@ibew9.org</a>
+                </div>
+                <div class="contacts">
+                    <span><img src='/images/location.png' /></span>
+                    <p>
+                        7840 Graphics Drive
+                        <br>
+                        Suite 100
+                        <br>
+                        Tinley Park, IL 60477
+                    </p>
+                </div>
+                <div class="contacts">
+                    <span><img src='/images/phone.png' /></span>
+                    <a href='tel:7084499000'>(708) 449-9000</a>
+                </div>
+                <div class="contacts">
+                    <span><img src='/images/fax.png' /></span>
+                    <a href='tel:7084499001'>(708) 449-9001</a>
+                </div>
+                <div class="socialLinks">
+                    
+                        <a href='https://www.facebook.com/groups/1614548145487195/'><img class='img img-responsive' src='/images/Facebook.png'></a>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row memberArea mobileViewPaddingRight">
+        <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 sideBar" id="membersArea">
+            
+        <span onclick=$("#loginModal").modal();$("#username").focus(); style="cursor:pointer;">
+            MEMBER LOGIN <span class="glyphicon glyphicon-log-in"></span>
+        </span>
+        <div id="loginModal" class="modal fade">
+              <div class="modal-dialog">
+                <div class="modal-content">
+              <div class="modal-header">
+                <center><p style="font-size:25px;font-weight:bold;">LOGIN</p></center>
+              </div>
+                    <div class="modal-body">
+                        <div class="alert alert-warning">If this is your first time logging in, your <i>USERNAME</i> is your <b>last name</b> and your <i>PASSWORD</i> is your <b>card number</b>.</div>
+                        <div id="Status"></div>
+                        <form method="POST" action="/members/login" id="LoginForm">
+                            <div class="row">
+                                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                    <label>Username</label>
+                                    <input class="form-control" id="username" aria-desribedby="sizing-addon3" type="text" name="username" placeholder="USERNAME" />
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                    <label>Password</label>
+                                    <input class="form-control" aria-desribedby="sizing-addon3" type="password" name="password" placeholder="PASSWORD" />
+                                </div>
+                            </div>
+                            <br>
+                            <div class="row">
+                                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                    <input type="submit" id="LoginButton" style="width:100%;" class="btn btn-primary" value="LOGIN"/>
+                                </div>
+                            </div>
+                            <br>
+                            <div class="row">
+                                <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+                                    <a href="/loginhelp" style="width:100%;color:white;" roll="button" class="btn btn-danger">FORGET?</a>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-default" data-dismiss="modal" >Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            $("#LoginForm").on("submit", function(e){
+                e.preventDefault();
+                $("#Status").removeClass("alert").removeClass("alert-success").removeClass("alert-danger");
+                $.ajax({
+                    url: $(this).attr("action"),
+                    type: "post",
+                    data: $(this).serialize(),
+                    success: function(response) {
+                        console.log(response);
+                        response = jQuery.parseJSON(response);
+                        if (response[0]) {
+                            $("#Status").addClass("alert alert-success").html("You are logged in!");
+                            window.location.href = "/Home/";
+                        } else {
+                            $("#Status").addClass("alert alert-danger").html(response[1]);
+                        }
+                    }
+                });
+            })
+        </script>
+  
+        </div>
+        <div class="membersAreaHeaderAngle" id="membersAreaHeaderAngleLoggedOut">
+            <span><img src='/images/side-bar-header-angle.png' /></span>
+        </div>
+        <div class="col-lg-9 col-md-9 col-sm-12 col-xs-12 contentArea serif" id="memberLoginText">
+            <p>
+                Please log in to pay dues, update your contact information, and view secure documents.
+            </p>
+        </div>
+    </div>
+    <div class="row menuArea mobileViewPaddingRight">
+        <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 sideBar serif" id="menu">
+            
+                <nav class="navbar" role="navigation" style="margin:0;">
+                <div class="navbar-header">
+                    <a class="btn navbar-toggle" id="nav29r53486234598">
+                          <span class="glyphicon glyphicon-menu-hamburger"></span>
+                    </a>
+                </div>
+                <div class="collapse navbar-collapse" id="mobile-dropdown">
+                
+                        <ul class="nav navbar-nav navbar-right cms-menu-tier-">
+
+                    	<li class="ActiveTier">
+		<a href="/Home/" class="ActiveLink" target="_self">Home</a>
+	</li>
+	<li >
+		<a href="/member_resources/"  target="_self">Member Resources</a>
+	</li>
+	<li >
+		<a href="/Calendar/"  target="_self">Calendar Of Events</a>
+	</li>
+	<li >
+		<a href="/PhotoGallery/"  target="_self">Photo Gallery</a>
+	</li>
+	<li >
+		<a href="/member_news/"  target="_self">Member News</a>
+	</li>
+	<li >
+		<a href="/FAQs/"  target="_self">FAQs</a>
+	</li>
+	<li class="dropdown"><a class="" data-toggle="dropdown" href="#">About Us<span class="caret"></span></a>
+		<ul class="dropdown-menu cms-menu-tier-1" >
+			<li >
+				<a href="/about_local_9/"  target="_self">About Local 9</a>
+			</li>
+			<li >
+				<a href="/history/"  target="_self">History</a>
+			</li>
+		</ul>
+	</li>
+	<li >
+		<a href="/contact_us/"  target="_self">Contact Us</a>
+	</li>
+	<li >
+		<a href="/quick_links/"  target="_self">Quick Links</a>
+	</li>
+	<li >
+		<a href="/in_the_community/"  target="_self">In The Community</a>
+	</li>
+	<li >
+		<a href="/directions_and_hours/"  target="_self">Directions and Hours</a>
+	</li>
+	<li >
+		<a href="/contractor_information/"  target="_self">Contractor Information</a>
+	</li>
+	<li >
+		<a href="/apprentice_opportunities/"  target="_self">Apprentice Opportunities</a>
+	</li>
+			</ul></div></nav>
+        </div>
+        <div class="col-lg-9 col-md-9 col-sm-12 col-xs-12 contentArea" id="slideshow">
+            
+<script type="text/javascript" src="/js/jssor.slider.min.js"></script>
+
+<script>
+    jssor_1_slider_init = function() {
+        var jssor_1_SlideoTransitions = [
+            [{
+                b: -1,
+                d: 1,
+                rY: 10
+            }, {
+                b: 8500,
+                d: 1000,
+                o: -1,
+                rY: -10
+            }],
+            [{
+                b: -1,
+                d: 1,
+                o: -1
+            }, {
+                b: 300,
+                d: 1000,
+                o: 1
+            }]
+        ];
+
+        var jssor_1_options = {
+            $AutoPlay: true,
+            $SlideDuration: 1200,
+            $SlideEasing: $Jease$.$OutQuint,
+            $CaptionSliderOptions: {
+                $Class: $JssorCaptionSlideo$,
+                $Transitions: jssor_1_SlideoTransitions
+                            },
+            $ArrowNavigatorOptions: {
+                $Class: $JssorArrowNavigator$
+            },
+            $BulletNavigatorOptions: {
+                $Class: $JssorBulletNavigator$,
+                $ChanceToShow: 2,
+                $AutoCenter: 0,
+                $Steps: 1,
+                $Lanes: 1,
+                $SpacingX: 10,
+                $SpacingY: 10,
+                $Orientation: 1
+            }
+        };
+
+        var jssor_1_slider = new $JssorSlider$("jssor_1", jssor_1_options);
+
+        //responsive code begin
+        //you can remove responsive code if you don't want the slider scales while window resizing
+        function ScaleSlider() {
+            var mobileWindowWidthBeginInPixels = 991;
+            var scrollbarWidthInPixels = 17;
+            mobileWindowWidthBeginInPixels = mobileWindowWidthBeginInPixels - scrollbarWidthInPixels;
+
+            if ($(window).width() > mobileWindowWidthBeginInPixels) {
+                var menuWidth = $("#menu").width();
+
+                var refSize = $(window).width() - menuWidth - 50;
+                if (refSize) {
+                    jssor_1_slider.$ScaleWidth(refSize);
+                } else {
+                    window.setTimeout(ScaleSlider, 30);
+                }
+            } else {
+                var refSize = $(window).width();
+                if (refSize) {
+                    jssor_1_slider.$ScaleWidth(refSize);
+                } else {
+                    window.setTimeout(ScaleSlider, 30);
+                }
+            }
+        }
+        
+        ScaleSlider();
+        
+        $Jssor$.$AddEvent(window, "load", ScaleSlider);
+        $Jssor$.$AddEvent(window, "resize", ScaleSlider);
+        $Jssor$.$AddEvent(window, "orientationchange", ScaleSlider);
+        //responsive code end
+    };
+</script>
+
+<div id="jssor_1" style="position: relative; margin: 0 auto; top: 0px; left: 0px; width: 980px; height: 380px; overflow: hidden; visibility: hidden;">
+    <!-- Loading Screen -->
+    <div data-u="loading" style="position: absolute; top: 0px; left: 0px;">
+        <div style="filter: alpha(opacity=70); opacity: 0.7; position: absolute; display: block; top: 0px; left: 0px; width: 100%; height: 100%;"></div>
+        <div style="position:absolute;display:block;background:url('images/loading.gif') no-repeat center center;top:0px;left:0px;width:100%;height:100%;"></div>
+    </div>
+    <div data-u="slides" style="cursor: default; position: relative; top: 0px; left: 0px; width: 980px; height: 380px; overflow: hidden;">
+        <div data-b="1" data-p="170.00">
+                        <img data-u="image" src="/modules/SlideShow_V1/images/101.png">
+            <div data-u="caption" data-t="1" class="SlideCaption serif">
+                            </div>
+                    </div>
+        <div data-b="2" data-p="170.00">
+                        <img data-u="image" src="/modules/SlideShow_V1/images/105.png">
+            <div data-u="caption" data-t="1" class="SlideCaption serif">
+                            </div>
+                    </div>
+        <div data-b="3" data-p="170.00">
+                        <img data-u="image" src="/modules/SlideShow_V1/images/104.png">
+            <div data-u="caption" data-t="1" class="SlideCaption serif">
+                            </div>
+                    </div>
+        <div data-b="4" data-p="170.00">
+                        <img data-u="image" src="/modules/SlideShow_V1/images/106.png">
+            <div data-u="caption" data-t="1" class="SlideCaption serif">
+                            </div>
+                    </div>
+        <!-- Arrow Navigator -->
+        <!--
+		<span data-u="arrowleft" class="jssora22l" style="position: absolute;bottom: 45%;opacity: .7;" data-autocenter="2"><img src='/images/arrow_left.png'/></span>
+		<span data-u="arrowright" class="jssora22r" style="position: absolute;bottom: 45%;opacity: .7;right: 0;" data-autocenter="2"><img src='/images/arrow_right.png'/></span>
+		-->
+    </div>
+
+    <style>
+        /*
+        .jssorb_custom div           (normal)
+        .jssorb_custom div:hover     (normal mouseover)
+        .jssorb_custom .av           (active)
+        .jssorb_custom .av:hover     (active mouseover)
+        .jssorb_custom .dn           (mousedown)
+        */
+        .jssorb_custom div,
+        .jssorb_custom div:hover,
+        .jssorb_custom .av {
+            background: url(/images/b12.png) no-repeat;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .jssorb_custom div {
+            background-position: -7px -7px;
+        }
+
+        .jssorb_custom div:hover,
+        .jssorb_custom .av:hover {
+            background-position: -37px -7px;
+        }
+
+        .jssorb_custom .av {
+            background-position: -67px -7px;
+        }
+
+        .jssorb_custom .dn,
+        .jssorb_custom .dn:hover {
+            background-position: -97px -7px;
+        }
+
+    </style>
+
+    <!-- Bullet Navigator -->
+    <div data-u="navigator" class="jssorb_custom" style="position: absolute; bottom: 8%; left: 5%;">
+        <div data-u="prototype" style="position: absolute; width: 17px; height: 17px;"></div>
+    </div>
+</div>
+
+<script>
+    jssor_1_slider_init();
+</script>
+        </div>
+    </div>
+    <div class="row eventsArea mobileViewPaddingRight">
+        <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 sideBar sideBarNoPaddingRight" id="eventCalendar">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 sideBarHeader" id="eventCalendarHeader">
+                <p>
+                    Calendar Of Events <span class="glyphicon glyphicon-arrow-down sideBarArrowDown"></span>
+                </p>
+            </div>
+            <div class="sideBarHeaderAngle" id="sideBarHeaderAngle">
+                <span><img src='/images/side-bar-header-angle.png' /></span>
+            </div>
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 sideBarContent serif" id="eventCalendarContent">
+                <ul class='calendarEvents'><li class='eventItem'>    <span class='eventTitle'>Picnic-Click for Details</span>    <br />    <span class='eventDate'>Sep 12, 2026</span></li></ul>
+                <a href="/Calendar/">Full Calendar <span class="glyphicon glyphicon-arrow-right"></span></a>
+            </div>
+        </div>
+    </div>
+    <div class="row newsArea mobileViewPaddingRight">
+        <div class="col-lg-3 col-md-3 col-sm-12 col-xs-12 sideBar sideBarNoPaddingRight" id="newsfeed">
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 sideBarHeader" id="newsfeedHeader">
+                <p>
+                    AFLCIO Newsfeed <span class="glyphicon glyphicon-arrow-down sideBarArrowDown"></span>
+                </p>
+            </div>
+            <div class="sideBarHeaderAngle" id="sideBarHeaderAngle">
+                <span><img src='/images/side-bar-header-angle.png' /></span>
+            </div>
+            <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 sideBarContent serif" id="newsfeedContent">
+                
+        <div class='FeedContainer' id='FeedContainer'>
+            <div class='FeedContent' id='FeedContent'>
+                <ul class='FeedContentUl' id='FeedContentUl'>
+        
+                    <li class='FeedItemLi' id='FeedItemLi'>
+                        <div class='FeedItemHeader' id='FeedItemHeader'><a href='https://aflcio.org/2021/5/20/asian-american-and-pacific-islander-heritage-month-profiles-kaori-ogasawara-paris' target='_blank' class='FeedTitleLink'>Asian American and Pacific Islander Heritage Month Profiles: Kaori Ogasawara Paris</a></div>
+                        <br>
+                        <div class='FeedItemPubDate' id='FeedItemPubDate'><a href='https://aflcio.org/2021/5/20/asian-american-and-pacific-islander-heritage-month-profiles-kaori-ogasawara-paris' target='_blank' class='FeedTitleLink'>May 20th - 12:44pm</a></div>
+                        <br>
+                        <div class='FeedItemSummary' id='FeedItemSummary'><a href='https://aflcio.org/2021/5/20/asian-american-and-pacific-islander-heritage-month-profiles-kaori-ogasawara-paris' target='_blank' class='FeedTitleLink'>more</a></div>
+                    </li>
+            
+                    <li class='FeedItemLi' id='FeedItemLi'>
+                        <div class='FeedItemHeader' id='FeedItemHeader'><a href='https://aflcio.org/2021/5/20/service-solidarity-spotlight-women-steel-raise-funds-and-awareness-victims-domestic' target='_blank' class='FeedTitleLink'>Service + Solidarity Spotlight: Women of Steel Raise Funds and Awareness for Victims of Domestic Violence</a></div>
+                        <br>
+                        <div class='FeedItemPubDate' id='FeedItemPubDate'><a href='https://aflcio.org/2021/5/20/service-solidarity-spotlight-women-steel-raise-funds-and-awareness-victims-domestic' target='_blank' class='FeedTitleLink'>May 20th - 12:00pm</a></div>
+                        <br>
+                        <div class='FeedItemSummary' id='FeedItemSummary'><a href='https://aflcio.org/2021/5/20/service-solidarity-spotlight-women-steel-raise-funds-and-awareness-victims-domestic' target='_blank' class='FeedTitleLink'>more</a></div>
+                    </li>
+            
+                    <li class='FeedItemLi' id='FeedItemLi'>
+                        <div class='FeedItemHeader' id='FeedItemHeader'><a href='https://aflcio.org/2021/5/19/agency-representation-and-justice-what-working-people-are-doing-week' target='_blank' class='FeedTitleLink'>Agency, Representation and Justice: What Working People Are Doing This Week</a></div>
+                        <br>
+                        <div class='FeedItemPubDate' id='FeedItemPubDate'><a href='https://aflcio.org/2021/5/19/agency-representation-and-justice-what-working-people-are-doing-week' target='_blank' class='FeedTitleLink'>May 19th - 8:47pm</a></div>
+                        <br>
+                        <div class='FeedItemSummary' id='FeedItemSummary'><a href='https://aflcio.org/2021/5/19/agency-representation-and-justice-what-working-people-are-doing-week' target='_blank' class='FeedTitleLink'>more</a></div>
+                    </li>
+            
+                    <li class='FeedItemLi' id='FeedItemLi'>
+                        <div class='FeedItemHeader' id='FeedItemHeader'><a href='https://aflcio.org/2021/5/19/asian-american-and-pacific-islander-heritage-month-profiles-editha-adams' target='_blank' class='FeedTitleLink'>Asian American and Pacific Islander Heritage Month Profiles: Editha Adams</a></div>
+                        <br>
+                        <div class='FeedItemPubDate' id='FeedItemPubDate'><a href='https://aflcio.org/2021/5/19/asian-american-and-pacific-islander-heritage-month-profiles-editha-adams' target='_blank' class='FeedTitleLink'>May 19th - 1:44pm</a></div>
+                        <br>
+                        <div class='FeedItemSummary' id='FeedItemSummary'><a href='https://aflcio.org/2021/5/19/asian-american-and-pacific-islander-heritage-month-profiles-editha-adams' target='_blank' class='FeedTitleLink'>more</a></div>
+                    </li>
+            
+                    <li class='FeedItemLi' id='FeedItemLi'>
+                        <div class='FeedItemHeader' id='FeedItemHeader'><a href='https://aflcio.org/2021/5/19/service-solidarity-spotlight-washington-state-labor-movement-applauds-historic-farmworker' target='_blank' class='FeedTitleLink'>Service + Solidarity Spotlight: Washington State Labor Movement Applauds Historic Farmworker Overtime Pay Law</a></div>
+                        <br>
+                        <div class='FeedItemPubDate' id='FeedItemPubDate'><a href='https://aflcio.org/2021/5/19/service-solidarity-spotlight-washington-state-labor-movement-applauds-historic-farmworker' target='_blank' class='FeedTitleLink'>May 19th - 12:30pm</a></div>
+                        <br>
+                        <div class='FeedItemSummary' id='FeedItemSummary'><a href='https://aflcio.org/2021/5/19/service-solidarity-spotlight-washington-state-labor-movement-applauds-historic-farmworker' target='_blank' class='FeedTitleLink'>more</a></div>
+                    </li>
+            
+                    <li class='FeedItemLi' id='FeedItemLi'>
+                        <div class='FeedItemHeader' id='FeedItemHeader'><a href='https://aflcio.org/2021/5/18/asian-american-and-pacific-islander-heritage-month-profiles-zenei-triunfo-cortez' target='_blank' class='FeedTitleLink'>Asian American and Pacific Islander Heritage Month Profiles: Zenei Triunfo-Cortez</a></div>
+                        <br>
+                        <div class='FeedItemPubDate' id='FeedItemPubDate'><a href='https://aflcio.org/2021/5/18/asian-american-and-pacific-islander-heritage-month-profiles-zenei-triunfo-cortez' target='_blank' class='FeedTitleLink'>May 18th - 1:00pm</a></div>
+                        <br>
+                        <div class='FeedItemSummary' id='FeedItemSummary'><a href='https://aflcio.org/2021/5/18/asian-american-and-pacific-islander-heritage-month-profiles-zenei-triunfo-cortez' target='_blank' class='FeedTitleLink'>more</a></div>
+                    </li>
+            
+                    <li class='FeedItemLi' id='FeedItemLi'>
+                        <div class='FeedItemHeader' id='FeedItemHeader'><a href='https://aflcio.org/2021/5/17/schools-must-be-open-fall-working-people-weekly-list' target='_blank' class='FeedTitleLink'>Schools Must Be Open in Fall: The Working People Weekly List</a></div>
+                        <br>
+                        <div class='FeedItemPubDate' id='FeedItemPubDate'><a href='https://aflcio.org/2021/5/17/schools-must-be-open-fall-working-people-weekly-list' target='_blank' class='FeedTitleLink'>May 17th - 3:51pm</a></div>
+                        <br>
+                        <div class='FeedItemSummary' id='FeedItemSummary'><a href='https://aflcio.org/2021/5/17/schools-must-be-open-fall-working-people-weekly-list' target='_blank' class='FeedTitleLink'>more</a></div>
+                    </li>
+            
+                    <li class='FeedItemLi' id='FeedItemLi'>
+                        <div class='FeedItemHeader' id='FeedItemHeader'><a href='https://aflcio.org/2021/5/17/asian-american-and-pacific-islander-heritage-month-profiles-shwe-aung' target='_blank' class='FeedTitleLink'>Asian American and Pacific Islander Heritage Month Profiles: Shwe Aung</a></div>
+                        <br>
+                        <div class='FeedItemPubDate' id='FeedItemPubDate'><a href='https://aflcio.org/2021/5/17/asian-american-and-pacific-islander-heritage-month-profiles-shwe-aung' target='_blank' class='FeedTitleLink'>May 17th - 1:43pm</a></div>
+                        <br>
+                        <div class='FeedItemSummary' id='FeedItemSummary'><a href='https://aflcio.org/2021/5/17/asian-american-and-pacific-islander-heritage-month-profiles-shwe-aung' target='_blank' class='FeedTitleLink'>more</a></div>
+                    </li>
+            
+                    <li class='FeedItemLi' id='FeedItemLi'>
+                        <div class='FeedItemHeader' id='FeedItemHeader'><a href='https://aflcio.org/2021/5/17/service-solidarity-spotlight-texas-afl-cio-continues-fight-against-voter-suppression' target='_blank' class='FeedTitleLink'>Service + Solidarity Spotlight: Texas AFL-CIO Continues to Fight Against Voter Suppression</a></div>
+                        <br>
+                        <div class='FeedItemPubDate' id='FeedItemPubDate'><a href='https://aflcio.org/2021/5/17/service-solidarity-spotlight-texas-afl-cio-continues-fight-against-voter-suppression' target='_blank' class='FeedTitleLink'>May 17th - 12:33pm</a></div>
+                        <br>
+                        <div class='FeedItemSummary' id='FeedItemSummary'><a href='https://aflcio.org/2021/5/17/service-solidarity-spotlight-texas-afl-cio-continues-fight-against-voter-suppression' target='_blank' class='FeedTitleLink'>more</a></div>
+                    </li>
+            
+                    <li class='FeedItemLi' id='FeedItemLi'>
+                        <div class='FeedItemHeader' id='FeedItemHeader'><a href='https://aflcio.org/2021/5/14/asian-american-and-pacific-islander-heritage-month-profiles-michael-carandang' target='_blank' class='FeedTitleLink'>Asian American and Pacific Islander Heritage Month Profiles: Michael Carandang</a></div>
+                        <br>
+                        <div class='FeedItemPubDate' id='FeedItemPubDate'><a href='https://aflcio.org/2021/5/14/asian-american-and-pacific-islander-heritage-month-profiles-michael-carandang' target='_blank' class='FeedTitleLink'>May 14th - 1:30pm</a></div>
+                        <br>
+                        <div class='FeedItemSummary' id='FeedItemSummary'><a href='https://aflcio.org/2021/5/14/asian-american-and-pacific-islander-heritage-month-profiles-michael-carandang' target='_blank' class='FeedTitleLink'>more</a></div>
+                    </li>
+            
+                </ul>
+            </div>
+        </div>
+        
+            </div>
+        </div>
+        <div class="col-lg-9 col-md-9 col-sm-12 col-xs-12 content" id="contentContainer">
+            <div class="html-div xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl" tabindex="-1">
+<h3 style="text-align: center;" class="html-h3 xdj266r x14z9mp x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1vvkbs x1heor9g x1qlqyl8 x1pd3egz x1a2a7pz xod5an3"><span class="x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1603h9y x1u7k74 xo1l8bm xzsf02u"><span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs">You're Invited<br /><br /><span style="font-size: 28px;">IBEW Local 9 &amp; MSECA Training Center Open House<br /><br />Saturday, August 1, 2026<br />10:00 AM &ndash; 3:00 PM<br />2643 Joseph Court, University Park, IL<br />708-235-2960<br /><br />Click <a href="/Uploads/UploadedFiles/training-center-open-house_20260709092108.pdf" target="_blank">here</a> for more details and a <a href="http://ibew9.org/Uploads/UploadedFiles/member-parking-web-003_20260709092116.png" target="_blank">parking map</a>.</span></span></span></h3>
+<p>I</p>
+<h3 style="text-align: center;" class="html-h3 xdj266r x14z9mp x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1vvkbs x1heor9g x1qlqyl8 x1pd3egz x1a2a7pz xod5an3"><span class="x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1603h9y x1u7k74 xo1l8bm xzsf02u"><span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"><strong class="html-strong xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs x1s688f">&nbsp;</strong></span></span></h3>
+<p><span class="x193iq5w xeuugli x13faqbe x1vvkbs x1xmvt09 x1603h9y x1u7k74 xo1l8bm xzsf02u"><span class="html-span xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1hl2dhg x16tdsg8 x1vvkbs"></span></span></p>
+<hr />
+<h3 style="text-align: center;" class="html-h3 xdj266r x14z9mp x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x1vvkbs x1heor9g x1qlqyl8 x1pd3egz x1a2a7pz xod5an3"><span style="color: #333399;">Applications for I.B.E.W. Local 9 and the Middle States Electrical Contractors Association&nbsp;are now <strong>CLOSED</strong>.</span></h3>
+</div>
+<p style="text-align: center;"><span style="font-size: 24px; color: #000080;"></span><span style="font-size: 24px; color: #000080; font-family: arial, helvetica, sans-serif;">Any questions can be answered at (708) 235-2960</span></p>
+<p style="text-align: center;"><span style="font-size: 24px;"><br /><br /></span></p>
+<hr />
+<p style="text-align: center;"><span style="color: #ff0000; font-family: arial, helvetica, sans-serif;"><strong><span style="font-size: 36px;">LOCAL 9&nbsp;TEXT MESSAGING OPT IN</span></strong></span></p>
+<p style="text-align: center;"><span style="font-family: arial, helvetica, sans-serif;"><span style="color: #ff0000; font-size: 36px;"></span><span style="color: #333399; font-size: 18px;">Under the Telephone Consumer Protection Act (TCPA), a federal regulation, we must obtain your permission to send text messages.&nbsp; <strong>As of March 1, 2024, you will no longer receive text messages unless you have &ldquo;opted in&rdquo;. </strong>&nbsp;The QR Code on the left below will take you through the process to opt in. &nbsp;The QR Code on the right, has instructions for the opt in process.&nbsp; You can also click <span style="text-decoration: underline;"><strong><a href="https://notify.workingsystems.com/" target="_blank">here</a></strong></span> to access the link.</span></span></p>
+<p style="text-align: center;"><span style="color: #333399; font-size: 18px; font-family: arial, helvetica, sans-serif;">If you have any questions, please call Jennifer.</span></p>
+<p style="text-align: center;"><img alt="" src="http://ibew9.org/Uploads/UploadedFiles/text-messaging-opt-in-link-1_20240209065023.png" width="209" height="270" />&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<img alt="" src="http://ibew9.org/Uploads/UploadedFiles/text-messaging-opt-in-instructions_20240209065028.png" width="209" height="270" /></p>
+<p style="text-align: center;"></p>
+<p style="text-align: center;"></p>
+<p style="text-align: center;"></p>
+<hr />
+<h2 style="text-align: center;"><span style="font-size: 48px; color: #000080;"></span><span style="font-size: 24px; color: #000080;"><span style="font-size: 32px;"><a style="color: #000080;" href="https://ibewlocal9.itemorder.com/shop/home/" target="_blank">IT'S HERE!</a></span>&nbsp;<br />The Local 9 Online Store is now active.&nbsp; You can purchase Local 9 apparel and accessories in our online store.&nbsp;&nbsp;<br /></span></h2>
+<h2 style="text-align: center;"><span style="font-size: 24px; color: #000080;"><a href="https://ibewlocal9.itemorder.com/shop/home/" target="_blank">&nbsp;<img alt="" src="http://www.ibew9.org/Uploads/UploadedFiles/_middle/images.jpeg" width="366" height="273" /></a></span></h2>
+<p style="text-align: center;"><span style="font-size: 24px; color: #000080;"><span>&nbsp;</span></span></p>
+<p style="text-align: center;"><span style="font-size: 36px; color: #000080;"><strong>&nbsp;</strong></span></p>
+<p style="text-align: center;"><span style="font-size: 36px; color: #000080;">&nbsp;</span></p>
+<p style="text-align: center;"><span style="font-size: 24px; color: #000080;"><strong>Please read below regarding log in information.<br />Don't forget to download our app.</strong></span><span style="font-family: arial, helvetica, sans-serif; font-size: 16px;"><br /></span></p>
+<p><span style="font-family: arial, helvetica, sans-serif; font-size: 16px; color: #000000;">Please log in above to gain access to important member only information.&nbsp; On your first time logging in, you will be asked to verify your credentials and then will create your own username and password.&nbsp; If you are having problems logging in, please call or email Breanna,<span>&nbsp;</span><a href="mailto:b.notaro@ibew9.org">b.notaro@ibew9.org</a>.&nbsp;&nbsp;</span><span style="color: #333399;"><span style="font-size: 24px; color: #000080;"><strong>&nbsp;</strong></span></span></p>
+<p style="text-align: center;"><span style="color: #333399;"><span style="font-size: 24px; color: #000080;"><strong>&nbsp;</strong></span></span></p>
+<p style="text-align: center;"><span style="color: #333399;"><span style="font-size: 24px; color: #000080;"><strong>&nbsp;</strong></span></span></p>
+<p style="text-align: center;"><span style="color: #333399;"><span style="font-size: 24px; color: #000080;"></span></span></p>
+<p style="text-align: center;"><span style="color: #333399;"><span style="font-size: 24px; color: #000080;"></span></span></p>
+<p style="text-align: center;"><span style="color: #333399;"><span style="font-size: 24px; color: #000080;"><strong>The easiest and most convenient way to pay your dues online is via the app</strong></span><span style="font-family: arial, helvetica, sans-serif; font-size: 16px; color: #000000;"><span style="font-size: 24px; color: #000080;">.</span>&nbsp;<br />&nbsp;<span>Visit the App Store or Google Play store on your smart device and search "Unions Get It"&nbsp; to download our app.&nbsp;&nbsp;</span></span></span></p>
+<hr />
+<p><span style="color: #333399;">&nbsp;</span></p>
+<h2 style="text-align: center;"><span style="color: #333399;"></span><span style="color: #333399; font-size: 18px;"></span><span style="color: #333399; font-size: 18px;">&nbsp;</span></h2>
+<hr />
+<h3 style="text-align: center;"><span style="color: #003366;">Built to Last</span></h3>
+<p><span style="color: #000000; font-size: 24px;">Built to Last is a half-hour special on ABC Channel 7 featuring trade union members and contractors showcasing their skills and training.&nbsp; IBEW Local 9 was featured on three segments in Season Six.&nbsp; Check out the hardworking men and women of IBEW Local 9 in the videos below.&nbsp;&nbsp;</span></p>
+<p><iframe src="//www.youtube.com/embed/6oV01VL_p0o" width="560" height="315"></iframe><iframe src="//www.youtube.com/embed/o2_Wg14ts0k" width="560" height="315"></iframe><iframe src="//www.youtube.com/embed/guMSA3k4_DQ" width="560" height="315"></iframe></p>
+<p>&nbsp;&nbsp;</p>
+<hr />
+<p><span style="font-size: 24px; color: #000080;"></span></p>
+<p><span style="font-family: arial, helvetica, sans-serif; font-size: 16px; color: #000000;"><br /> </span></p>
+<p><span style="font-family: arial, helvetica, sans-serif; font-size: 24px; color: #000000;">&nbsp;</span></p>
+<p>&nbsp;</p>
+<p><span style="font-family: arial, helvetica, sans-serif; color: #000000; font-size: 18px;">IBEW Local 9 was established in 1892.&nbsp; We represent over 3000 men and women working for the City of Chicago, Chicago Park District, Chicago Transit Authority, City of Naperville, Metropolitan Water Reclamation District of Greater Chicago, Town of Cicero, Village of Oak Park, those performing outside electrical construction with the Middle States Electrical Contractors Association and the line clearance tree trimmers.</span></p>
+<p><span style="font-family: arial, helvetica, sans-serif; color: #000000; font-size: 18px;">The men and women of Local 9 are with you 24/7.&nbsp; They deliver power from the substation to your home.&nbsp; They are with you on your daily commute lighting your way and easing congestion on the Kennedy by controlling the reversable lanes and easing your ride on the subway and &ldquo;L&rdquo; trains. Local 9 members are keeping you and your family safe with traffic lights and signals as well as cameras and keeping your ever important cell reception available.&nbsp; Our line clearance tree trimmers keep the lines safe from overgrowing trees.&nbsp; And when Mother Nature storms in, the linemen of Local 9 battle the storms to have your power restored.&nbsp;</span></p>
+<p><span style="font-family: arial, helvetica, sans-serif; color: #000000; font-size: 18px;">There are countless ways the hard working members of Local 9 are working behind the scenes to keep the City of Chicago, Cook, Grundy, Kankakee and Will Counties powered up and safe.&nbsp; As you wait at a traffic signal, pass under a power line or feel safe in your brightly lit neighborhood remember to thank the members of IBEW Local 9.&nbsp;</span></p>
+<p><span style="font-family: arial, helvetica, sans-serif; font-size: 16px;"></span></p>
+        </div>
+    </div>
+    <div class="row footer">
+        <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+            <div class="col-lg-4 col-md-4 col-sm-12 col-xs-12 addressBox serif">
+                <p>
+                    <span id="companyAddressFooter">
+                        <span><img src='/images/logo.png' /></span>
+                        <br>
+                        <span id="companyAddressLine1Footer">
+                            7840 Graphics Drive
+                        </span>
+                        <br>
+                        <span id="companyAddressLine2Footer">
+                            Suite 100
+                        </span>
+                        <br>
+                        <span id="companyAddressLine3Footer">
+                            Tinley Park, IL 60477
+                        </span>
+                    </span>
+                </p>
+            </div>
+            <div class="col-lg-8 col-md-8 col-sm-12 col-xs-12 verbiageBox">
+                <p>
+                    <b><i>This website was built by UNION MEMBERS &ndash; <a href="https://www.webconnectivity.com/">Web Connectivity</a></i></b>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+
+	<script src="/js/main.js"></script>
+	<script src="/js/jquery.maskedinput.js"></script>
+	<script src="/js/jcarousellite_1.8.js"></script>
+
+</body>
+</html>

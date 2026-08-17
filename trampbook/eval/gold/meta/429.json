@@ -1,0 +1,21 @@
+{
+  "localNumber": 429,
+  "source_url": "https://www.ibew429.org/viewJobs/",
+  "fetch_url": "https://www.ibew429.org/viewJobs/",
+  "fetched_at": "2026-07-22T12:50:50-04:00",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.ibew429.org/viewJobs/",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 34108,
+  "sha256": "9ce1e332dbb7092bb41d6a232090fd267555f09d242d428b503fc125399e5f1c",
+  "error": null,
+  "elapsed_ms": 906,
+  "auth_signals": [
+    "login",
+    "member login",
+    "password",
+    "username"
+  ],
+  "ua": "IBEWJobBoardBot/1.0 (+gold-freeze; research; contact: tramp-workbook)"
+}

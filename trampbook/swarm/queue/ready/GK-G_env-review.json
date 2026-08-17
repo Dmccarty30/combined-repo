@@ -1,0 +1,27 @@
+{
+  "task_id": "GK-G_env-review",
+  "type": "gate_review",
+  "priority": "P0",
+  "gate": "G_env",
+  "depends_on": [
+    "P1.1b-env-ts-toolchain"
+  ],
+  "inputs": {
+    "evidence": [
+      "eval/reports/env_check.json",
+      "eval/reports/ts_smoke.json"
+    ]
+  },
+  "outputs_expected": [
+    "eval/reports/gate_report.json",
+    "swarm/status/swarm_status.json"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Gatekeeper",
+  "timebox_min": 30,
+  "parallelizable": false,
+  "objective": "Gatekeeper-only: PASS/FAIL G_env with documented deviations (crawl4ai .venv, pnpm).",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

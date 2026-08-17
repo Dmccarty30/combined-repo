@@ -1,0 +1,23 @@
+{
+  "task_id": "P1.1b-env-ts-toolchain",
+  "type": "env_bootstrap",
+  "priority": "P0",
+  "gate": "G_env",
+  "depends_on": [],
+  "inputs": {
+    "note": "pnpm broken on host; use npm/npx; add scrapers/** to tsconfig or tsx-only path",
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5"
+  },
+  "outputs_expected": [
+    "eval/reports/env_check.json",
+    "eval/reports/ts_smoke.json"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Baseline Runner",
+  "timebox_min": 45,
+  "parallelizable": true,
+  "objective": "Restore TS toolchain: npm/npx tsx smoke on shared schema + scrapers/catalog + adapters/base; document pnpm deviation.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

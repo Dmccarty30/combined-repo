@@ -1,0 +1,16 @@
+{
+  "localNumber": 176,
+  "source_url": "http://www.ibewlocal176.org/referral-system.html",
+  "fetch_url": "http://www.ibewlocal176.org/referral-system.html",
+  "fetched_at": "2026-07-22T12:51:02-04:00",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.ibewlocal176.org/referral-system.html",
+  "content_type": "text/html; charset=UTF-8",
+  "bytes": 77254,
+  "sha256": "e58eadf47cf0dda003ef0545c23924805a95e6472971e8feadc8d344cce56f08",
+  "error": null,
+  "elapsed_ms": 568,
+  "auth_signals": [],
+  "ua": "IBEWJobBoardBot/1.0 (+gold-freeze; research; contact: tramp-workbook)"
+}

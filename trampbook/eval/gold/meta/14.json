@@ -1,0 +1,20 @@
+{
+  "localNumber": 14,
+  "source_url": "http://www.ibew14.net/?zone=/unionactive/private_view_page.cfm&page=Report20Non2DUnion20Worksites",
+  "fetch_url": "http://www.ibew14.net/?zone=/unionactive/private_view_page.cfm&page=Report20Non2DUnion20Worksites",
+  "fetched_at": "2026-07-22T12:50:09-04:00",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://www.ibew14.net/index.cfm?zone=/unionactive/user_signup.cfm&authorize=noentry&area=/unionactive/private_view_page.cfm&page=Report20Non2DUnion20Worksites&CFID=80212493&CFTOKEN=2508d28e1324d851-6B518CBD-FB69-B36C-7A51514C2555AD58",
+  "content_type": "text/html;charset=UTF-8",
+  "bytes": 65662,
+  "sha256": "42114408710cc4fdf1728552ecdbef38cf7584322f0a7abf2e4cc4054c9f1c65",
+  "error": null,
+  "elapsed_ms": 1177,
+  "auth_signals": [
+    "login",
+    "password",
+    "username"
+  ],
+  "ua": "IBEWJobBoardBot/1.0 (+gold-freeze; research; contact: tramp-workbook)"
+}

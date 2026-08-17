@@ -1,0 +1,58 @@
+{
+  "source_file": "local_9.jpg",
+  "document_title": "IBEW Local Union No. 9 - Outside Construction Wages and Fringe Benefits",
+  "effective_period": "June 1, 2025 through May 30, 2026",
+  "wage_rates": [
+    { "classification": "General Foreman", "rate_per_hour": 75.43 },
+    { "classification": "Foreman", "rate_per_hour": 70.87 },
+    { "classification": "Journeyman/Lineman", "rate_per_hour": 64.58 },
+    { "classification": "Journeyman/Operator", "rate_per_hour": 64.58 },
+    { "classification": "Helper/Groundman", "rate_per_hour": 50.37 },
+    { "classification": "Storm Wire Watcher", "rate_per_hour": 52.31 },
+    { "classification": "Meter Technician", "rate_per_hour": 52.31 }
+  ],
+  "albat_apprentice_rate": {
+    "note": "Based upon the journeyman rate of $64.58 per hour",
+    "rates": [
+      { "class": "Class I", "hours": null, "percent": 60, "rate": 38.75 },
+      { "class": "Class II", "hours": 1000, "percent": 65, "rate": 41.98 },
+      { "class": "Class III", "hours": 2000, "percent": 70, "rate": 45.21 },
+      { "class": "Class IV", "hours": 3000, "percent": 75, "rate": 48.44 },
+      { "class": "Class V", "hours": 4000, "percent": 80, "rate": 51.66 },
+      { "class": "Class VI", "hours": 5000, "percent": 85, "rate": 54.89 },
+      { "class": "Class VII", "hours": 6000, "percent": 90, "rate": 58.12 }
+    ]
+  },
+  "apprentice_line_maintainer": {
+    "note": "Based upon the journeyman rate of $64.58 per hour",
+    "rates": [
+      { "level": "Apprentice 1", "hours": null, "percent": 40, "rate": 25.83 },
+      { "level": "Apprentice 2", "hours": 1000, "percent": 48, "rate": 31.00 },
+      { "level": "Apprentice 3", "hours": 2000, "percent": 56, "rate": 36.16 },
+      { "level": "Apprentice 4", "hours": 3000, "percent": 64, "rate": 41.33 },
+      { "level": "Apprentice 5", "hours": 4000, "percent": 72, "rate": 46.50 },
+      { "level": "Apprentice 6", "hours": 5000, "percent": 80, "rate": 51.66 },
+      { "level": "Apprentice 7", "hours": 6000, "percent": 85, "rate": 54.89 },
+      { "level": "Apprentice 8", "hours": 7000, "percent": 90, "rate": 58.12 },
+      { "level": "Full", "hours": 8000, "percent": 100, "rate": 64.58 }
+    ]
+  },
+  "fringe_benefits_package": {
+    "health_and_welfare_percent": 16.24,
+    "health_reimb_agreement_percent": 3.87,
+    "defined_benefit_pension_percent": 12.37,
+    "defined_contribution_pension_percent": 19.40,
+    "apprentice_and_journeyman_training_percent": 4.66,
+    "lmcc_percent": 0.00,
+    "administrative_maintenance_acct_percent": 0.12,
+    "oow_supplement_percent": 0.00,
+    "albat_percent": 1.00,
+    "nebf_percent": 3.00,
+    "total_benefits_package_percent": 60.66,
+    "working_dues_deduction_percent": 1.75
+  },
+  "contact": {
+    "address": "7840 Graphics Drive, Suite 100, Tinley Park, IL 60477",
+    "phone": "(708) 449-9000"
+  }
+}

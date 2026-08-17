@@ -1,0 +1,30 @@
+{
+  "source_file": "local_2.jpg",
+  "local_number": 2,
+  "document_title": "IBEW Local 2 Wage Sheet",
+  "ocr_engine": "Tesseract",
+  "average_confidence": 78.8,
+  "total_lines": 19,
+  "extracted_text": "CLASSIFICATIONS\n\nJourneyman Lineman or Cable Splicer,\nJourneyman Traffic Signal Technicians and\nSubstation Technician\n\n9/9/2024 9/1/2025 8/31/2026\n\n$55.65 $57.88 $60.20\n\nForernan =< = apa oe STA\n$65.60\n$55.65\na\n\nGroundman-Winch Driver $38.37 $39.90 $41.50\n$36.49 | $97.95 | $39.47\n| Ast sixmonths » emai aaa | ES2718 7 628.98 $30.14\n\n$30.90 $32.14 $33.43\n$36.49 | $37.95 | $39.47\n\nApprentice Lineman, Apprentice Traffic Signal\nTechnicians and Apprentice Substation\nTechnician:\n\n$40.52",
+  "lines": [
+    "CLASSIFICATIONS",
+    "Journeyman Lineman or Cable Splicer,",
+    "Journeyman Traffic Signal Technicians and",
+    "Substation Technician",
+    "9/9/2024 9/1/2025 8/31/2026",
+    "$55.65 $57.88 $60.20",
+    "Forernan =< = apa oe STA",
+    "$65.60",
+    "$55.65",
+    "a",
+    "Groundman-Winch Driver $38.37 $39.90 $41.50",
+    "$36.49 | $97.95 | $39.47",
+    "| Ast sixmonths » emai aaa | ES2718 7 628.98 $30.14",
+    "$30.90 $32.14 $33.43",
+    "$36.49 | $37.95 | $39.47",
+    "Apprentice Lineman, Apprentice Traffic Signal",
+    "Technicians and Apprentice Substation",
+    "Technician:",
+    "$40.52"
+  ]
+}

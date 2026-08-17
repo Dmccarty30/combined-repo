@@ -1,0 +1,118 @@
+{
+  "localNumber": "317",
+  "city": "Huntington",
+  "state": "WV",
+  "rawText": "FRINGE SUMMARY SHEET\nLOCAL UNION 317, IBEW\nAGREEMENT NO. 4-00-A\nUTILITY OUTSIDE POWER WORK AND\nHIGH TENSION PIPE TYPE CABLE WORK\nOUTSIDE POWER RATES\nClassifications WEST VA VA\n9/2/24 9/2/24\nForeman (110%) 46.92 45.18\nSub-Foreman (105%) 44.78 43.12\nForeman Hole Digging 42.65 41.07\nLineman, Journeyman 42.65 41.07\nSubstation Technician 42.65 41.07\nTransmission Technician 42.65 41.07\nCable Splicer 44.86 43.46\nI“ period (60% of J.L. Rate) 25.59 24.64\n2™ period (65% of J.L. Rate) 27.72 26.70\n3 period (70% of J.L. Rate) 29.86 28.75\n4\" period (75% of J.L. Rate) 31.99 30.80\n5\" period (80% of J.L. Rate) 34.12 32.86\n6\" period (85% of J.L. Rate) 36.25 34.91\n7 period (90% of J.L. Rate) 38.39 36.96\nTransmission Tech Apprentices\n1* step (60% of TT Rate) 25.59 24.64\n2™ step (70% of TT Rate) 29.86 28.75\n3 step (80% of TT Rate) 34.12 32.86\n4\" step (90% of TT Rate) 38.39 36.96\nEquipment Mechanic 31.53 29.45\nOperators\nNew Hires after 09/01/02\nOperator “C” 25.73 24.62\nOperator “B” 32.94 31.66\nOperator “A” 37.82 36.35\nWith current employer prior to 9/01/02 36.54 34.37\n| year or over\nLine Truck w/auger 28.86 26.54",
+  "sourceUrl": "https://unionpayscales.com/wp-content/uploads/wpforms/58-2a724d2baa1a9153973482db5971d7ce/Screenshot_20250818_085033_Messages-a0455fa7bf9f7ccc76849039ab91fff2.jpg",
+  "extractedAt": "2026-06-06T21:57:12.575Z",
+  "classifications": [
+    {
+      "classification": "Foreman (110%)",
+      "hourlyRate": "$46.92"
+    },
+    {
+      "classification": "Sub-Foreman (105%)",
+      "hourlyRate": "$44.78"
+    },
+    {
+      "classification": "Foreman Hole Digging",
+      "hourlyRate": "$42.65"
+    },
+    {
+      "classification": "Lineman, Journeyman",
+      "hourlyRate": "$42.65"
+    },
+    {
+      "classification": "Substation Technician",
+      "hourlyRate": "$42.65"
+    },
+    {
+      "classification": "Transmission Technician",
+      "hourlyRate": "$42.65"
+    },
+    {
+      "classification": "Cable Splicer",
+      "hourlyRate": "$44.86"
+    },
+    {
+      "classification": "Apprentice Lineman - 1st Period (60% of J.L. Rate)",
+      "hourlyRate": "$25.59"
+    },
+    {
+      "classification": "Apprentice Lineman - 2nd Period (65% of J.L. Rate)",
+      "hourlyRate": "$27.72"
+    },
+    {
+      "classification": "Apprentice Lineman - 3rd Period (70% of J.L. Rate)",
+      "hourlyRate": "$29.86"
+    },
+    {
+      "classification": "Apprentice Lineman - 4th Period (75% of J.L. Rate)",
+      "hourlyRate": "$31.99"
+    },
+    {
+      "classification": "Apprentice Lineman - 5th Period (80% of J.L. Rate)",
+      "hourlyRate": "$34.12"
+    },
+    {
+      "classification": "Apprentice Lineman - 6th Period (85% of J.L. Rate)",
+      "hourlyRate": "$36.25"
+    },
+    {
+      "classification": "Apprentice Lineman - 7th Period (90% of J.L. Rate)",
+      "hourlyRate": "$38.39"
+    },
+    {
+      "classification": "Transmission Tech Apprentice - 1st Step (60% of TT Rate)",
+      "hourlyRate": "$25.59"
+    },
+    {
+      "classification": "Transmission Tech Apprentice - 2nd Step (70% of TT Rate)",
+      "hourlyRate": "$29.86"
+    },
+    {
+      "classification": "Transmission Tech Apprentice - 3rd Step (80% of TT Rate)",
+      "hourlyRate": "$34.12"
+    },
+    {
+      "classification": "Transmission Tech Apprentice - 4th Step (90% of TT Rate)",
+      "hourlyRate": "$38.39"
+    },
+    {
+      "classification": "Equipment Mechanic",
+      "hourlyRate": "$31.53"
+    },
+    {
+      "classification": "Operator C (New Hires after 09/01/02)",
+      "hourlyRate": "$25.73"
+    },
+    {
+      "classification": "Operator B (New Hires after 09/01/02)",
+      "hourlyRate": "$32.94"
+    },
+    {
+      "classification": "Operator A (New Hires after 09/01/02)",
+      "hourlyRate": "$37.82"
+    },
+    {
+      "classification": "Operator A (Current Employer Prior to 9/01/02, 1 Year or Over)",
+      "hourlyRate": "$36.54"
+    },
+    {
+      "classification": "Line Truck w/Auger",
+      "hourlyRate": "$28.86"
+    }
+  ],
+  "contractInfo": {
+    "effectiveDate": "9/2/2024",
+    "agreementType": "CBA",
+    "agreementNumber": "4-00-A",
+    "local": "317",
+    "scope": "Utility Outside Power Work and High Tension Pipe Type Cable Work",
+    "statesCovered": [
+      "West Virginia",
+      "Virginia"
+    ],
+    "note": "Rates shown are West Virginia (primary jurisdiction). Virginia rates also listed: Foreman $45.18, Sub-Foreman $43.12, Foreman Hole Digging $41.07, Journeyman Lineman $41.07, Substation Technician $41.07, Transmission Technician $41.07, Cable Splicer $43.46, Apprentice periods 1-7: $24.64/$26.70/$28.75/$30.80/$32.86/$34.91/$36.96, TT Apprentices 1-4: $24.64/$28.75/$32.86/$36.96, Equipment Mechanic $29.45, Operator C $24.62, Operator B $31.66, Operator A (new hire) $36.35, Operator A (legacy) $34.37, Line Truck w/auger $26.54. Document titled 'Fringe Summary Sheet' but no separate fringe benefit amounts (pension, health/welfare, NEBF, annuity, per diem, vacation, dues) are listed in the provided text."
+  }
+}

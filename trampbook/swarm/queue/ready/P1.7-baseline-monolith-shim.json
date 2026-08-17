@@ -1,0 +1,27 @@
+{
+  "task_id": "P1.7-baseline-monolith-shim",
+  "type": "baseline_run",
+  "priority": "P1",
+  "gate": "G_baseline_complete",
+  "depends_on": [
+    "P1.1-baseline-harness"
+  ],
+  "inputs": {
+    "unit": "monolith",
+    "engine": "server/jobCallsScraper.ts",
+    "mode": "frozen_html",
+    "criteria_hash": "sha256:b705e284e11a4151b4ef44eb1f47a9649831e925c907e7fdd8226a4b6a964da5"
+  },
+  "outputs_expected": [
+    "eval/tools/run_monolith_shim.ts",
+    "eval/runs/baseline/monolith/<run_id>/listings.jsonl"
+  ],
+  "attempt": 0,
+  "max_attempts": 3,
+  "status": "ready",
+  "assignee_role": "Baseline Runner",
+  "timebox_min": 120,
+  "parallelizable": false,
+  "objective": "Normalization shim: JobCall \u2192 NormalizedJobListing; gold frozen run.",
+  "enqueued_at": "2026-07-22T13:03:04-04:00"
+}

@@ -1,0 +1,2200 @@
+[
+  {
+    "localNumber": 1,
+    "city": "St. Louis",
+    "state": "MO",
+    "jobBoardUrl": "https://click.actionnetwork.org/ss/c/u001.jTd4CJP2oHMhBHdrjS9uug4kEnwpA-gLwePON3pmaZXiX4qxClXGWsH-jnQfg0K9UEm8ZJ6LTLu4LzNm5VqqUEdnwYUIlBvew175ga1chBSgOsWy-mQspGq88AJzsa3JOEqoGkGyz32cYFNMdomvmUpk4Nr-8myaF7int23pRlh1dPjC88dwStUqMnbdfFYKASDqw7jLVj_Kzoqmfc5OnACrcwEIb4ndD9KHP9Pi5gx5SrJ0FpOF80dERNtzkZdXGF-GsKsaoE5AxdnMC5xN6w/486/4lxSSAm2Ryi2ouGlSvygyw/h0/h001.9QsQDpoj6KItGsh9DE9vtwY18s20pr7DEnJqYM5inp4",
+    "website": "http://www.ibewlocal1.org"
+  },
+  {
+    "localNumber": 2,
+    "city": "ST. LOUIS",
+    "state": "MISSOURI",
+    "jobBoardUrl": "https://members.ibew2.org/?requestedAction=workeropenjobs",
+    "website": "http://www.ibew2.org/"
+  },
+  {
+    "localNumber": 3,
+    "city": "FLUSHING",
+    "state": "NEW YORK",
+    "jobBoardUrl": "https://local3ibew.org/",
+    "website": "https://local3ibew.org/"
+  },
+  {
+    "localNumber": 5,
+    "city": "Pittsburgh",
+    "state": "PA",
+    "jobBoardUrl": "https://members.ibew5.org/wsiscript/jobrefisapi.dll/",
+    "website": "http://www.ibew5.org"
+  },
+  {
+    "localNumber": 6,
+    "city": "San Francisco",
+    "state": "CA",
+    "jobBoardUrl": "http://www.ibew6.org/?zone=/unionactive/view_page.cfm&page=Dispatch20Procedures",
+    "website": "http://www.ibew6.org"
+  },
+  {
+    "localNumber": 7,
+    "city": "Springfield",
+    "state": "MA",
+    "jobBoardUrl": "https://aflcio.org/2026/7/20/making-things-better-all-us-working-people-weekly-list",
+    "website": "http://www.ibewlocal7.com"
+  },
+  {
+    "localNumber": 8,
+    "city": "---",
+    "state": "MI",
+    "jobBoardUrl": "http://www.ibew8.org/?zone=/unionactive/view_page.cfm&page=Referral",
+    "website": "http://www.ibew8.org"
+  },
+  {
+    "localNumber": 9,
+    "city": "CHICAGO",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "https://www.ibew9.org/",
+    "website": "http://www.ibew9.org"
+  },
+  {
+    "localNumber": 11,
+    "city": "Los Angeles",
+    "state": "CA",
+    "jobBoardUrl": "http://www.ibew11.org/contractors-network",
+    "website": "http://www.ibew11.org"
+  },
+  {
+    "localNumber": 12,
+    "city": "PUEBLO",
+    "state": "COLORADO",
+    "jobBoardUrl": "https://ibew12.org/wordpress/?page_id=121",
+    "website": "http://www.ibew12.org"
+  },
+  {
+    "localNumber": 13,
+    "city": "Burlington",
+    "state": "IA",
+    "jobBoardUrl": "https://www.ibewlocal13.com/referral-policy",
+    "website": "http://www.ibewlocal13.com"
+  },
+  {
+    "localNumber": 14,
+    "city": "---",
+    "state": "IA",
+    "jobBoardUrl": "http://www.ibew14.net/?zone=/unionactive/private_view_page.cfm&page=Report20Non2DUnion20Worksites",
+    "website": "http://www.ibew14.net"
+  },
+  {
+    "localNumber": 15,
+    "city": "Downers Grove",
+    "state": "IL",
+    "jobBoardUrl": "https://www.ibewlocal15.org/copy-of-job-bidding",
+    "website": "http://www.ibewlocal15.org"
+  },
+  {
+    "localNumber": 16,
+    "city": "EVANSVILLE",
+    "state": "KENTUCKY",
+    "jobBoardUrl": "https://www.ibewlocal16.com/Home/",
+    "website": "http://www.ibewlocal16.com"
+  },
+  {
+    "localNumber": 17,
+    "city": "DETROIT",
+    "state": "MICHIGAN",
+    "jobBoardUrl": "https://www.ibewlocal17.org/?zone=/unionactive/view_article.cfm&HomeID=848083",
+    "website": "https://www.ibewlocal17.org/"
+  },
+  {
+    "localNumber": 18,
+    "city": "Los Angeles",
+    "state": "CA",
+    "jobBoardUrl": "https://www.linkedin.com/company/local-union-18-international-brotherhood-of-electrical-workers/about/",
+    "website": "http://www.ibewlocal18.org"
+  },
+  {
+    "localNumber": 19,
+    "city": "Aurora",
+    "state": "IL",
+    "jobBoardUrl": "https://www.laborandemploymentlaw.com/",
+    "website": "http://www.ibew19.org"
+  },
+  {
+    "localNumber": 20,
+    "city": "Dallas-Fort Worth",
+    "state": "TX",
+    "jobBoardUrl": "http://www.ibew20.org/job-calls",
+    "website": "http://www.ibew20.org"
+  },
+  {
+    "localNumber": 22,
+    "city": "---",
+    "state": "IA",
+    "jobBoardUrl": "https://nebraskaexaminer.com/2025/01/23/lawmakers-offer-working-families-agenda-as-answer-to-nebraska-culture-war-bills/",
+    "website": "http://www.ibew22.org"
+  },
+  {
+    "localNumber": 23,
+    "city": "St. Paul",
+    "state": "MN",
+    "jobBoardUrl": "http://www.ibew23.org/index.cfm?zone=/unionactive/form_page.cfm&formID=109426",
+    "website": "http://www.ibew23.org"
+  },
+  {
+    "localNumber": 24,
+    "city": "Baltimore",
+    "state": "MD",
+    "jobBoardUrl": "http://www.ibewlocal24.org/availablejobsbaltimore/",
+    "website": "http://www.ibewlocal24.org"
+  },
+  {
+    "localNumber": 25,
+    "city": "Long Island",
+    "state": "NY",
+    "jobBoardUrl": "https://jobref.ibew25.org/wsiscript/jobref.dll/",
+    "website": "http://www.ibew25.org"
+  },
+  {
+    "localNumber": 34,
+    "city": "BARTONVILLE",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "https://referral.ibew34.org/wsiscript/jobrefisapi.dll/",
+    "website": "http://www.ibew34.org/"
+  },
+  {
+    "localNumber": 35,
+    "city": "Hartford",
+    "state": "CT",
+    "jobBoardUrl": "http://www.ibewlocal35.org/content/about-so-called-right-work-legislation",
+    "website": "http://www.ibewlocal35.org"
+  },
+  {
+    "localNumber": 36,
+    "city": "Rochester",
+    "state": "NY",
+    "jobBoardUrl": "https://www.ibew.org/articles/24ElectricalWorker/EW2410/index.html",
+    "website": "http://www.ibew36.org"
+  },
+  {
+    "localNumber": 37,
+    "city": "FREDERICTON",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew37.com/"
+  },
+  {
+    "localNumber": 42,
+    "city": "HARTFORD",
+    "state": "CONNETICUT",
+    "jobBoardUrl": "https://www.ibewlocal42.com/index.cfm?zone=/unionactive/view_page.cfm&page=Officers2FStaff",
+    "website": "https://www.ibewlocal42.com/index.cfm"
+  },
+  {
+    "localNumber": 44,
+    "city": "BUTTE",
+    "state": "MONTANA",
+    "jobBoardUrl": "http://www.ibew44.org/?zone=/unionactive/view_page.cfm&page=Employment20Opportunities",
+    "website": "http://www.ibew44.org/"
+  },
+  {
+    "localNumber": 45,
+    "city": "Hollywood",
+    "state": "CA",
+    "jobBoardUrl": "https://aflcio.org/2026/4/27/get-know-afl-cios-affiliates-united-steelworkers",
+    "website": "http://www.ibew45.org"
+  },
+  {
+    "localNumber": 46,
+    "city": "Seattle",
+    "state": "WA",
+    "jobBoardUrl": "https://www.ibew46.net/members/jobref.dll/",
+    "website": "http://www.ibew46.org"
+  },
+  {
+    "localNumber": 47,
+    "city": "RIVERSIDE",
+    "state": "CALIFORNIA",
+    "jobBoardUrl": "https://ibew47.org/job-hotline",
+    "website": "https://ibew47.org/"
+  },
+  {
+    "localNumber": 48,
+    "city": "Portland",
+    "state": "OR",
+    "jobBoardUrl": "https://www.ibew48.com/members/dispatchers-report/",
+    "website": "http://www.ibew48.com"
+  },
+  {
+    "localNumber": 50,
+    "city": "Richmond",
+    "state": "VA",
+    "jobBoardUrl": "http://http://www.wvinsurance.gov/Workers-Compensation/Forms-WC",
+    "website": "http://www.ibew50.org"
+  },
+  {
+    "localNumber": 51,
+    "city": "SPRINGFIELD",
+    "state": "MISSOURI",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew51.org/"
+  },
+  {
+    "localNumber": 53,
+    "city": "KANSAS CITY",
+    "state": "MISSOURI",
+    "jobBoardUrl": "https://members.ibewlocal53.org/workeropenjobs",
+    "website": "https://www.ibewlocal53.org/"
+  },
+  {
+    "localNumber": 55,
+    "city": "DES MOINES",
+    "state": "IOWA",
+    "jobBoardUrl": "http://ibew55.org/out-of-work-book/",
+    "website": "http://ibew55.org/"
+  },
+  {
+    "localNumber": 57,
+    "city": "SALT LAKE CITY",
+    "state": "UTAH",
+    "jobBoardUrl": "https://www.ibew57.com/index.cfm?zone=/unionactive/jobcalls_view.cfm",
+    "website": "https://www.ibew57.com/"
+  },
+  {
+    "localNumber": 60,
+    "city": "San Antonio",
+    "state": "TX",
+    "jobBoardUrl": "https://www.youtube.com/user/TheElectricalWorker",
+    "website": "http://www.ibewlu60.org"
+  },
+  {
+    "localNumber": 64,
+    "city": "Youngstown",
+    "state": "OH",
+    "jobBoardUrl": "https://ibew64.org/organize-workplace/",
+    "website": "http://www.ibew64.org"
+  },
+  {
+    "localNumber": 66,
+    "city": "HOUSTON",
+    "state": "TEXAS",
+    "jobBoardUrl": "https://ibew66.com/jobcalls/",
+    "website": "https://ibew66.com/Home/"
+  },
+  {
+    "localNumber": 68,
+    "city": "Denver",
+    "state": "CO",
+    "jobBoardUrl": "https://ibewlu68.com/job-board/",
+    "website": "http://www.ibewlu68.com"
+  },
+  {
+    "localNumber": 70,
+    "city": "WASHINTON",
+    "state": "D.C.",
+    "jobBoardUrl": "https://www.ibew70.us/index.cfm?zone=/unionactive/view_page.cfm&page=JOB20BOARD",
+    "website": "https://www.ibew70.us/index.cfm"
+  },
+  {
+    "localNumber": 71,
+    "city": "COLUMBUS",
+    "state": "OHIO",
+    "jobBoardUrl": "https://www.ibew71.org/AvailableJobs/",
+    "website": "https://www.ibew71.org/"
+  },
+  {
+    "localNumber": 72,
+    "city": "Waco",
+    "state": "TX",
+    "jobBoardUrl": "https://www.facebook.com/electricalworkerswaco",
+    "website": "http://www.ibewlu72.com"
+  },
+  {
+    "localNumber": 73,
+    "city": "---",
+    "state": "ID",
+    "jobBoardUrl": "http://www.ibew73.org/?zone=/unionactive/private_view_page.cfm&page=Dispatch20and20Job20Opportunities20",
+    "website": "http://www.ibew73.org"
+  },
+  {
+    "localNumber": 76,
+    "city": "Tacoma",
+    "state": "WA",
+    "jobBoardUrl": "https://members.ibew76.org/wsiscript/jobrefisapi.dll/",
+    "website": "http://www.ibew76.org"
+  },
+  {
+    "localNumber": 77,
+    "city": "SEATTLE",
+    "state": "WASHINGTON",
+    "jobBoardUrl": "https://ibew77.workingsystems.com/workeropenjobs?contentonly=T",
+    "website": "http://www.ibew77.com/"
+  },
+  {
+    "localNumber": 80,
+    "city": "NORFOLK",
+    "state": "VIRGINIA",
+    "jobBoardUrl": "https://ibew80.workingsystems.com/?requestedAction=workeropenjobs",
+    "website": "https://www.ibew80.com/"
+  },
+  {
+    "localNumber": 84,
+    "city": "ATLANTA",
+    "state": "GEORGIA",
+    "jobBoardUrl": "https://ibew84.workingsystems.com/workeropenjobs",
+    "website": "https://www.ibewlocal84.org/"
+  },
+  {
+    "localNumber": 89,
+    "city": "SEATTLE",
+    "state": "WASHINGTON",
+    "jobBoardUrl": "https://ibew89.com/",
+    "website": "https://www.ibew89.org/"
+  },
+  {
+    "localNumber": 90,
+    "city": "New Haven",
+    "state": "CT",
+    "jobBoardUrl": "http://www.ibewlocal90.org/content/so-called-right-work-legislation-connecticut",
+    "website": "http://www.ibewlocal90.org"
+  },
+  {
+    "localNumber": 95,
+    "city": "---",
+    "state": "KS",
+    "jobBoardUrl": "http://www.ibewlocal95.com/index.cfm?zone=/unionactive/guestbook_form_060907.cfm",
+    "website": "http://www.ibewlocal95.com"
+  },
+  {
+    "localNumber": 99,
+    "city": "---",
+    "state": "MA",
+    "jobBoardUrl": "http://www.ibew99.org/benefits-worker",
+    "website": "http://www.ibew99.org"
+  },
+  {
+    "localNumber": 100,
+    "city": "Fresno",
+    "state": "CA",
+    "jobBoardUrl": "http://www.ibew100.org/?zone=/unionactive/view_page.cfm&page=Job20Calls202",
+    "website": "http://www.ibew100.org"
+  },
+  {
+    "localNumber": 102,
+    "city": "PATERSON",
+    "state": "NEW JERSEY",
+    "jobBoardUrl": "https://www.ibew102.org/",
+    "website": "https://www.ibew102.org/"
+  },
+  {
+    "localNumber": 103,
+    "city": "Boston",
+    "state": "MA",
+    "jobBoardUrl": "https://ibew103.com/wp-content/plugins/instagram-feed/vendor/smashballoon/framework/Packages/Blocks/css/sb-elementor.css?ver=1.0.0",
+    "website": "http://www.the103advantage.com"
+  },
+  {
+    "localNumber": 104,
+    "city": "BOSTON",
+    "state": "MASSACHUSETTS",
+    "jobBoardUrl": "https://ibew104.org/ibew-local-104-referral/current-open-calls/",
+    "website": "https://www.ibew104.org/"
+  },
+  {
+    "localNumber": 105,
+    "city": "HAMILTON",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew105.com/"
+  },
+  {
+    "localNumber": 108,
+    "city": "Tampa",
+    "state": "FL",
+    "jobBoardUrl": "https://www.techradar.com/pro/the-world-of-work-is-changing-fast-barely-any-workers-think-their-job-is-safe-as-worries-about-ai-refuse-to-go-away",
+    "website": "http://www.ibew108.org"
+  },
+  {
+    "localNumber": 109,
+    "city": "Rock Island",
+    "state": "IL",
+    "jobBoardUrl": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%22bd37c1da-5844-40fb-91d5-7b16b8b00cfe%22%3A%22264%22%2C%22b976560c-3122-4351-878f-453f337b7245%22%3A%221358%22%2C%2252d47087-aa23-46d7-b773-5ab6939f555b%22%3A%221154%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldIgnoreWidgetsPageData%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery&blocksBuilderManifestGeneratorVersion=1.129.0&commonConfig=%7B%22siteRevision%22%3A%224%22%2C%22branchId%22%3A%22e69270e0-3234-4fb9-8762-4c10c89ef781%22%7D&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5507.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.ibew109.com&fileId=f542c7d7.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=66c98eec-49c4-43f9-995d-4560a9adcf7c&module=thunderbolt-features&originalLanguage=en&pageId=6fb91a_92a2d05689871c3e7b9765c392aa3ab5_3.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15311.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15311.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=dbf0dae1-0e33-487d-8bf1-275187b19221&siteRevision=4&staticHTMLComponentUrl=https%3A%2F%2Fwww-ibew109-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+    "website": "http://www.ibew109.com"
+  },
+  {
+    "localNumber": 110,
+    "city": "St. Paul",
+    "state": "MN",
+    "jobBoardUrl": "https://workdayminnesota.org/",
+    "website": "http://www.ibew110.org"
+  },
+  {
+    "localNumber": 111,
+    "city": "DENVER",
+    "state": "COLORADO",
+    "jobBoardUrl": "https://www.ibew111.org/dispatch",
+    "website": "https://www.ibew111.org/"
+  },
+  {
+    "localNumber": 112,
+    "city": "---",
+    "state": "OR",
+    "jobBoardUrl": "http://www.ibewlu112.com/?zone=/unionactive/view_page.cfm&page=JOB20LISTINGS20",
+    "website": "http://www.ibewlu112.com"
+  },
+  {
+    "localNumber": 113,
+    "city": "COLORADO SPRINGS",
+    "state": "COLORADO",
+    "jobBoardUrl": "https://ibew113.com/job-board/",
+    "website": "https://www.ibew113.com/"
+  },
+  {
+    "localNumber": 115,
+    "city": "KINGSTON",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew115.com/"
+  },
+  {
+    "localNumber": 120,
+    "city": "LONDON",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew120.ca/"
+  },
+  {
+    "localNumber": 125,
+    "city": "PORTLAND",
+    "state": "OREGON",
+    "jobBoardUrl": "https://www.ibew125.com/index.cfm?zone=/unionactive/view_article.cfm&HomeID=710029&page=Dispatch",
+    "website": "https://www.ibew125.com/"
+  },
+  {
+    "localNumber": 126,
+    "city": "PHILADELPHIA",
+    "state": "PENNSYLVANIA",
+    "jobBoardUrl": "https://www.ibewlu126.com/REGISTRATION/",
+    "website": "https://www.ibewlu126.com/"
+  },
+  {
+    "localNumber": 129,
+    "city": "Lorain",
+    "state": "OH",
+    "jobBoardUrl": "https://www.instagram.com/explore/tags/internationalbrotherhoodofelectricalworkers/",
+    "website": "http://www.ibew129.org"
+  },
+  {
+    "localNumber": 130,
+    "city": "New Orleans",
+    "state": "LA",
+    "jobBoardUrl": "https://ibewlu130.com/wp-content/plugins/wp-job-manager/assets/dist/css/job-listings.css?ver=598383a28ac5f9f156e4",
+    "website": "http://www.ibewlu130.com"
+  },
+  {
+    "localNumber": 134,
+    "city": "Chicago",
+    "state": "IL",
+    "jobBoardUrl": "http://www.lu134.org/?zone=/unionactive/view_page.cfm&page=Referrals",
+    "website": "http://www.lu134.org"
+  },
+  {
+    "localNumber": 136,
+    "city": "Birmingham",
+    "state": "AL",
+    "jobBoardUrl": "http://www.ibew136.org/job-updates",
+    "website": "http://www.ibew136.org"
+  },
+  {
+    "localNumber": 139,
+    "city": "Elmira",
+    "state": "NY",
+    "jobBoardUrl": "https://ibew139.com/job-site-accident/",
+    "website": "http://www.ibew139.com"
+  },
+  {
+    "localNumber": 141,
+    "city": "WHEELING",
+    "state": "WEST VIRGINIA",
+    "jobBoardUrl": "https://www.ibew141.org/opencallouts/",
+    "website": "https://www.ibew141.org/"
+  },
+  {
+    "localNumber": 143,
+    "city": "Harrisburg",
+    "state": "PA",
+    "jobBoardUrl": "https://ibewlocal143.org/so-called-right-to-work/",
+    "website": "http://www.ibewlocal143.org"
+  },
+  {
+    "localNumber": 145,
+    "city": "MOLINE",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "https://www.ibewlocal145.com/",
+    "website": "https://www.ibewlocal145.com/"
+  },
+  {
+    "localNumber": 146,
+    "city": "DECATUR",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "https://ibew146.com/jobcalls/",
+    "website": "http://www.ibew146.com/"
+  },
+  {
+    "localNumber": 150,
+    "city": "Waukegan",
+    "state": "IL",
+    "jobBoardUrl": "https://jobs.ibew150.org:4443/scripts/jobref.dll/",
+    "website": "http://www.ibew150.org"
+  },
+  {
+    "localNumber": 153,
+    "city": "South Bend",
+    "state": "IN",
+    "jobBoardUrl": "http://www.ibew153.com/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibew153.com"
+  },
+  {
+    "localNumber": 158,
+    "city": "---",
+    "state": "MI",
+    "jobBoardUrl": "http://www.ibew158.com/?zone=/unionactive/view_page.cfm&page=Electrician20Jobs",
+    "website": "http://www.ibew158.com"
+  },
+  {
+    "localNumber": 159,
+    "city": "Madison",
+    "state": "WI",
+    "jobBoardUrl": "https://members.ibew159.org/members/jobrefisapi.dll/ChargeStatus",
+    "website": "http://www.ibew159.org"
+  },
+  {
+    "localNumber": 160,
+    "city": "PLYMOUTH",
+    "state": "MINNESOTA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew160.org/"
+  },
+  {
+    "localNumber": 163,
+    "city": "Wilkes-Barre",
+    "state": "PA",
+    "jobBoardUrl": "https://www.ibew163.org/skilled-workforce/",
+    "website": "http://www.ibew163.org"
+  },
+  {
+    "localNumber": 164,
+    "city": "PARAMUS",
+    "state": "NEW JERSEY",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew164.org/"
+  },
+  {
+    "localNumber": 175,
+    "city": "CHATTANOOOGA",
+    "state": "TENNESSEE",
+    "jobBoardUrl": "https://ibew175.unionworx.cloud/",
+    "website": "https://www.ibew175.org/"
+  },
+  {
+    "localNumber": 176,
+    "city": "Joliet",
+    "state": "IL",
+    "jobBoardUrl": "http://www.ibewlocal176.org/referral-system.html",
+    "website": "http://www.ibewlocal176.org"
+  },
+  {
+    "localNumber": 177,
+    "city": "JACKSONVILLE",
+    "state": "FLORIDA",
+    "jobBoardUrl": "https://ibew177.org/",
+    "website": "https://www.ibew177.org/"
+  },
+  {
+    "localNumber": 180,
+    "city": "Vallejo",
+    "state": "CA",
+    "jobBoardUrl": "http://www.ibewlu180.org/index.cfm?zone=/unionactive/jobcalls_view.cfm",
+    "website": "http://www.ibewlu180.org"
+  },
+  {
+    "localNumber": 191,
+    "city": "Everett",
+    "state": "WA",
+    "jobBoardUrl": "http://www.ibew191.com/?zone=/unionactive/view_page.cfm&page=Dispatch",
+    "website": "http://www.ibew191.com"
+  },
+  {
+    "localNumber": 193,
+    "city": "SPRINGFIELD",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "https://www.ibew193.com/OpenJobs",
+    "website": "https://www.ibew193.com/"
+  },
+  {
+    "localNumber": 194,
+    "city": "SHREVEPORT",
+    "state": "LOUISIANA",
+    "jobBoardUrl": "http://www.ibew194.org/?zone=/unionactive/view_page.cfm&page=Dispatch20and20Jobline",
+    "website": "http://www.ibew194.org/"
+  },
+  {
+    "localNumber": 196,
+    "city": "HUNTLEY",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "https://www.ibew196.com/?zone=/unionactive/view_article.cfm&HomeID=907698&page=Job20Board",
+    "website": "https://www.ibew196.com/"
+  },
+  {
+    "localNumber": 197,
+    "city": "BLOOMINGTON",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "https://www.ibew197.org/posted_job_calls/",
+    "website": "http://www.ibew197.org/"
+  },
+  {
+    "localNumber": 204,
+    "city": "Cedar Rapids",
+    "state": "IA",
+    "jobBoardUrl": "https://www.techradar.com/pro/the-world-of-work-is-changing-fast-barely-any-workers-think-their-job-is-safe-as-worries-about-ai-refuse-to-go-away",
+    "website": "http://www.ibew204.com"
+  },
+  {
+    "localNumber": 206,
+    "city": "HELENA",
+    "state": "MONTANA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew206.org/"
+  },
+  {
+    "localNumber": 220,
+    "city": "FORT WORTH",
+    "state": "TEXAS",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibewlu220.com/"
+  },
+  {
+    "localNumber": 222,
+    "city": "REDDICK",
+    "state": "FLORIDA",
+    "jobBoardUrl": "https://www.ibew222.org/?zone=/unionactive/view_page.cfm&page=Open20Calls",
+    "website": "https://www.ibew222.org/"
+  },
+  {
+    "localNumber": 226,
+    "city": "Topeka",
+    "state": "KS",
+    "jobBoardUrl": "http://www.ibew226.com/jobsandresigns/",
+    "website": "http://www.ibew226.com"
+  },
+  {
+    "localNumber": 229,
+    "city": "York",
+    "state": "PA",
+    "jobBoardUrl": "http://www.ibew229.org/content/about-so-called-right-work-legislation",
+    "website": "http://www.ibew229.org"
+  },
+  {
+    "localNumber": 233,
+    "city": "Helena",
+    "state": "MT",
+    "jobBoardUrl": "http://www.ibew233.org/?zone=/unionactive/view_page.cfm&page=Upcoming20Jobs",
+    "website": "http://www.ibew233.org"
+  },
+  {
+    "localNumber": 234,
+    "city": "Castroville",
+    "state": "CA",
+    "jobBoardUrl": "https://ibew234.org/workers-compension/",
+    "website": "http://www.ibew234.org"
+  },
+  {
+    "localNumber": 237,
+    "city": "Niagara Falls",
+    "state": "NY",
+    "jobBoardUrl": "https://www.ibew237.com/work-outlook",
+    "website": "http://www.ibew237.com"
+  },
+  {
+    "localNumber": 238,
+    "city": "ASHEVILLE",
+    "state": "NORTH CAROLINA",
+    "jobBoardUrl": "http://www.ibew238.org/?zone=/unionactive/view_page.cfm&page=Local2023820Jobs20board",
+    "website": "http://www.ibew238.org"
+  },
+  {
+    "localNumber": 242,
+    "city": "Duluth",
+    "state": "MN",
+    "jobBoardUrl": "http://www.ibew242.org/css/Referral.css",
+    "website": "http://www.ibew242.org"
+  },
+  {
+    "localNumber": 245,
+    "city": "ROSSFORD",
+    "state": "OHIO",
+    "jobBoardUrl": "https://www.ibew245.com/?zone=/unionactive/view_page.cfm&page=Job20Board",
+    "website": "https://www.ibew245.com/"
+  },
+  {
+    "localNumber": 252,
+    "city": "Ann Arbor",
+    "state": "MI",
+    "jobBoardUrl": "http://www.ibew252.org/work-calls-nm",
+    "website": "http://www.ibew252.org"
+  },
+  {
+    "localNumber": 254,
+    "city": "CALGARY",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew254.ca/"
+  },
+  {
+    "localNumber": 258,
+    "city": "VANCOUVER",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew258.bc.ca/"
+  },
+  {
+    "localNumber": 265,
+    "city": "Lincoln",
+    "state": "NE",
+    "jobBoardUrl": "https://play.google.com/store/apps/details?id=com.workingsystems.apps.lpmobile&amp;pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1",
+    "website": "http://www.ibew265.org"
+  },
+  {
+    "localNumber": 266,
+    "city": "Phoenix",
+    "state": "AZ",
+    "jobBoardUrl": "http://www.ibewlocal266.org/?zone=/unionactive/private_view_page.cfm&page=Legal20Referral20Services",
+    "website": "http://www.ibewlocal266.org"
+  },
+  {
+    "localNumber": 269,
+    "city": "TRENTON",
+    "state": "NEW JERSEY",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew269.com/"
+  },
+  {
+    "localNumber": 270,
+    "city": "OAK RIDGE",
+    "state": "TENNESSEE",
+    "jobBoardUrl": "https://www.ibewlocal270.org/jobs",
+    "website": "https://www.ibewlocal270.org/"
+  },
+  {
+    "localNumber": 275,
+    "city": "Muskegon",
+    "state": "MI",
+    "jobBoardUrl": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2213d21c63-b5ec-5912-8397-c3a5ddb27a97%22%3A%22440%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldIgnoreWidgetsPageData%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5507.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.ibew275.org&fileId=963204a1.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=2d087052-791b-4977-88ce-2cbd621b0a4b&module=thunderbolt-features&originalLanguage=en&pageId=1212ac_24b3218de66fd5c111a761ab74129e26_943.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15321.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15321.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=1ac5c143-35b1-47f9-ab96-10e833420667&siteRevision=943&staticHTMLComponentUrl=https%3A%2F%2Fwww-ibew275-org.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+    "website": "http://www.ibew275.org"
+  },
+  {
+    "localNumber": 278,
+    "city": "CORPUS CRISTI",
+    "state": "TEXAS",
+    "jobBoardUrl": "https://www.ibew278.com/dispatch.aspx?zone=dispatch&pID=7475",
+    "website": "https://www.ibew278.com/"
+  },
+  {
+    "localNumber": 280,
+    "city": "Salem",
+    "state": "OR",
+    "jobBoardUrl": "http://www.ibew280.org/organize/organize-your-workplace",
+    "website": "http://www.ibew280.org"
+  },
+  {
+    "localNumber": 288,
+    "city": "Waterloo",
+    "state": "IA",
+    "jobBoardUrl": "http://www.ibew288.org/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibew288.org"
+  },
+  {
+    "localNumber": 291,
+    "city": "BOISE",
+    "state": "IDAHO",
+    "jobBoardUrl": "https://www.ibew291.org/?zone=/unionactive/view_page.cfm&page=Job20Postings",
+    "website": "https://www.ibew291.org/"
+  },
+  {
+    "localNumber": 292,
+    "city": "Minneapolis",
+    "state": "MN",
+    "jobBoardUrl": "https://www.ibew292.org/wp-content/plugins/woocommerce-gateway-authorize-net-aim/vendor/skyverge/wc-plugin-framework/woocommerce/payment-gateway/assets/css/frontend/sv-wc-payment-gateway-payment-form.min.css?ver=5.3.0",
+    "website": "http://www.ibew292.org"
+  },
+  {
+    "localNumber": 295,
+    "city": "LITTLEROCK",
+    "state": "ARKANSAS",
+    "jobBoardUrl": "https://ibew295.unionworx.cloud/job-calls",
+    "website": "https://www.ibew295.org/"
+  },
+  {
+    "localNumber": 300,
+    "city": "Montpelier",
+    "state": "VT",
+    "jobBoardUrl": "http://www.ibewlocal300.org/where-we-work/",
+    "website": "http://www.ibewlocal300.org"
+  },
+  {
+    "localNumber": 301,
+    "city": "NASH",
+    "state": "TEXAS",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://ibew301.com/"
+  },
+  {
+    "localNumber": 302,
+    "city": "Martinez",
+    "state": "CA",
+    "jobBoardUrl": "https://www.ibewlu302.com/dispatch/",
+    "website": "http://www.ibewlu302.com"
+  },
+  {
+    "localNumber": 303,
+    "city": "ST. CATHARINES",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibewlocal303.com/"
+  },
+  {
+    "localNumber": 304,
+    "city": "TOPEKA",
+    "state": "KANSAS",
+    "jobBoardUrl": "https://www.ibew304.org/callspage/",
+    "website": "https://www.ibew304.org/"
+  },
+  {
+    "localNumber": 305,
+    "city": "Fort Wayne",
+    "state": "IN",
+    "jobBoardUrl": "https://ibew305.workingsystems.com",
+    "website": "http://www.ibew305.org"
+  },
+  {
+    "localNumber": 307,
+    "city": "CUMBERLAND",
+    "state": "MARYLAND",
+    "jobBoardUrl": "https://www.ibew307.org/job-calls",
+    "website": "https://www.ibew307.org/"
+  },
+  {
+    "localNumber": 309,
+    "city": "COLLINSVILLE",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "https://www.ibew309.com/",
+    "website": "https://www.ibew309.com/"
+  },
+  {
+    "localNumber": 317,
+    "city": "HUNTINGTON",
+    "state": "WYOMING",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://ibew317.net/"
+  },
+  {
+    "localNumber": 320,
+    "city": "Poughkeepsie",
+    "state": "NY",
+    "jobBoardUrl": "http://www.ibewlocal320.org/kw-click?keyword=electrical%20trade%20jobs%20near%20me&position=1&clickUrl=https%3A%2F%2Fintivesearch.com%2Fsearch%3Fqs%3Dqsx-3fc3926e92364cf698118f2ac32f6be47849f352d9645a91defb09c815c8c4fb78b0e16da000f17c0373b613811414f98f506d7b7879ba84be6955815cb297f74c832efe12f51726e8eb77ad19057a43c9c2861dca7f38b84c607ef54effa07fa57c0044bb108a7a903bd70331082e4b61a20fe91905bb94867f1eb7aae4ec8181e5606bc571b3b04149617e37dc7fed7f468575d192c9826a750a4c55e7bff237a7f9f27c885af866890c9d28302bb9ae755a9fdca5fa5a1c87d5413dac5f25338dd9c55fe448d8885c498fdc82fd0b5fd52fbe29e9254bd42478716bccebf44368b54183a84b8d328ea28e3bf5993973f025ad335e2af48fd9b664a3e31086a36b1ced3f5bd95307cf089fe5d34a195781ebf84a4710d6cef6df4912456d68894b51c2ca4f6b746773911704e9487391b74262cf807ad0b11ddfa66f06e1086033109482e17f40b720c72f971e47abea1fd2b13fe4758efce86ca12f0d22420d9bf6c510a7f9712dcfcd9f1c381f12bb29458b46e9d1fb8e2eb7b21aced200c319fa811d0053227e92deb6cb818b10b73e377318e630af61649c50edbdd52a2a85d19f6ccfebc90eb5cfaabd56b8c5819b968bae704dffb77a82d18e16abaa0ae115e8e991230c65f2330d455899c404d1ed9943c6a9c8a87257dff116b1e2df98336b61.d22e7418c7bd4de0f39ffb458c561526%26type%3Ddm_t2GsA9xY__ibewlocal320_org%26dmn%3Dibewlocal320.org%26q%3Delectrical%2Btrade%2Bjobs%2Bnear%2Bme%26testId%3D19%26tkn%3Dt2GsA9xY&testId=19&tkn=t2GsA9xY&source=&sid=d205af88-1c11-4d80-bdb1-71973c03c6e8",
+    "website": "http://www.ibewlocal320.org"
+  },
+  {
+    "localNumber": 322,
+    "city": "CASPER",
+    "state": "WYOMING",
+    "jobBoardUrl": "https://www.ibew322.org/?zone=/unionactive/jobcalls_view.cfm",
+    "website": "https://www.ibew322.org/"
+  },
+  {
+    "localNumber": 325,
+    "city": "Binghamton",
+    "state": "NY",
+    "jobBoardUrl": "http://www.ibew325.net/referral-resign-instructions/",
+    "website": "http://www.ibew325.net"
+  },
+  {
+    "localNumber": 332,
+    "city": "San Jose",
+    "state": "CA",
+    "jobBoardUrl": "https://ibew332.workingsystems.com/",
+    "website": "http://www.ibew332.org"
+  },
+  {
+    "localNumber": 339,
+    "city": "Thunder Bay",
+    "state": "ON",
+    "jobBoardUrl": "https://vancouversun.com/opinion/op-ed/opinion-too-hot-to-ignore-b-c-workers-should-not-have-to-choose-between-their-health-and-their-livelihoods",
+    "website": "http://www.ibew339.com"
+  },
+  {
+    "localNumber": 340,
+    "city": "Sacramento",
+    "state": "CA",
+    "jobBoardUrl": "https://www.ibewlocal340.org/referral-policy/",
+    "website": "http://www.ibewlocal340.org"
+  },
+  {
+    "localNumber": 342,
+    "city": "GREENSBORO",
+    "state": "NORTH CAROLNA",
+    "jobBoardUrl": "http://ibew342.org/?zone=/unionactive/view_page.cfm&page=Jobs20Board",
+    "website": "http://www.ibew342.org/"
+  },
+  {
+    "localNumber": 343,
+    "city": "Le Sueur",
+    "state": "MN",
+    "jobBoardUrl": "https://ibewlocal343.org/wp-content/uploads/2025/11/Referral-Procedure-1-1-23.pdf",
+    "website": "http://www.ibewlocal343.org"
+  },
+  {
+    "localNumber": 347,
+    "city": "Des Moines",
+    "state": "IA",
+    "jobBoardUrl": "http://www.ibewlu347.org/?zone=/unionactive/view_page.cfm&page=Job2DCalls",
+    "website": "http://www.ibewlu347.org"
+  },
+  {
+    "localNumber": 351,
+    "city": "HAMMONTON",
+    "state": "NEW JERSEY",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew351.org/"
+  },
+  {
+    "localNumber": 353,
+    "city": "TORONTO",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew353.org/"
+  },
+  {
+    "localNumber": 354,
+    "city": "Salt Lake City",
+    "state": "UT",
+    "jobBoardUrl": "https://jobs.ksl.com/listing/1022105",
+    "website": "http://www.ibew354.org"
+  },
+  {
+    "localNumber": 357,
+    "city": "Las Vegas",
+    "state": "NV",
+    "jobBoardUrl": "https://www.ibew357.net/?zone=/unionactive/view_article.cfm&HomeID=915260&page=Referral",
+    "website": "http://www.ibew357.net"
+  },
+  {
+    "localNumber": 365,
+    "city": "Knoxville",
+    "state": "TN",
+    "jobBoardUrl": "https://ibew365.org/job-stewards/",
+    "website": "http://www.ibew365.org"
+  },
+  {
+    "localNumber": 369,
+    "city": "LOUISVILLE",
+    "state": "KENTUCKY",
+    "jobBoardUrl": "https://www.ibewlocal369.com/jobboard/",
+    "website": "https://www.ibewlocal369.com/"
+  },
+  {
+    "localNumber": 375,
+    "city": "Allentown",
+    "state": "PA",
+    "jobBoardUrl": "https://support.twilio.com/hc/en-us/articles/223181848-How-Does-Carrier-Filtering-Work-",
+    "website": "http://www.ibew375.org"
+  },
+  {
+    "localNumber": 379,
+    "city": "CHARLOTTE",
+    "state": "NORTH CAROLINA",
+    "jobBoardUrl": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRnEYhaycHiRPLVDj_o61bwLUp_BcdpXT0Z6A8lX78KUkZqyN6Y_GW3djUDUpZKYUjnXj5KNyUg43X8/pubhtml",
+    "website": "https://ibew379.unionactive.com/"
+  },
+  {
+    "localNumber": 387,
+    "city": "Phoenix",
+    "state": "AZ",
+    "jobBoardUrl": "http://uswlocal237.org/the_union_workers_bible.pdf",
+    "website": "http://www.ibew387.com"
+  },
+  {
+    "localNumber": 388,
+    "city": "Stevens Point",
+    "state": "WI",
+    "jobBoardUrl": "http://www.ibewlocal388.org/index.cfm?zone=/unionactive/jobcalls_view.cfm",
+    "website": "http://www.ibewlocal388.org"
+  },
+  {
+    "localNumber": 396,
+    "city": "LAS VEGAS",
+    "state": "NEVADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://ibew396.org/index.cfm"
+  },
+  {
+    "localNumber": 400,
+    "city": "ASBURY PARK",
+    "state": "NEW JERSEY",
+    "jobBoardUrl": "https://ibew400.workingsystems.com/workeropenjobs",
+    "website": "http://www.ibew400.org/"
+  },
+  {
+    "localNumber": 402,
+    "city": "THUNDER BAY",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew402.ca/"
+  },
+  {
+    "localNumber": 405,
+    "city": "Cedar Rapids",
+    "state": "IA",
+    "jobBoardUrl": "https://ibew405.org/job-calls/",
+    "website": "http://www.ibew405.org"
+  },
+  {
+    "localNumber": 410,
+    "city": "Baltimore",
+    "state": "MD",
+    "jobBoardUrl": "http://www.ibew410.com/members/job-descriptions/",
+    "website": "http://www.ibew410.com"
+  },
+  {
+    "localNumber": 413,
+    "city": "Santa Barbara",
+    "state": "CA",
+    "jobBoardUrl": "http://www.ibew413.org/index.cfm?zone=/unionactive/form_page.cfm&formID=38755",
+    "website": "http://www.ibew413.org"
+  },
+  {
+    "localNumber": 415,
+    "city": "Cheyenne",
+    "state": "WY",
+    "jobBoardUrl": "http://www.ibew415.org/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibew415.org"
+  },
+  {
+    "localNumber": 420,
+    "city": "Waterbury",
+    "state": "CT",
+    "jobBoardUrl": "https://weworkthegrid.com/ibew/",
+    "website": "http://www.ibewlocal420.com"
+  },
+  {
+    "localNumber": 424,
+    "city": "EDMONTON",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew424.net/ibew/jobline/",
+    "website": "https://www.ibew424.net/"
+  },
+  {
+    "localNumber": 426,
+    "city": "SIOUX FALLS",
+    "state": "SOUTH DAKOTA",
+    "jobBoardUrl": "https://www.ibew426jobcalls.com/job-calls",
+    "website": "https://www.ibew426.com/"
+  },
+  {
+    "localNumber": 428,
+    "city": "Bakersfield",
+    "state": "CA",
+    "jobBoardUrl": "http://www.ibew428.org/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibew428.org"
+  },
+  {
+    "localNumber": 429,
+    "city": "NASHVILLE",
+    "state": "TENNESSEE",
+    "jobBoardUrl": "https://www.ibew429.org/viewJobs/",
+    "website": "https://www.ibew429.org/"
+  },
+  {
+    "localNumber": 430,
+    "city": "Racine",
+    "state": "WI",
+    "jobBoardUrl": "http://www.ibewlu430.org/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibewlu430.org"
+  },
+  {
+    "localNumber": 433,
+    "city": "Inglis",
+    "state": "FL",
+    "jobBoardUrl": "https://www.techradar.com/pro/the-world-of-work-is-changing-fast-barely-any-workers-think-their-job-is-safe-as-worries-about-ai-refuse-to-go-away",
+    "website": "http://www.ibew433.org"
+  },
+  {
+    "localNumber": 435,
+    "city": "Winnipeg",
+    "state": "MB",
+    "jobBoardUrl": "http://www.ibew435.com/mts-job-postings",
+    "website": "http://www.ibew435.com"
+  },
+  {
+    "localNumber": 436,
+    "city": "EL DORADO",
+    "state": "ARKANSAS",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://ibew436.unionworx.cloud/"
+  },
+  {
+    "localNumber": 440,
+    "city": "Riverside",
+    "state": "CA",
+    "jobBoardUrl": "https://www.ibew440.org/dispatch/",
+    "website": "http://www.ibew440.org"
+  },
+  {
+    "localNumber": 443,
+    "city": "MONTGOMERY",
+    "state": "ALABAMA",
+    "jobBoardUrl": "https://ibew443.workingsystems.com/workeropenjobs",
+    "website": "https://www.ibew443.org/"
+  },
+  {
+    "localNumber": 449,
+    "city": "POCATELLO",
+    "state": "IDAHO",
+    "jobBoardUrl": "http://www.ibewlocal449.org/?zone=/unionactive/view_page.cfm&page=Jobs",
+    "website": "www.ibewlocal449.org"
+  },
+  {
+    "localNumber": 453,
+    "city": "Springfield",
+    "state": "MO",
+    "jobBoardUrl": "http://www.ibew453.com/?zone=/unionactive/private_view_page.cfm&page=Vision20Insurance20Information",
+    "website": "http://www.ibew453.com"
+  },
+  {
+    "localNumber": 455,
+    "city": "Springfield",
+    "state": "MA",
+    "jobBoardUrl": "https://ibew01.formstack.com/workflows/application_for_membership",
+    "website": "http://www.ibew455.org"
+  },
+  {
+    "localNumber": 456,
+    "city": "NORTH BRUNSWICK",
+    "state": "NEW JERSEY",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://www.ibew456.org/"
+  },
+  {
+    "localNumber": 461,
+    "city": "Aurora",
+    "state": "IL",
+    "jobBoardUrl": "https://ibew461.workingsystems.com/",
+    "website": "http://www.ibew461.org"
+  },
+  {
+    "localNumber": 466,
+    "city": "---",
+    "state": "VA",
+    "jobBoardUrl": "https://workforcewv.org/",
+    "website": "http://www.ibew466.org"
+  },
+  {
+    "localNumber": 474,
+    "city": "MEMPHIS",
+    "state": "TENNESSEE",
+    "jobBoardUrl": "https://www.ibewlocal474.com/Jobs/",
+    "website": "https://www.ibewlocal474.com/"
+  },
+  {
+    "localNumber": 477,
+    "city": "San Bernardino",
+    "state": "CA",
+    "jobBoardUrl": "https://ibew477.org/wp-content/plugins/woocommerce-gateway-paypal-powered-by-braintree/vendor/skyverge/wc-plugin-framework/woocommerce/payment-gateway/assets/css/frontend/sv-wc-payment-gateway-payment-form.min.css?ver=6.0.1",
+    "website": "http://www.ibew477.org"
+  },
+  {
+    "localNumber": 480,
+    "city": "Jackson",
+    "state": "MS",
+    "jobBoardUrl": "http://www.ibew480.org/jobcalls.html",
+    "website": "http://www.ibew480.org"
+  },
+  {
+    "localNumber": 481,
+    "city": "Indianapolis",
+    "state": "IN",
+    "jobBoardUrl": "http://www.ibew481.org/AvailableJobs/",
+    "website": "http://www.ibew481.org"
+  },
+  {
+    "localNumber": 483,
+    "city": "TACOMA",
+    "state": "WASHINGTON",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://www.ibew483.org/"
+  },
+  {
+    "localNumber": 488,
+    "city": "Bridgeport",
+    "state": "CT",
+    "jobBoardUrl": "http://www.ibewlocal488.org/content/when-it-comes-electrical-work-cutting-corners-can-cost-you",
+    "website": "http://www.ibewlocal488.org"
+  },
+  {
+    "localNumber": 494,
+    "city": "Milwaukee",
+    "state": "WI",
+    "jobBoardUrl": "http://www.ibew494.com/?zone=/unionactive/view_page.cfm&page=Referral",
+    "website": "http://www.ibew494.com"
+  },
+  {
+    "localNumber": 495,
+    "city": "WILMINGTON",
+    "state": "NORTH CAROLINA",
+    "jobBoardUrl": "https://www.ibew495.org/jobs-board",
+    "website": "https://www.ibew495.org/"
+  },
+  {
+    "localNumber": 499,
+    "city": "Des Moines",
+    "state": "IA",
+    "jobBoardUrl": "https://ibew499.com/members/employment/",
+    "website": "http://www.ibew499.com"
+  },
+  {
+    "localNumber": 503,
+    "city": "Monroe",
+    "state": "NY",
+    "jobBoardUrl": "http://www.workerslaw.com",
+    "website": "http://www.ibew503.org"
+  },
+  {
+    "localNumber": 508,
+    "city": "Savannah",
+    "state": "GA",
+    "jobBoardUrl": "https://ibewlocal508.org/dispatch/",
+    "website": "http://www.ibewlocal508.org"
+  },
+  {
+    "localNumber": 520,
+    "city": "Austin",
+    "state": "TX",
+    "jobBoardUrl": "http://www.ibew520.org/dispatch",
+    "website": "http://www.ibew520.org"
+  },
+  {
+    "localNumber": 527,
+    "city": "Galveston",
+    "state": "TX",
+    "jobBoardUrl": "http://www.ibew527.com/job-line.html",
+    "website": "http://www.ibew527.com"
+  },
+  {
+    "localNumber": 530,
+    "city": "SARNIA",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.lu530.com/"
+  },
+  {
+    "localNumber": 531,
+    "city": "LaPorte",
+    "state": "IN",
+    "jobBoardUrl": "https://ibew531.workingsystems.com/booktotals",
+    "website": "http://www.ibewlocal531.org"
+  },
+  {
+    "localNumber": 532,
+    "city": "BILLINGS",
+    "state": "MONTANA",
+    "jobBoardUrl": "https://www.ibew532.com/?zone=/unionactive/view_page.cfm&page=jobs",
+    "website": "https://www.ibew532.com/"
+  },
+  {
+    "localNumber": 545,
+    "city": "---",
+    "state": "KS",
+    "jobBoardUrl": "https://www.facebook.com/ElectricalWorkers545",
+    "website": "http://www.ibewlocal545.net"
+  },
+  {
+    "localNumber": 551,
+    "city": "Santa Rosa",
+    "state": "CA",
+    "jobBoardUrl": "http://www.ibewlocal551.org/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibewlocal551.org"
+  },
+  {
+    "localNumber": 553,
+    "city": "DURHAM",
+    "state": "NORTH CAROLINA",
+    "jobBoardUrl": "https://ibew553.unionworx.cloud/job-calls",
+    "website": "https://www.ibew553.org/"
+  },
+  {
+    "localNumber": 558,
+    "city": "SHEFFIELD",
+    "state": "ALABAMA",
+    "jobBoardUrl": "https://ibew558.org/job-line",
+    "website": "http://www.ibew558.org/"
+  },
+  {
+    "localNumber": 567,
+    "city": "Portland",
+    "state": "ME",
+    "jobBoardUrl": "https://www.ibew567.com/wp-content/plugins/wp-job-manager/assets/dist/css/job-listings.css?ver=598383a28ac5f9f156e4",
+    "website": "http://www.ibew567.com"
+  },
+  {
+    "localNumber": 568,
+    "city": "MONTREAL",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.fioe568.com/"
+  },
+  {
+    "localNumber": 569,
+    "city": "San Diego",
+    "state": "CA",
+    "jobBoardUrl": "https://ibew569-web.ibew569.org/wsiscript/jobrefisapi.dll/",
+    "website": "http://www.ibew569.org"
+  },
+  {
+    "localNumber": 570,
+    "city": "Tucson",
+    "state": "AZ",
+    "jobBoardUrl": "https://www.ibew570.org/drug-free-workplace/",
+    "website": "http://www.ibew570.org"
+  },
+  {
+    "localNumber": 575,
+    "city": "---",
+    "state": "KY",
+    "jobBoardUrl": "http://www.ibew575.org/referral_and_resign/",
+    "website": "http://www.ibew575.org"
+  },
+  {
+    "localNumber": 583,
+    "city": "EL PASO",
+    "state": "TEXAS",
+    "jobBoardUrl": "https://www.ibew583.com/jobline/",
+    "website": "https://www.ibew583.com/"
+  },
+  {
+    "localNumber": 584,
+    "city": "Tulsa",
+    "state": "OK",
+    "jobBoardUrl": "https://ibew.org/the-electrical-worker-2025-05/",
+    "website": "http://www.ibew584.com"
+  },
+  {
+    "localNumber": 586,
+    "city": "OTTAWA",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew586.org/in-town-jobs/",
+    "website": "https://www.ibew586.org/"
+  },
+  {
+    "localNumber": 595,
+    "city": "Dublin",
+    "state": "CA",
+    "jobBoardUrl": "http://www.ibew595.org/?zone=/unionactive/private_view_page.cfm&page=Out2DOf2DWork20List",
+    "website": "http://www.ibew595.org"
+  },
+  {
+    "localNumber": 596,
+    "city": "CLARKSBURG",
+    "state": "WEST VIRGINIA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://www.ibew596.com/"
+  },
+  {
+    "localNumber": 601,
+    "city": "CHAMPAIN",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "https://www.ibew601.org/job_board/",
+    "website": "http://www.ibew601.org/"
+  },
+  {
+    "localNumber": 602,
+    "city": "AMARILLO",
+    "state": "TEXAS",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew602.org/"
+  },
+  {
+    "localNumber": 606,
+    "city": "Orlando",
+    "state": "FL",
+    "jobBoardUrl": "http://www.ibew606.org/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibew606.org"
+  },
+  {
+    "localNumber": 611,
+    "city": "ALBUQUERQUE",
+    "state": "NEW MEXICO",
+    "jobBoardUrl": "https://www.ibew611.org/outside-daybook",
+    "website": "https://www.ibew611.org/"
+  },
+  {
+    "localNumber": 613,
+    "city": "ATLANTA",
+    "state": "GEORGIA",
+    "jobBoardUrl": "https://members.ibew613.org/?hsCtaTracking=acd439ad-c70d-4880-a637-22cc326e75d1%7Cc48d7eb9-78a2-4a35-8ccd-b8f1e69f0fdb",
+    "website": "https://www.ibew613.org/"
+  },
+  {
+    "localNumber": 625,
+    "city": "Halifax",
+    "state": "NS",
+    "jobBoardUrl": "https://ibew625.ca/Education/Safety-Courses/Mobile-Elevating-Work-Platforms",
+    "website": "https://ibew625.ca"
+  },
+  {
+    "localNumber": 636,
+    "city": "Toronto",
+    "state": "ON",
+    "jobBoardUrl": "http://www.ibewlocal636.com/?zone=/unionactive/view_page.cfm&page=MySafeWork",
+    "website": "http://www.ibewlocal636.com"
+  },
+  {
+    "localNumber": 639,
+    "city": "San Luis Obispo",
+    "state": "CA",
+    "jobBoardUrl": "http://www.ibew639.org/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibew639.org"
+  },
+  {
+    "localNumber": 648,
+    "city": "Hamilton",
+    "state": "OH",
+    "jobBoardUrl": "http://www.ibew648.org/?zone=/unionactive/private_view_page.cfm&page=Work20Out20Of20Town",
+    "website": "http://www.ibew648.org"
+  },
+  {
+    "localNumber": 649,
+    "city": "ALTON",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "http://www.ibew649.org/page/job-calls-new/",
+    "website": "http://www.ibew649.org/"
+  },
+  {
+    "localNumber": 659,
+    "city": "MEDFORD",
+    "state": "OREGON",
+    "jobBoardUrl": "https://www.ibew659.org/?zone=/unionactive/view_page.cfm&page=Dispatch",
+    "website": "https://www.ibew659.org/"
+  },
+  {
+    "localNumber": 661,
+    "city": "Hutchinson",
+    "state": "KS",
+    "jobBoardUrl": "http://www.ibew661.com/?zone=/unionactive/private_view_page.cfm&page=Dispatching20Rules20for20Local20661",
+    "website": "http://www.ibew661.com"
+  },
+  {
+    "localNumber": 666,
+    "city": "SANDSTON",
+    "state": "VIRGINIA",
+    "jobBoardUrl": "https://www.ibewlocal666.com/?zone=/unionactive/view_page.cfm&page=Hiring20Hall2FReferrals",
+    "website": "https://www.ibewlocal666.com/"
+  },
+  {
+    "localNumber": 676,
+    "city": "PENSACOLA",
+    "state": "FLORIDA",
+    "jobBoardUrl": "https://ibewlocal676.com/job-calls",
+    "website": "https://ibewlocal676.com/"
+  },
+  {
+    "localNumber": 681,
+    "city": "WICHITA FALLS",
+    "state": "TEXAS",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://www.ibew681.org/"
+  },
+  {
+    "localNumber": 682,
+    "city": "St. Petersburg",
+    "state": "FL",
+    "jobBoardUrl": "https://www.techradar.com/pro/the-world-of-work-is-changing-fast-barely-any-workers-think-their-job-is-safe-as-worries-about-ai-refuse-to-go-away",
+    "website": "http://www.ibew682.org"
+  },
+  {
+    "localNumber": 683,
+    "city": "Columbus",
+    "state": "OH",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew683.org/"
+  },
+  {
+    "localNumber": 688,
+    "city": "Mansfield",
+    "state": "OH",
+    "jobBoardUrl": "https://ibew688.org/work-outlook/",
+    "website": "http://www.ibew688.org"
+  },
+  {
+    "localNumber": 700,
+    "city": "FT. SMITH",
+    "state": "ARKANSAS",
+    "jobBoardUrl": "https://www.ibew700.com/job-board",
+    "website": "https://www.ibew700.com/"
+  },
+  {
+    "localNumber": 701,
+    "city": "Lisle",
+    "state": "IL",
+    "jobBoardUrl": "https://referral.ibew701.org/wsiscript/jobrefisapi.dll/",
+    "website": "http://www.ibew701.org"
+  },
+  {
+    "localNumber": 702,
+    "city": "WEST FRANKFURT",
+    "state": "ILLINOIS",
+    "jobBoardUrl": "https://ibew702.workingsystems.com/workeropenjobs",
+    "website": "https://ibew702.org/"
+  },
+  {
+    "localNumber": 704,
+    "city": "---",
+    "state": "IL",
+    "jobBoardUrl": "http://www.ibew704.com/job-calls",
+    "website": "http://www.ibew704.com"
+  },
+  {
+    "localNumber": 712,
+    "city": "Beaver",
+    "state": "PA",
+    "jobBoardUrl": "https://www.monster.com/jobs/search/?q=electricians&amp;where=Beaver-county__2C-PA&amp;intcid=skr_navigation_nhpso_searchMain&amp;jobid=198381152",
+    "website": "http://www.ibew712.org"
+  },
+  {
+    "localNumber": 714,
+    "city": "MINOT",
+    "state": "NORTH DAKOTA",
+    "jobBoardUrl": "https://www.local714.com/job_calls/",
+    "website": "https://www.local714.com/"
+  },
+  {
+    "localNumber": 716,
+    "city": "Houston",
+    "state": "TX",
+    "jobBoardUrl": "https://ibew716.net/journeyman-job-calls/",
+    "website": "http://www.ibew716.net"
+  },
+  {
+    "localNumber": 717,
+    "city": "Boston",
+    "state": "MA",
+    "jobBoardUrl": "https://ibewlocal717.com/wp-content/uploads/2024/12/one-working-day-modern-automatic-bus-manufacturing-with-unfinished-cars-workers-protective-uniform-automotive-parts-background-scaled.jpg",
+    "website": "https://ibewlocal717.com"
+  },
+  {
+    "localNumber": 725,
+    "city": "---",
+    "state": "IL",
+    "jobBoardUrl": "https://www.youtube.com/user/TheElectricalWorker",
+    "website": "http://www.ibew725.org"
+  },
+  {
+    "localNumber": 738,
+    "city": "LONGVIEW",
+    "state": "TEXAS",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.facebook.com/groups/301389053295549/"
+  },
+  {
+    "localNumber": 743,
+    "city": "Reading",
+    "state": "PA",
+    "jobBoardUrl": "https://www.youtube.com/user/TheElectricalWorker",
+    "website": "http://www.ibewlocal743.org"
+  },
+  {
+    "localNumber": 753,
+    "city": "Springfield",
+    "state": "MO",
+    "jobBoardUrl": "https://ibew01.formstack.com/workflows/application_for_membership",
+    "website": "http://www.ibew753.org"
+  },
+  {
+    "localNumber": 756,
+    "city": "Daytona Beach",
+    "state": "FL",
+    "jobBoardUrl": "http://www.ibew756.org/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibew756.org"
+  },
+  {
+    "localNumber": 760,
+    "city": "KNOXVILLE",
+    "state": "TENNESSEE",
+    "jobBoardUrl": "https://ibew760.org/jobs/",
+    "website": "https://www.ibew760.org/"
+  },
+  {
+    "localNumber": 768,
+    "city": "KALISPELL",
+    "state": "MONTANA",
+    "jobBoardUrl": "http://www.ibew768.com/?zone=/unionactive/view_page.cfm&page=Jobs",
+    "website": "http://www.ibew768.com/"
+  },
+  {
+    "localNumber": 769,
+    "city": "GILBERT",
+    "state": "ARIZONA",
+    "jobBoardUrl": "https://www.ibew769.com/openjobs/",
+    "website": "https://www.ibew769.com/"
+  },
+  {
+    "localNumber": 773,
+    "city": "WINDSOR",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://www.ibew773.ca"
+  },
+  {
+    "localNumber": 776,
+    "city": "NORTH CHARLESTON",
+    "state": "SOUTH CAROLINA",
+    "jobBoardUrl": "https://ibewlocal776.org/all-jobs/",
+    "website": "https://ibewlocal776.org/"
+  },
+  {
+    "localNumber": 804,
+    "city": "KITCHENER",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://ibew804.ca/"
+  },
+  {
+    "localNumber": 816,
+    "city": "PADUCAH",
+    "state": "KENTUCKY",
+    "jobBoardUrl": "https://ibewlocal816.org/referral-procedure/",
+    "website": "https://www.ibewlocal816.org/"
+  },
+  {
+    "localNumber": 824,
+    "city": "Tampa",
+    "state": "FL",
+    "jobBoardUrl": "https://www.ibew824.org/copy-of-young-worker-renew",
+    "website": "http://www.ibew824.org"
+  },
+  {
+    "localNumber": 827,
+    "city": "East Windsor",
+    "state": "NJ",
+    "jobBoardUrl": "http://www.ibew827.com/docs/Work%20At%20Home%20Memorandum%20of%20Agreement%2007.2022.pdf",
+    "website": "http://www.ibew827.com"
+  },
+  {
+    "localNumber": 840,
+    "city": "Geneva",
+    "state": "NY",
+    "jobBoardUrl": "http://www.ibew840.org/referral/",
+    "website": "http://www.ibew840.org"
+  },
+  {
+    "localNumber": 852,
+    "city": "CORNITH",
+    "state": "MISSISSIPPI",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.facebook.com/Local852/"
+  },
+  {
+    "localNumber": 873,
+    "city": "Kokomo",
+    "state": "IN",
+    "jobBoardUrl": "http://www.ibew873.com/?zone=/unionactive/view_page.cfm&page=REFERRAL",
+    "website": "http://www.ibew873.com"
+  },
+  {
+    "localNumber": 876,
+    "city": "MOUNT PLEASANT",
+    "state": "MICHIGAN",
+    "jobBoardUrl": "https://members.ibew876.workingsystems.com/workeropenjobs",
+    "website": "https://www.ibew876.com/"
+  },
+  {
+    "localNumber": 890,
+    "city": "Janesville",
+    "state": "WI",
+    "jobBoardUrl": "https://ibew890.org/resign-referral/",
+    "website": "http://www.ibew890.org"
+  },
+  {
+    "localNumber": 903,
+    "city": "GULFPORT",
+    "state": "MISSISSIPPI",
+    "jobBoardUrl": "https://lu903.com/news-resources/resources-903-employers/",
+    "website": "https://www.lu903.com/"
+  },
+  {
+    "localNumber": 910,
+    "city": "Watertown",
+    "state": "NY",
+    "jobBoardUrl": "https://ibew910.org/jobs-list/",
+    "website": "http://www.ibew910.org"
+  },
+  {
+    "localNumber": 911,
+    "city": "Chattanooga",
+    "state": "AL",
+    "jobBoardUrl": "https://ibew01.formstack.com/workflows/application_for_membership_tva_dues_deduct?Local_Union=IBEW911membership@protonmail.com",
+    "website": "http://www.ibew911.org"
+  },
+  {
+    "localNumber": 915,
+    "city": "Tampa",
+    "state": "FL",
+    "jobBoardUrl": "http://www.ibew915.org/?zone=/unionactive/view_page.cfm&page=The20Electrical20Worker",
+    "website": "http://www.ibew915.org"
+  },
+  {
+    "localNumber": 917,
+    "city": "MERIDIAN",
+    "state": "MISSISSIPPI",
+    "jobBoardUrl": "https://www.ibew917.net/AvailableJobs/",
+    "website": "https://www.ibew917.net/"
+  },
+  {
+    "localNumber": 934,
+    "city": "BLOUNTVILLE",
+    "state": "TENNESSEE",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://ibew934.com/"
+  },
+  {
+    "localNumber": 948,
+    "city": "Flint",
+    "state": "MI",
+    "jobBoardUrl": "https://www.local948.com/job-calls",
+    "website": "http://www.local948.org"
+  },
+  {
+    "localNumber": 949,
+    "city": "Burnsville",
+    "state": "MN",
+    "jobBoardUrl": "http://www.ibewlocal949.org/?zone=/unionactive/view_page.cfm&page=Scholorship20Forms",
+    "website": "http://www.ibewlocal949.org"
+  },
+  {
+    "localNumber": 952,
+    "city": "Ventura",
+    "state": "CA",
+    "jobBoardUrl": "http://www.ibew952.org/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibew952.org"
+  },
+  {
+    "localNumber": 953,
+    "city": "EAU CLAIRE",
+    "state": "WISCONSIN",
+    "jobBoardUrl": "https://www.ibew953.org/en",
+    "website": "http://www.ibew953.org/"
+  },
+  {
+    "localNumber": 968,
+    "city": "PARKERSBURG",
+    "state": "WEST VIRGINIA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew968.com/"
+  },
+  {
+    "localNumber": 972,
+    "city": "Marietta",
+    "state": "OH",
+    "jobBoardUrl": "http://www.ibew972.com/jobssjobsjobs/",
+    "website": "http://www.ibew972.com"
+  },
+  {
+    "localNumber": 993,
+    "city": "Kamloops",
+    "state": "BC",
+    "jobBoardUrl": "https://ibew993.org/jobsite-information/",
+    "website": "http://www.ibew993.org"
+  },
+  {
+    "localNumber": 995,
+    "city": "BATON ROGUE",
+    "state": "LOUISIANA",
+    "jobBoardUrl": "https://lu995.com/open-jobs/",
+    "website": "https://www.lu995.com/"
+  },
+  {
+    "localNumber": 1002,
+    "city": "TULSA",
+    "state": "OKLAHOMA",
+    "jobBoardUrl": "https://members.ibew1002.com/",
+    "website": "https://www.ibew1002.com/"
+  },
+  {
+    "localNumber": 1003,
+    "city": "Nelson",
+    "state": "BC",
+    "jobBoardUrl": "https://ibew1003.org/upcoming-event/castlegar-rebels-hockey-tickets-available-at-the-hall/",
+    "website": "http://www.ibew1003.org"
+  },
+  {
+    "localNumber": 1049,
+    "city": "HOLTSVILLE  (Long Island)",
+    "state": "NEW YORK",
+    "jobBoardUrl": "https://app.nepconnect.com/login",
+    "website": "https://www.ibew1049.org/"
+  },
+  {
+    "localNumber": 1055,
+    "city": "Pensacola",
+    "state": "FL",
+    "jobBoardUrl": "http://www.ibew1055.org/?zone=/unionactive/private_view_page.cfm&page=Job20Stewards",
+    "website": "http://www.ibew1055.org"
+  },
+  {
+    "localNumber": 1116,
+    "city": "Tucson",
+    "state": "AZ",
+    "jobBoardUrl": "https://www.techradar.com/pro/the-world-of-work-is-changing-fast-barely-any-workers-think-their-job-is-safe-as-worries-about-ai-refuse-to-go-away",
+    "website": "http://www.ibew1116.com"
+  },
+  {
+    "localNumber": 1158,
+    "city": "Newark",
+    "state": "NJ",
+    "jobBoardUrl": "https://www.youtube.com/user/TheElectricalWorker",
+    "website": "http://www.ibew1158.com"
+  },
+  {
+    "localNumber": 1186,
+    "city": "HONOLULU",
+    "state": "HAWAII",
+    "jobBoardUrl": "https://members.ibew1186.org/",
+    "website": "https://www.ibew1186.org/"
+  },
+  {
+    "localNumber": 1191,
+    "city": "West Palm Beach",
+    "state": "FL",
+    "jobBoardUrl": "http://scu4ibew.unionactive.com/?zone=/unionactive/private_view_page.cfm&page=Job20Criteria",
+    "website": "http://scu4ibew.unionactive.com"
+  },
+  {
+    "localNumber": 1200,
+    "city": "Washington",
+    "state": "DC",
+    "jobBoardUrl": "https://aflcio.org/2026/7/20/making-things-better-all-us-working-people-weekly-list",
+    "website": "https://ibew1200.org"
+  },
+  {
+    "localNumber": 1205,
+    "city": "Gainesville",
+    "state": "FL",
+    "jobBoardUrl": "https://ibew1205.workingsystems.com/",
+    "website": "http://www.ibew1205.org"
+  },
+  {
+    "localNumber": 1212,
+    "city": "New York",
+    "state": "NY",
+    "jobBoardUrl": "https://ibew1212.org/organize-your-workplace/",
+    "website": "http://www.ibew1212.org"
+  },
+  {
+    "localNumber": 1220,
+    "city": "Chicago",
+    "state": "IL",
+    "jobBoardUrl": "https://ibew.org/electrical_worker/challenge-coin-honors-the-power-of-ibews-veteran-members/",
+    "website": "http://www.ibew1220.com"
+  },
+  {
+    "localNumber": 1245,
+    "city": "VACAVILLE",
+    "state": "CALIFORNIA",
+    "jobBoardUrl": "https://mem.ibew1245.com/wsiscript/jobrefisapi.dll/",
+    "website": "https://www.ibew1245.com/"
+  },
+  {
+    "localNumber": 1249,
+    "city": "CICERO",
+    "state": "NEW YORK",
+    "jobBoardUrl": "https://www.ibew1249.org/job-calls",
+    "website": "https://www.ibew1249.org/"
+  },
+  {
+    "localNumber": 1250,
+    "city": "RAPID CITY",
+    "state": "SOUTH DAKOTA",
+    "jobBoardUrl": "http://www.ibewlocal1250.org/?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "http://www.ibewlocal1250.org/"
+  },
+  {
+    "localNumber": 1253,
+    "city": "Augusta",
+    "state": "ME",
+    "jobBoardUrl": "https://www.ibew1253.org/so-called-right-to-work/",
+    "website": "http://www.ibew1253.org"
+  },
+  {
+    "localNumber": 1288,
+    "city": "Memphis",
+    "state": "TN",
+    "jobBoardUrl": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%223495efc2-56a9-41e9-bb3c-8c9b3b3ab501%22%3A%22151%22%2C%2214bcded7-0066-7c35-14d7-466cb3f09103%22%3A%221335%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%2C%22333b456e-dd48-4d6b-b32b-9fd48d74e163%22%3A%221118%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldIgnoreWidgetsPageData%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery&blocksBuilderManifestGeneratorVersion=1.129.0&commonConfig=%7B%22siteRevision%22%3A%224%22%2C%22branchId%22%3A%227545c4a4-b576-46fb-b95f-5d9b9ed9a354%22%7D&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5507.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.ibewlocal1288.net&fileId=963204a1.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isClientSdkOnSite=true&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=91b310dc-1046-493a-a3e8-4b40f9c27f8a&module=thunderbolt-features&originalLanguage=en&pageId=1b10f0_e044202ccb097feef29fd0f2c9238264_3.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15321.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15321.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=41bc63ab-34da-42c7-9060-c2ad3bca4faa&siteRevision=4&staticHTMLComponentUrl=https%3A%2F%2Fwww-ibewlocal1288-net.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+    "website": "http://www.ibewlocal1288.net"
+  },
+  {
+    "localNumber": 1289,
+    "city": "Lakewood",
+    "state": "NJ",
+    "jobBoardUrl": "https://local1289ibew.org/representative-worksites/",
+    "website": "http://www.local1289ibew.org"
+  },
+  {
+    "localNumber": 1316,
+    "city": "MACON",
+    "state": "GEORGIA",
+    "jobBoardUrl": "https://ibew1316.org/dispatch",
+    "website": "https://www.ibew1316.com/"
+  },
+  {
+    "localNumber": 1319,
+    "city": "KINGSTON",
+    "state": "PENNSYLVANIA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew1319.org/"
+  },
+  {
+    "localNumber": 1340,
+    "city": "NEWPORT NEWS",
+    "state": "VIRGINIA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew1340.com/"
+  },
+  {
+    "localNumber": 1357,
+    "city": "Honolulu",
+    "state": "HI",
+    "jobBoardUrl": "https://siteassets.parastorage.com/pages/pages/thunderbolt?beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldIgnoreWidgetsPageData%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5507.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.ibew1357.org&fileId=963204a1.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=f6796883-e3de-47ff-9391-bff06c0d9559&module=thunderbolt-features&originalLanguage=en&pageId=147768_921f3bccddc6f86a980538db97774904_370.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15327.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15327.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=bd322f76-4837-4c58-a657-c8f0a6d6b3b4&siteRevision=370&staticHTMLComponentUrl=https%3A%2F%2Fwww-ibew1357-org.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+    "website": "http://www.ibew1357.org"
+  },
+  {
+    "localNumber": 1379,
+    "city": "Davenport",
+    "state": "IA",
+    "jobBoardUrl": "https://www.techradar.com/pro/the-world-of-work-is-changing-fast-barely-any-workers-think-their-job-is-safe-as-worries-about-ai-refuse-to-go-away",
+    "website": "http://www.ibew1379.org"
+  },
+  {
+    "localNumber": 1393,
+    "city": "INDIANAPOLIS+C145",
+    "state": "INDIANA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibewlocal1393.com/"
+  },
+  {
+    "localNumber": 1395,
+    "city": "Indianapolis",
+    "state": "IN",
+    "jobBoardUrl": "https://www.techradar.com/pro/the-world-of-work-is-changing-fast-barely-any-workers-think-their-job-is-safe-as-worries-about-ai-refuse-to-go-away",
+    "website": "http://www.ibew1395.org"
+  },
+  {
+    "localNumber": 1426,
+    "city": "GRAND FORKS",
+    "state": "NORTH DAKOTA",
+    "jobBoardUrl": "https://www.ibew1426.org/index.cfm?zone=/unionactive/view_page.cfm&page=Job20Calls",
+    "website": "https://www.ibew1426.org/"
+  },
+  {
+    "localNumber": 1516,
+    "city": "JONESBORO",
+    "state": "ARKANSAS",
+    "jobBoardUrl": "https://ibew1516.unionworx.cloud/job-calls",
+    "website": "https://ibew1516.unionworx.cloud/"
+  },
+  {
+    "localNumber": 1525,
+    "city": "OMAHA",
+    "state": "NEBRASKA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.facebook.com/pages/IBEW%20Local%201525/199746790605987/"
+  },
+  {
+    "localNumber": 1531,
+    "city": "ALBANY",
+    "state": "GEORGIA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.ibew1531.org/"
+  },
+  {
+    "localNumber": 1547,
+    "city": "ANCHORAGE",
+    "state": "ALASKA",
+    "jobBoardUrl": "https://www.ibew1547.org/dispatch-rules",
+    "website": "http://www.ibew1547.org/"
+  },
+  {
+    "localNumber": 1555,
+    "city": "Moncton",
+    "state": "NB",
+    "jobBoardUrl": "http://www.ibew.org/articles/19ElectricalWorker/EW1901/index.html",
+    "website": "http://ibew1555.ca"
+  },
+  {
+    "localNumber": 1579,
+    "city": "AUGUSTA",
+    "state": "GEORGIA",
+    "jobBoardUrl": "https://ibew1579.org/call-outs",
+    "website": "http://www.ibew1579.org/"
+  },
+  {
+    "localNumber": 1600,
+    "city": "Bethlehem",
+    "state": "PA",
+    "jobBoardUrl": "http://ibew1600.org/storm-work-critique/",
+    "website": "http://www.ibew1600.org"
+  },
+  {
+    "localNumber": 1620,
+    "city": "ST. JOHNS",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://www.ibew1620.com/"
+  },
+  {
+    "localNumber": 1687,
+    "city": "SUDBURY",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://www.ibew1687.org/"
+  },
+  {
+    "localNumber": 1701,
+    "city": "OWENSBORO",
+    "state": "KENTUCKY",
+    "jobBoardUrl": "https://ibew1701.org/job-calls/",
+    "website": "http://www.ibew1701benefits.org/index.asp"
+  },
+  {
+    "localNumber": 1805,
+    "city": "Baltimore",
+    "state": "MD",
+    "jobBoardUrl": "https://siteassets.parastorage.com/pages/pages/thunderbolt?appDefinitionIdToSiteRevision=%7B%2214bcded7-0066-7c35-14d7-466cb3f09103%22%3A%221335%22%2C%2214271d6f-ba62-d045-549b-ab972ae1f70e%22%3A%2225%22%2C%22b976560c-3122-4351-878f-453f337b7245%22%3A%221358%22%7D&beckyExperiments=.DatePickerPortal%2C.DisableDocumentScrollWhenLightBoxOpen%2C.EnableCustomCSSVarsForLoginSocialBar%2C.FreemiumBannerOdeditor%2C.LoginBarEnableLoggingInStateInSSR%2C.TextInputAutoFillFix%2C.UseLoginSocialBarCustomMenu%2C.UseNestedLoginSocialBarMenuItems%2C.UseNewLoginBarDropdownMenuAlignment%2C.UseNewLoginSocialBarElementStructure%2C.UseNewLoginSocialBarMemberInitialsAvatar%2C.WixFreeSiteBannerDesktop%2C.WixFreeSiteBannerMobile%2C.a11yContrast%2C.addIdAsClassName%2C.allowWebpAvifTransforms%2C.builderBoxSizingBorderBox%2C.buttonUdp%2C.calculateCollapsibleTextLineHeightByFont%2C.dom_store%2C.dontApplyDacOverridesOnBoBApps%2C.dynamicSlots%2C.fiveGridLineStudioSkins%2C.fixFirefoxLinkBarIntrinsicSizing%2C.fixRemappedFullNameCompType%2C.imageEncodingAVIF%2C.isClassNameToRootEnabled%2C.motionTimeAnimationsCSS%2C.responsiveContainerRoleGroup%2C.sectionA11yProps%2C.shouldIgnoreWidgetsPageData%2C.shouldUseResponsiveImages%2C.svgResolver_2%2C.updateRichTextSemanticClassNamesOnCorvid%2C.useClassnameInResponsiveAppWidget%2C.useFragmentHrefForTopBottomAnchor%2C.useImageAvifFormatInNativeProGallery%2C.useResponsiveImgClassicFixed%2C.useSvgLoaderFeature%2C.useSvgLoaderFeatureOnBuilderComps%2C.useWowImageInFastGallery&blocksBuilderManifestGeneratorVersion=1.129.0&contentType=application%2Fjson&deviceType=Desktop&dfCk=6&dfVersion=1.5507.0&disableStaticPagesUrlHierarchy=false&editorName=Unknown&experiments=dm_bgScrubToMotionFixer%2Cdm_masterPageVariablesQueryFixer%2Cdm_migrateOldHoverBoxToNewFixer&externalBaseUrl=https%3A%2F%2Fwww.ibew1805.com&fileId=63419969.bundle.min&formFactor=desktop&hasTPAWorkerOnSite=false&hasUserDomainMedia=false&isBuilderComponentModel=false&isHttps=true&isInSeo=false&isMultilingualEnabled=false&isPremiumDomain=true&isTrackClicksAnalyticsEnabled=false&isUrlMigrated=true&isWixCodeOnPage=false&isWixCodeOnSite=false&language=en&languageResolutionMethod=QueryParam&metaSiteId=16a2bf0d-d9c3-4fa6-97a0-5016a2d14b66&module=thunderbolt-features&originalLanguage=en&pageId=b677f2_8e382ee996be48ca5440d0d46cebb2b6_124.json&pilerExperiments=specs.piler.useEditorReactComponents&quickActionsMenuEnabled=false&registryLibrariesTopology=%5B%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22wixui%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15335.0%22%7D%2C%7B%22artifactId%22%3A%22editor-elements%22%2C%22namespace%22%3A%22dsgnsys%22%2C%22url%22%3A%22https%3A%2F%2Fstatic.parastorage.com%2Fservices%2Feditor-elements%2F1.15335.0%22%7D%5D&remoteWidgetStructureBuilderVersion=1.251.0&siteId=b3c62da2-01ef-4bb6-8b96-e9706472de3e&siteRevision=124&staticHTMLComponentUrl=https%3A%2F%2Fwww-ibew1805-com.filesusr.com%2F&useSandboxInHTMLComp=false&viewMode=desktop",
+    "website": "http://www.IBEW1805.com"
+  },
+  {
+    "localNumber": 1837,
+    "city": "Manchester",
+    "state": "ME",
+    "jobBoardUrl": "http://www.ibew1837.org/content/legislative-action-workers-and-families-0",
+    "website": "http://www.ibew1837.org"
+  },
+  {
+    "localNumber": 1900,
+    "city": "Washington",
+    "state": "DC",
+    "jobBoardUrl": "https://ibew01.formstack.com/workflows/application_for_membership",
+    "website": "http://www.ibew1900.org"
+  },
+  {
+    "localNumber": 1925,
+    "city": "MARTIN",
+    "state": "TENNESSEE",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.facebook.com/pages/I-B-E-W-Local-Union-No-1925/152817624759893/"
+  },
+  {
+    "localNumber": 1928,
+    "city": "HALIFAX",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://www.ibew1928.org/"
+  },
+  {
+    "localNumber": 2032,
+    "city": "Massena",
+    "state": "NY",
+    "jobBoardUrl": "http://www.ibewlocal2032.org/updates/job-awards-and-filled-2032-board-positions",
+    "website": "http://www.ibewlocal2032.org"
+  },
+  {
+    "localNumber": 2034,
+    "city": "Winnipeg",
+    "state": "MB",
+    "jobBoardUrl": "https://www.theweathernetwork.com/ca/weather/manitoba/winnipeg",
+    "website": "http://www.ibew2034.com"
+  },
+  {
+    "localNumber": 2038,
+    "city": "Regina",
+    "state": "SK",
+    "jobBoardUrl": "https://aflcio.org/2026/7/20/making-things-better-all-us-working-people-weekly-list",
+    "website": "http://www.ibew2038.com"
+  },
+  {
+    "localNumber": 2067,
+    "city": "REGINA",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://www.ibew2067.com/"
+  },
+  {
+    "localNumber": 2085,
+    "city": "WINNIPEG",
+    "state": "CANADA",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "http://www.ibew2085.com/"
+  },
+  {
+    "localNumber": 2088,
+    "city": "Cocoa Beach",
+    "state": "FL",
+    "jobBoardUrl": "https://www.ibew2088.org/job-link/",
+    "website": "http://www.ibew2088.org"
+  },
+  {
+    "localNumber": 2100,
+    "city": "Louisville",
+    "state": "KY",
+    "jobBoardUrl": "http://www.ibew.org/articles/18ElectricalWorker/EW1807/index.html",
+    "website": "http://www.ibewlocal2100.com"
+  },
+  {
+    "localNumber": 2150,
+    "city": "MENOMONEE FALLS",
+    "state": "WINSCONSIN",
+    "jobBoardUrl": "https://www.ibewlocal2150.org/index.cfm?zone=/unionactive/user_signup.cfm&logfail=yes&CFID=36256710&CFTOKEN=e06ca91ad6d7308a-AE20CC8E-0C4C-5DF3-40C34E961BDCD869",
+    "website": "http://www.ibewlocal2150.org/"
+  },
+  {
+    "localNumber": 2222,
+    "city": "Boston",
+    "state": "MA",
+    "jobBoardUrl": "https://newenglandworkandfamily.com/",
+    "website": "http://www.ibew2222.org"
+  },
+  {
+    "localNumber": 2286,
+    "city": "BEAUMONT",
+    "state": "TEXAS",
+    "jobBoardUrl": "https://www.ibew.org/Tools/Construction-Jobs-Board",
+    "website": "https://www.facebook.com/groups/2261394754103115/"
+  },
+  {
+    "localNumber": 2324,
+    "city": "Springfield",
+    "state": "MA",
+    "jobBoardUrl": "https://ibewlocal2324.org/work-family/",
+    "website": "http://www.ibewlocal2324.org"
+  },
+  {
+    "localNumber": 2330,
+    "city": "St. John's",
+    "state": "NL",
+    "jobBoardUrl": "http://www.ibew.nf.ca/organizeyourworkplace.aspx",
+    "website": "http://www.ibew.nf.ca"
+  },
+  {
+    "localNumber": 2356,
+    "city": "Richmond",
+    "state": "KY",
+    "jobBoardUrl": "http://www.ibewlocal2356.org/right-to-work-is-wrong.html",
+    "website": "http://www.ibewlocal2356.org"
+  }
+]

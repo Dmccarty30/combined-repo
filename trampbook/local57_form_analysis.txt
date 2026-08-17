@@ -1,0 +1,37 @@
+Local #57 Book Signing Form Analysis
+=====================================
+URL: https://www.ibew57.com/index.cfm?zone=/unionactive/form_page.cfm&formID=106642
+Platform: UnionActive
+
+Form Fields (in order):
+- index 15: input[text] = First Name
+- index 16: input[text] = Last Name  
+- index 17: input[email] = Email Address
+- index 18: input[tel] = Phone Number
+- index 19: input[text] = Last Four of SSN
+- index 20: input[text] = Home Local
+- index 21: input[text] = Card Number
+- index 22: select = Classification (Apprentice, Fabricator, Groundman, Journeyman Lineman, Line Inspector)
+- index 23: input[text] = Other Classification
+- index 24: checkbox = CDL Class A
+- index 25: checkbox = OSHA 10
+- index 26: checkbox = Line School Graduate
+- index 27: checkbox = EICA/NCCCO (Crane)
+- index 28: input[text] = Other certifications
+- index 29: input[text] = Misc Info
+- index 31: submit button
+
+Key insight: This is a UnionActive form, NOT JotForm. 
+URL parameters won't work for pre-fill.
+Need to use JavaScript injection or a different approach.
+
+The form fields map directly to our user profile:
+- First Name -> profile.firstName
+- Last Name -> profile.lastName
+- Email -> profile.email
+- Phone -> profile.phone
+- Home Local -> profile.homeLocal
+- Card Number -> profile.cardNumber
+- Classification -> profile.classification (need to match dropdown value)
+- CDL checkbox -> profile.hasCDL
+- OSHA 10 checkbox -> profile.hasOsha10

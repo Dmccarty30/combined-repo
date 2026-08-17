@@ -1,0 +1,12 @@
+{
+  "localNumber": 68,
+  "fetch_url": "https://ibewlu68.com/job-board/",
+  "fetched_at": "2026-07-22T13:32:52-04:00",
+  "ok": true,
+  "status": 200,
+  "bytes": 90642,
+  "ms": 1027,
+  "sha256": "eb250c5561ab324770c8d7850f87780442ddc4fad424f29887178a384bad9691",
+  "ssl_insecure": false,
+  "error": null
+}

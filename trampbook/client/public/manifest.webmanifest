@@ -1,0 +1,52 @@
+{
+  "name": "IBEW Tramp Guide",
+  "short_name": "IBEW Tramp Guide",
+  "description": "Track IBEW job calls, watch locals, sign books, and get AI-powered insights for traveling linemen.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#171717",
+  "theme_color": "#171717",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "https://d2xsxph8kpxj0f.cloudfront.net/310519663339490905/VmdQPpWsMowvsVjrdqPjrh/pwa-icon-192-khAZN4UiLZ9MFKmGizrfLq.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://d2xsxph8kpxj0f.cloudfront.net/310519663339490905/VmdQPpWsMowvsVjrdqPjrh/pwa-icon-512-8ff8iChpq8MeNS3rwRJXLR.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://d2xsxph8kpxj0f.cloudfront.net/310519663339490905/VmdQPpWsMowvsVjrdqPjrh/pwa-icon-512-8ff8iChpq8MeNS3rwRJXLR.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Job Calls",
+      "short_name": "Jobs",
+      "url": "/job-calls",
+      "description": "View today's job calls from all locals"
+    },
+    {
+      "name": "AI Assistant",
+      "short_name": "AI",
+      "url": "/ai-assistant",
+      "description": "Chat with your IBEW AI assistant"
+    },
+    {
+      "name": "Dashboard",
+      "short_name": "Dashboard",
+      "url": "/dashboard",
+      "description": "Your personal dashboard and profile"
+    }
+  ]
+}

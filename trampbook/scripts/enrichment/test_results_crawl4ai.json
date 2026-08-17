@@ -1,0 +1,12 @@
+[
+  {
+    "localNumber": 3,
+    "source_url": "https://www.ibewlocal3.org",
+    "raw_markdown": "",
+    "fit_markdown": "",
+    "extracted_fields": {},
+    "confidence": "low",
+    "crawled_at": "2026-07-22T15:56:47-04:00",
+    "notes": "crawl failed: Unexpected error in _crawl_web at line 994 in _crawl_web (C:\\Users\\david\\AppData\\Local\\hermes\\hermes-agent\\venv\\Lib\\site-packages\\crawl4ai\\async_crawler_strategy.py):\nError: Wait condition failed: Timeout after 45000ms waiting for selector 'load'\n\nCode context:\n 989                       timeout = config.wait_for_timeout if config.wait_for_timeout is not None else config.page_timeout\n 990                       await self.smart_wait(\n 991                           page, config.wait_for, timeout=timeout\n 992                       )\n 993                   except Exception as e:\n 994 →                     raise RuntimeError(f\"Wait condition failed: {str(e)}\")\n 995   \n 996               # Handle virtual scroll if configured (after wait_for so container exists)\n 997               if config.virtual_scroll_config:\n 998                   await self._handle_virtual_scroll(page, config.virtual_scroll_config)\n 999   "
+  }
+]

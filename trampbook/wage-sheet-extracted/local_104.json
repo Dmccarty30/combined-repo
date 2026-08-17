@@ -1,0 +1,21 @@
+{
+  "localNumber": "104",
+  "city": "Boston",
+  "state": "MA",
+  "rawText": "WAGE SUMMARY\nNORTHEASTERN LINE CONSTRUCTORS CHAPTER TELEPHONE #(508) 660-3900\nBUSINESS MANAGER MR. BRIAN MURPHY TYPE AGREEMENT UTILITY\nANNIVERSARY SEPTEMBER 2, 2028 MASSACHUSETTS, RHODE ISLAND\nLOCAL UNION 104, IBEW\nNeat .758—SSSSSC*dSS~i S| 0.7] 0.9]\niNeccar 758 SCS as] 0.7] 09]\nAppa rrces: ———SSSSCSCSC~C—S SSCSCdT Ci\nADDITIONAL: INFORMATION,\nOther Classification Contributions - See Agreement /Amendment\nEFFECTIVE 8/31/25 The OSHE Contribution is 3% GL plus $1.00\nper hour\nWORKING ASSESSMENT - 3.5%\nDATE: July 3, 2025",
+  "sourceUrl": "https://unionpayscales.com/wp-content/uploads/wpforms/58-2a724d2baa1a9153973482db5971d7ce/IMG_7351-8bbcde0ba2e7f5981e07bdc6c1c0b56c.jpeg",
+  "extractedAt": "2026-06-06T21:50:16.521Z",
+  "classifications": [],
+  "contractInfo": {
+    "effectiveDate": "8/31/2025",
+    "expirationDate": "9/2/2028",
+    "agreementType": "Utility",
+    "parties": "Local Union 104, IBEW; Northeastern Line Constructors Chapter; Massachusetts and Rhode Island",
+    "workingAssessment": "3.5%",
+    "osheContribution": "3% GL plus $1.00 per hour",
+    "documentDate": "July 3, 2025",
+    "businessManager": "Brian Murphy",
+    "chapterPhone": "(508) 660-3900",
+    "note": "Classification rows in source document are unreadable due to OCR/redaction corruption; only fragmentary values visible (e.g., .758, 0.7, 0.9). Additional classifications referenced via 'See Agreement/Amendment'."
+  }
+}

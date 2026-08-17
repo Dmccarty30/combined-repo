@@ -1,0 +1,16 @@
+{
+  "localNumber": 379,
+  "source_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRnEYhaycHiRPLVDj_o61bwLUp_BcdpXT0Z6A8lX78KUkZqyN6Y_GW3djUDUpZKYUjnXj5KNyUg43X8/pubhtml",
+  "fetch_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRnEYhaycHiRPLVDj_o61bwLUp_BcdpXT0Z6A8lX78KUkZqyN6Y_GW3djUDUpZKYUjnXj5KNyUg43X8/pubhtml",
+  "fetched_at": "2026-07-22T12:50:58-04:00",
+  "ok": true,
+  "status": 200,
+  "final_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRnEYhaycHiRPLVDj_o61bwLUp_BcdpXT0Z6A8lX78KUkZqyN6Y_GW3djUDUpZKYUjnXj5KNyUg43X8/pubhtml",
+  "content_type": "text/html; charset=utf-8",
+  "bytes": 44655,
+  "sha256": "934b4b873eebeecad6940b620504177ae03a66ec5e5188dd6975147d3c2d24e7",
+  "error": null,
+  "elapsed_ms": 456,
+  "auth_signals": [],
+  "ua": "IBEWJobBoardBot/1.0 (+gold-freeze; research; contact: tramp-workbook)"
+}

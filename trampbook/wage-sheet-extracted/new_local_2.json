@@ -1,0 +1,24 @@
+{
+  "source_file": "local_2.jpg",
+  "document_title": "Classifications Wage Table",
+  "effective_dates": ["9/9/2024", "9/1/2025", "8/31/2026"],
+  "classifications": [
+    { "classification": "Journeyman Lineman or Cable Splicer, Journeyman Traffic Signal Technicians and Substation Technician", "rates": [ { "date": "9/9/2024", "wage": 55.65 }, { "date": "9/1/2025", "wage": 57.88 }, { "date": "8/31/2026", "wage": 60.20 } ] },
+    { "classification": "Foreman", "rates": [ { "date": "9/9/2024", "wage": 59.54 }, { "date": "9/1/2025", "wage": 61.92 }, { "date": "8/31/2026", "wage": 64.40 } ] },
+    { "classification": "General Foreman", "rates": [ { "date": "9/9/2024", "wage": 63.68 }, { "date": "9/1/2025", "wage": 66.23 }, { "date": "8/31/2026", "wage": 68.88 } ] },
+    { "classification": "Lineman Equipment Operator", "rates": [ { "date": "9/9/2024", "wage": 55.65 }, { "date": "9/1/2025", "wage": 57.88 }, { "date": "8/31/2026", "wage": 60.20 } ] },
+    { "classification": "Groundman Equipment Operator", "rates": [ { "date": "9/9/2024", "wage": 47.77 }, { "date": "9/1/2025", "wage": 49.68 }, { "date": "8/31/2026", "wage": 51.67 } ] },
+    { "classification": "Groundman-Winch Driver", "rates": [ { "date": "9/9/2024", "wage": 38.37 }, { "date": "9/1/2025", "wage": 39.90 }, { "date": "8/31/2026", "wage": 41.50 } ] },
+    { "classification": "Groundman-Driver", "rates": [ { "date": "9/9/2024", "wage": 36.49 }, { "date": "9/1/2025", "wage": 37.95 }, { "date": "8/31/2026", "wage": 39.47 } ] },
+    { "classification": "Groundman: 1st six months", "rates": [ { "date": "9/9/2024", "wage": 27.87 }, { "date": "9/1/2025", "wage": 28.98 }, { "date": "8/31/2026", "wage": 30.14 } ] },
+    { "classification": "Groundman: Next 12 months", "rates": [ { "date": "9/9/2024", "wage": 30.90 }, { "date": "9/1/2025", "wage": 32.14 }, { "date": "8/31/2026", "wage": 33.43 } ] },
+    { "classification": "Groundman: Thereafter", "rates": [ { "date": "9/9/2024", "wage": 36.49 }, { "date": "9/1/2025", "wage": 37.95 }, { "date": "8/31/2026", "wage": 39.47 } ] },
+    { "classification": "Apprentice Lineman, Apprentice Traffic Signal Technicians and Apprentice Substation Technician: 1st Period - 60%", "rates": [ { "date": "9/9/2024", "wage": 33.39 }, { "date": "9/1/2025", "wage": 34.73 }, { "date": "8/31/2026", "wage": 36.12 } ] },
+    { "classification": "Apprentice: 2nd Period - 65%", "rates": [ { "date": "9/9/2024", "wage": 36.17 }, { "date": "9/1/2025", "wage": 37.62 }, { "date": "8/31/2026", "wage": 39.12 } ] },
+    { "classification": "Apprentice: 3rd Period - 70%", "rates": [ { "date": "9/9/2024", "wage": 38.96 }, { "date": "9/1/2025", "wage": 40.52 }, { "date": "8/31/2026", "wage": 42.14 } ] },
+    { "classification": "Apprentice: 4th Period - 75%", "rates": [ { "date": "9/9/2024", "wage": 41.74 }, { "date": "9/1/2025", "wage": 43.41 }, { "date": "8/31/2026", "wage": 45.15 } ] },
+    { "classification": "Apprentice: 5th Period - 80%", "rates": [ { "date": "9/9/2024", "wage": 44.52 }, { "date": "9/1/2025", "wage": 46.30 }, { "date": "8/31/2026", "wage": 48.15 } ] },
+    { "classification": "Apprentice: 6th Period - 85%", "rates": [ { "date": "9/9/2024", "wage": 47.30 }, { "date": "9/1/2025", "wage": 49.19 }, { "date": "8/31/2026", "wage": 51.16 } ] },
+    { "classification": "Apprentice: 7th Period - 90%", "rates": [ { "date": "9/9/2024", "wage": 50.09 }, { "date": "9/1/2025", "wage": 52.09 }, { "date": "8/31/2026", "wage": 54.17 } ] }
+  ]
+}
